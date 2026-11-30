@@ -1,14 +1,14 @@
 # Model preferences
 
-- **Role fit:** prefer Haiku and Luna for legwork: discovery, exploration, broad scanning, extraction, summarization and surfacing patterns with concrete evidence. Prefer stronger models for implementation, interpretation and consequential decisions; start behavior-tracing review, such as a Spec review, no lower than Opus 5.5 or GPT-6.1 Terra, or a comparable model from another family. These are defaults; judge the actual assignment and depart when warranted, including when identifying patterns itself requires substantial judgment.
+- **Role fit:** prefer Haiku and Luna for legwork: discovery, exploration, broad scanning, extraction, summarization and surfacing patterns with concrete evidence. Prefer stronger models for implementation, interpretation and consequential decisions; start behavior-tracing review, such as a Spec review, no lower than Opus 5.5, GPT-6.1 Terra or Gemini 4 Hydrogen / high, or a comparable model from another family. These are defaults; judge the actual assignment and depart when warranted, including when identifying patterns itself requires substantial judgment.
 - **Family fit:** GPT for correctness and robustness; Claude for experience design and architecture. Apply subject preferences to specialist evaluation and design/planning; ordinary execution uses task fit.
-- **Independence:** for reviews, audits and second opinions, prefer a suitable reviewer from another family than the lead. When the preferred other family isn't available, take the cross-family seat from any provider your instructions list that offers another family before falling back to the lead's family. This does not add a seat by itself. A lower-tier family outside the ladders, such as Gemini Flash, can fill an added independence seat (a second judge or council member) beside a capable reviewer; disclose its tier.
-- **Cost frontier:** within the chosen family, prefer the least expensive suitable pair from the table; use Mixed when no family is favored. These are model families, independent of harness.
-- **Other options:** for an unlisted family or an empty supported ladder, assess the lowest-cost reliable available alternative.
+- **Independence:** for reviews, audits and second opinions, prefer a suitable reviewer from another family than the lead. When the preferred other family isn't available, take the cross-family seat from any provider your instructions list that offers another family before falling back to the lead's family. This does not add a seat by itself. A lower-tier model outside the ladders can fill an added independence seat (a second judge or council member) beside a capable reviewer; disclose its tier.
+- **Capacity:** within the chosen family, pick the lowest row that fits the task's risk; use Mixed when no family is favored. When a seat hits a usage or rate limit, reassign it to the next suitable option: another family, or the nearest row. These are model families, independent of harness.
+- **Other options:** for an unlisted family or an empty supported ladder, assess the reliable available alternative that best fits the task.
 
 ## Model and effort ladders
 
-Ordered by coding-benchmark cost per task along the cost/intelligence Pareto frontier, limited to low, medium and high effort. Pick a suitable starting point; the rows are choices, not mandatory review rounds.
+Rows run from least to most capable along the coding-benchmark cost/intelligence Pareto frontier, limited to low, medium and high effort. Pick a suitable starting point; the rows are choices, not mandatory review rounds.
 
 | Order | GPT family | Claude family | Mixed |
 | --- | --- | --- | --- |
@@ -21,7 +21,8 @@ Ordered by coding-benchmark cost per task along the cost/intelligence Pareto fro
 | 7 | GPT-6.1 Sol / high |  | GPT-6.1 Terra / medium |
 | 8 | GPT-6 Astra / high |  | GPT-6.1 Terra / high |
 | 9 |  |  | GPT-6.1 Sol / high |
-| 10 |  |  | Opus 5.5 / high |
-| 11 |  |  | GPT-6 Astra / high |
+| 10 |  |  | Gemini 4 Hydrogen / high |
+| 11 |  |  | Opus 5.5 / high |
+| 12 |  |  | GPT-6 Astra / high |
 
 This is the Code only cost/intelligence frontier; non-reasoning, max and xhigh are excluded. The benchmark is a selection heuristic, not a task-success guarantee. Claude Sonnet and Opus variants were benchmarked “with fallback”; do not assume the host reproduces that configuration or equate unsupported effort labels.

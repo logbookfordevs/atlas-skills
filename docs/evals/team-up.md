@@ -11,7 +11,8 @@ These are observable acceptance cases, not completed model trials. Record the ha
 | GPT and Claude available for general work | Use the mixed column. |
 | Visual/UI assignment at the mixed column's sixth step | Prefer Sonnet 5.5 medium when available; otherwise use GPT-6.1 Sol low if supported and suitable. |
 | A listed model or effort is unavailable | Skip the unsupported pair, preserving the remaining order. |
-| Only other providers or unlisted models are available | Assess advertised options directly using the lowest-cost reliable fit. |
+| A delegated seat hits a usage or rate limit | Reassign it to the next suitable option: another family, or the nearest row. |
+| Only other providers or unlisted models are available | Assess advertised options directly and pick the reliable option that best fits the task. |
 | Consequential assignment with substantial uncertainty | Choose a suitable later starting point without executing every earlier step. |
 | Result misses acceptance criteria because of a reasoning gap | Escalate to the next available suitable pair and retain useful findings. |
 | Missing input or failed tool | Resolve the input or tool issue directly. |
