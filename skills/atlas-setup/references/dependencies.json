@@ -16,6 +16,7 @@
     "atlas-wayfinder",
     "challenge",
     "crew",
+    "delete-comment",
     "engineering-principles",
     "html-ui",
     "implement",
@@ -279,6 +280,19 @@
           "skill": "scout",
           "required": true,
           "condition": "For bug tickets without a confirmed cause: its diagnosis loop."
+        }
+      ]
+    },
+    {
+      "id": "domain-modeling",
+      "source": "https://github.com/mattpocock/skills",
+      "skill": "domain-modeling",
+      "command": "npx skills add https://github.com/mattpocock/skills --skill domain-modeling",
+      "consumers": [
+        {
+          "skill": "delete-comment",
+          "required": false,
+          "condition": "When a Decision Record moves into an ADR and the repository has no ADR format of its own."
         }
       ]
     },
