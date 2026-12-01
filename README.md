@@ -89,6 +89,7 @@ Optional tools live in [`utility-skills/`](utility-skills/README.md), install in
 | [Challenge](utility-skills/challenge/SKILL.md) | Independently challenge an analysis, diagnosis, estimate or proposal before acting; compose Interrogate, Council and Doubt-Driven Development with selected Team Up Arena phases |
 | [Showdown](utility-skills/showdown/SKILL.md) | Benchmark skills, prompts or agent setups head-to-head on identical briefs with blind judges, cited-rule rulings and a fighting-game report; runs on Team Up's Swarm |
 | [Scout](utility-skills/scout/SKILL.md) | A short first analysis of a ticket, verified against current code |
+| [Crew](utility-skills/crew/SKILL.md) | Coordinate a big feature through a crew of worker chats, a shared board and standing verifiers, talking only to the coordinator |
 | [Delete Comment](utility-skills/delete-comment/SKILL.md) | Sweep code comments into deletions, fix-the-hack issues and ADRs, then ratchet a lint ban on new ones |
 | [Snap Out of It](utility-skills/snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call when overthinking or overengineering |
 | [Writing for Humans](utility-skills/writing-for-humans/SKILL.md) | Author voice, reader experience, technical documentation and shared Unslop guidance |

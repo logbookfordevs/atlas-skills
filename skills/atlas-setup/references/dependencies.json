@@ -15,6 +15,7 @@
     "atlas-verify",
     "atlas-wayfinder",
     "challenge",
+    "crew",
     "delete-comment",
     "engineering-principles",
     "html-ui",
@@ -140,6 +141,11 @@
           "skill": "scout",
           "required": false,
           "condition": "When other code or repositories may read what the ticket changes: its Impact method."
+        },
+        {
+          "skill": "crew",
+          "required": true,
+          "condition": "For the complete change's final review unless the user skips it."
         },
         {
           "skill": "atlas-verify",
@@ -307,6 +313,11 @@
           "condition": "For Arena: its Laziness Protocol, Prove It Works, Redesign From First Principles and Separate Before Serializing Shared State principles."
         },
         {
+          "skill": "crew",
+          "required": true,
+          "condition": "For each worker's implementation, test-first at agreed test seams."
+        },
+        {
           "skill": "implement",
           "required": true,
           "condition": "For implementation methods, including TDD at agreed test seams and source-backed or design-first work when applicable."
@@ -419,6 +430,11 @@
           "skill": "atlas-review",
           "required": true,
           "condition": "When choosing Standards and Spec reviewers."
+        },
+        {
+          "skill": "crew",
+          "required": true,
+          "condition": "For choosing each crew member's model and effort through Team Up's selection policy."
         },
         {
           "skill": "snap-out-of-it",

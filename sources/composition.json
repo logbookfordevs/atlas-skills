@@ -5556,6 +5556,34 @@
       "directory": "utility-skills/scout"
     },
     {
+      "id": "crew",
+      "entry": "utility-skills/crew/SKILL.md",
+      "agent": "utility-skills/crew/agents/openai.yaml",
+      "methods": [],
+      "authoredReferences": [],
+      "dependencies": [
+        {
+          "id": "team-up",
+          "relationship": "behavioral",
+          "required": true,
+          "condition": "For choosing each crew member's model and effort through Team Up's selection policy."
+        },
+        {
+          "id": "engineering-principles",
+          "relationship": "behavioral",
+          "required": true,
+          "condition": "For each worker's implementation, test-first at agreed test seams."
+        },
+        {
+          "id": "atlas-review",
+          "relationship": "behavioral",
+          "required": true,
+          "condition": "For the complete change's final review unless the user skips it."
+        }
+      ],
+      "directory": "utility-skills/crew"
+    },
+    {
       "id": "delete-comment",
       "entry": "utility-skills/delete-comment/SKILL.md",
       "agent": "utility-skills/delete-comment/agents/openai.yaml",
