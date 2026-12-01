@@ -39,6 +39,19 @@
     ]
   },
   {
+    "id": "domain-modeling",
+    "name": "Domain Modeling",
+    "source": "https://github.com/mattpocock/skills",
+    "command": "npx skills add https://github.com/mattpocock/skills --skill domain-modeling",
+    "consumers": [
+      {
+        "skill": "delete-comment",
+        "required": false,
+        "condition": "When a Decision Record moves into an ADR and the repository has no ADR format of its own."
+      }
+    ]
+  },
+  {
     "id": "impeccable",
     "name": "Impeccable",
     "source": "https://github.com/pbakaus/impeccable",

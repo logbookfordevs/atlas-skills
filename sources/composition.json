@@ -5556,6 +5556,22 @@
       "directory": "utility-skills/scout"
     },
     {
+      "id": "delete-comment",
+      "entry": "utility-skills/delete-comment/SKILL.md",
+      "agent": "utility-skills/delete-comment/agents/openai.yaml",
+      "methods": [],
+      "authoredReferences": [],
+      "dependencies": [
+        {
+          "id": "domain-modeling",
+          "relationship": "behavioral",
+          "required": false,
+          "condition": "When a Decision Record moves into an ADR and the repository has no ADR format of its own."
+        }
+      ],
+      "directory": "utility-skills/delete-comment"
+    },
+    {
       "id": "snap-out-of-it",
       "entry": "utility-skills/snap-out-of-it/SKILL.md",
       "agent": "utility-skills/snap-out-of-it/agents/openai.yaml",

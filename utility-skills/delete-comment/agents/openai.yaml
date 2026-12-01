@@ -1,0 +1,6 @@
+interface:
+  display_name: "Delete Comment"
+  short_description: "Sweep code comments into deletions, issues and ADRs, then ratchet a lint ban."
+  default_prompt: "Use $delete-comment on this codebase. Classify every comment, delete or move each one, and ratchet a lint ban on new comments."
+policy:
+  allow_implicit_invocation: false
