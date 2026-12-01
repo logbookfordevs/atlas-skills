@@ -7,6 +7,7 @@ Optional authored skills and source compositions for use beyond Atlas’s core w
 | [Challenge](challenge/SKILL.md) | Test an assessment with independent reviewers, executable evidence where possible, supported objections and explicit unknowns | Manual |
 | [Showdown](showdown/SKILL.md) | Benchmark contenders head-to-head on identical briefs with blind judges and a fighting-game report | Manual |
 | [Scout](scout/SKILL.md) | A short first analysis of a ticket: what it asks, what the code does today and what a change touches | Manual |
+| [Crew](crew/SKILL.md) | A coordinator that staffs worker chats, keeps a shared board and routes work through standing verifiers | Manual |
 | [Snap Out of It](snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call for overthinking or overengineering | Manual |
 | [Writing for Humans](writing-for-humans/SKILL.md) | Write, revise or critique prose for meaning, voice and reader experience | Manual |
 | [Skill Source Composition](skill-source-composition/SKILL.md) | Carry, adapt and combine upstream material with provenance, integrity checks and reviewed updates | Manual |
@@ -34,3 +35,5 @@ For example: “Use challenge on our conclusion that this is a one-day fix. What
 Showdown runs on Team Up's Swarm: coverage for the contender audit and a race for contender runs, ranked by its own blind judges. It adds its own rubric, rule judge and report. It audits every contender's instruction files before scoring, and keeps refusals by design out of the round tally. For example: “Use showdown to benchmark these two design skills on our app's landing page and settings screen.”
 
 Registered utility compositions use the same builder, source watcher and reviewed-adoption pipeline as Core and creative packages. Standalone Skill Source Composition remains an independently authored package without a generated receipt. Directory grouping does not remove provenance or update coverage. Existing personal installations are not changed by this repository reorganization.
+
+Crew follows the publicly documented design of [Google Antigravity's `/swarm`](https://antigravity.google/docs/swarm): a coordinator, named workers, a shared board and standing verifiers. Antigravity's implementation is closed source; Crew is written from the documentation, with members as separately steerable chats. Team Up's Swarm remains the one-round fan-out that returns a report.

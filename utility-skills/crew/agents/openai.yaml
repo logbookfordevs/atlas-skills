@@ -1,0 +1,6 @@
+interface:
+  display_name: "Crew"
+  short_description: "Coordinate a crew of worker chats with a shared board and standing verifiers."
+  default_prompt: "Use $crew on this spec or these tickets. Propose the crew, then coordinate it while I talk only to you."
+policy:
+  allow_implicit_invocation: false
