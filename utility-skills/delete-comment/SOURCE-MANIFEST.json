@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "workflow": "delete-comment",
+  "generated": true,
+  "managedFiles": [],
+  "authoredInputs": [
+    "utility-skills/delete-comment/SKILL.md",
+    "utility-skills/delete-comment/agents/openai.yaml"
+  ],
+  "authoredReferences": [],
+  "dependencies": [
+    {
+      "id": "domain-modeling",
+      "relationship": "behavioral",
+      "required": false,
+      "condition": "When a Decision Record moves into an ADR and the repository has no ADR format of its own."
+    }
+  ],
+  "sources": [],
+  "rulings": [],
+  "files": {
+    "SKILL.md": "4511dc186cb2a53426a60622b89328f252789e8c1e63d0ceec590547a08c8c6b",
+    "agents/openai.yaml": "633fccb7351accd98f50811b7940df617e30a5a7fac5683cacef213453962058"
+  }
+}

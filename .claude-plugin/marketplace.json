@@ -52,6 +52,7 @@
         "./utility-skills/showdown",
         "./utility-skills/skill-source-composition",
         "./utility-skills/scout",
+        "./utility-skills/delete-comment",
         "./utility-skills/snap-out-of-it",
         "./utility-skills/writing-for-humans"
       ]
