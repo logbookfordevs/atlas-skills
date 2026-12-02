@@ -7,7 +7,7 @@ Optional authored skills and source compositions for use beyond Atlas’s core w
 | [Challenge](challenge/SKILL.md) | Test an assessment with independent reviewers, executable evidence where possible, supported objections and explicit unknowns | Manual |
 | [Showdown](showdown/SKILL.md) | Benchmark contenders head-to-head on identical briefs with blind judges and a fighting-game report | Manual |
 | [Scout](scout/SKILL.md) | A short first analysis of a ticket: what it asks, what the code does today and what a change touches | Manual |
-| [Crew](crew/SKILL.md) | A coordinator that staffs worker chats, keeps a shared board and routes work through standing verifiers | Manual |
+| [Crew](crew/SKILL.md) | A coordinator that staffs worker chats, keeps a shared board and routes work through standing verifiers, while you steer it through the coordinator | Manual |
 | [Delete Comment](delete-comment/SKILL.md) | Classify every code comment, delete or move each one, and ratchet a lint ban on new comments | Manual |
 | [Snap Out of It](snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call for overthinking or overengineering | Manual |
 | [Writing for Humans](writing-for-humans/SKILL.md) | Write, revise or critique prose for meaning, voice and reader experience | Manual |
