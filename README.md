@@ -24,7 +24,7 @@ Install the packages below, or import the Logbook Atlas Core to include the reco
 | [Atlas To Spec](skills/atlas-to-spec/SKILL.md) | Separate maintained adaptation of Matt Pocock's To Spec |
 | [Atlas To Tickets](skills/atlas-to-tickets/SKILL.md) | Separate maintained adaptation with local ticket templates |
 | [Engineering Principles](skills/engineering-principles/SKILL.md) | Architect, TDD and Source-Driven implementation methods, selected independently or together |
-| [Implement](skills/implement/SKILL.md) | Deliver agreed work or coordinate dependency-linked tickets through review and CI to a PR ready for the user to merge |
+| [Implement](skills/implement/SKILL.md) | Deliver one agreed task through review and CI to a PR ready for the user to merge |
 | [Atlas Review](skills/atlas-review/SKILL.md) | Standards & Spec, Impact, Interface, Motion and Motion Audit review |
 | [Atlas Verify](skills/atlas-verify/SKILL.md) | Run behavior/QA checks, stress-test UI data and assess performance evidence |
 | [Atlas Verifiers](skills/atlas-verifiers/SKILL.md) | Manual guidance for creating or maintaining app-driving and formal checks |
@@ -90,6 +90,7 @@ Optional tools live in [`utility-skills/`](utility-skills/README.md), install in
 | [Showdown](utility-skills/showdown/SKILL.md) | Benchmark skills, prompts or agent setups head-to-head on identical briefs with blind judges, cited-rule rulings and a fighting-game report; runs on Team Up's Swarm |
 | [Scout](utility-skills/scout/SKILL.md) | A short first analysis of a ticket, verified against current code |
 | [Crew](utility-skills/crew/SKILL.md) | Coordinate a big feature through a crew of worker chats, a shared board and standing verifiers, talking only to the coordinator while you steer it |
+| [Ticket Graph](utility-skills/ticket-graph/SKILL.md) | Implement dependency-linked tickets in parallel on one integration branch, through review and CI to a PR ready to merge; adapts Matt Pocock's Implement Spec |
 | [Delete Comment](utility-skills/delete-comment/SKILL.md) | Sweep code comments into deletions, fix-the-hack issues and ADRs, then ratchet a lint ban on new ones |
 | [Snap Out of It](utility-skills/snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call when overthinking or overengineering |
 | [Writing for Humans](utility-skills/writing-for-humans/SKILL.md) | Author voice, reader experience, technical documentation and shared Unslop guidance |
@@ -97,7 +98,7 @@ Optional tools live in [`utility-skills/`](utility-skills/README.md), install in
 
 ## Recommended independent skills
 
-The stack manifest lists the unchanged skills used alongside Atlas, including Research, Prototype, Doubt-Driven Development, Writing for Agents, and library-specific tools. TDD and Source-Driven Development ship inside Engineering Principles; Implement bundles the adapted Implement Spec coordinator. Teach and Diagnosing Bugs install directly from Matt Pocock; Code Simplification installs directly from Addy Osmani. Atlas Grill and Atlas Wayfinder share bundled Grilling and Domain Modeling references. These packages retain pinned source receipts. Independent authors own upstream updates; Atlas maintains its carried adaptations. See [the fresh-start decisions](docs/specs/atlas-fresh-start.md) for the original disposition.
+The stack manifest lists the unchanged skills used alongside Atlas, including Research, Prototype, Doubt-Driven Development, Writing for Agents, and library-specific tools. TDD and Source-Driven Development ship inside Engineering Principles; The optional Ticket Graph utility bundles the adapted Implement Spec coordinator. Teach and Diagnosing Bugs install directly from Matt Pocock; Code Simplification installs directly from Addy Osmani. Atlas Grill and Atlas Wayfinder share bundled Grilling and Domain Modeling references. These packages retain pinned source receipts. Independent authors own upstream updates; Atlas maintains its carried adaptations. See [the fresh-start decisions](docs/specs/atlas-fresh-start.md) for the original disposition.
 
 AFK’s CLI guidance is owned by the AFK project, not Atlas. Compass is excluded for now. The website publishes the stack manifest; terminal stack installation is provided by AFK. Atlas Setup currently checks dependencies rather than installing the entire recommended stack.
 

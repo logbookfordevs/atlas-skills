@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ticket Graph"
+  short_description: "Implement dependency-linked tickets in parallel through review and CI to one PR."
+  default_prompt: "Use $ticket-graph on these tickets. Work through their dependencies in parallel and leave one integration PR ready for me to merge."
+policy:
+  allow_implicit_invocation: false

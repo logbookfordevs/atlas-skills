@@ -648,6 +648,10 @@
     "references": [],
     "collections": []
   },
+  "ticket-graph": {
+    "references": [],
+    "collections": []
+  },
   "delete-comment": {
     "references": [],
     "collections": []

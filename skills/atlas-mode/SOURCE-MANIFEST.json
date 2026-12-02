@@ -121,7 +121,7 @@
       "id": "implement",
       "relationship": "behavioral",
       "required": false,
-      "condition": "When the user selects end-to-end task or All Tickets delivery through a reviewed PR with CI readiness."
+      "condition": "When the user selects end-to-end task delivery through a reviewed PR with CI readiness."
     },
     {
       "id": "challenge",
@@ -135,6 +135,6 @@
   "files": {
     "SKILL.md": "7bfaf5891083a2cd03ba0fc8ffb4f1efd3720989739d7b00492ab23457f7fd64",
     "agents/openai.yaml": "a702cacd9b54e4c83fd63333bc69967a5e03a04c2454f717143ab8fd57575081",
-    "references/methods.md": "b53c1c54aed04e019e8273e31a918f8337e72f42003bcc0789f0e074443cca00"
+    "references/methods.md": "603771694817e15c35008877afa52f1aafec26389640e4162ac74303ec7645de"
   }
 }

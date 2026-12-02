@@ -1,6 +1,6 @@
 ---
-name: all-tickets
-description: "Coordinate dependency-linked tickets on one integration branch."
+name: ticket-graph
+description: "Implement dependency-linked tickets in parallel on one integration branch, through review and CI to a PR ready to merge."
 disable-model-invocation: true
 ---
 
@@ -35,8 +35,8 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 6. If a validated merge changes the **frontier** of available tickets, kick off more **implementer subagents** to work on the new tickets. This allows for maximum concurrency.
 
-7. Once all tickets are complete, return to Implement's delivery steps for the integration branch. Fix review findings in a single fresh **implementer subagent** and merge its work as in step 5.
+7. Once all tickets are complete, use `atlas-review` on the integration branch unless the user explicitly skips review. Fix valid findings in a single fresh **implementer subagent** and merge its work as in step 5.
 
-8. Once delivery passes, mark the PR ready for review. Resolve each ticket the way its tracker or local convention closes work, and report the integration branch.
+8. Push the integration branch, open or update its PR with verification evidence, and wait for CI; fix task-caused failures as in step 7. Once CI passes, mark the PR ready for review. Resolve each ticket the way its tracker or local convention closes work, and report the PR ready for the user to merge, or the remaining blockers.
 
 9. Clean up all **implementer subagent** worktrees.

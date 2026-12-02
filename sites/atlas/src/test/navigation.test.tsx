@@ -172,6 +172,7 @@ it.each([
   { id: 'writing-for-humans', name: 'Writing for Humans', directory: 'utility-skills' },
   { id: 'scout', name: 'Scout', directory: 'utility-skills' },
   { id: 'crew', name: 'Crew', directory: 'utility-skills' },
+  { id: 'ticket-graph', name: 'Ticket Graph', directory: 'utility-skills' },
   { id: 'delete-comment', name: 'Delete Comment', directory: 'utility-skills' },
   { id: 'snap-out-of-it', name: 'Snap Out of It', directory: 'utility-skills' },
   { id: 'challenge', name: 'Challenge', directory: 'utility-skills' },

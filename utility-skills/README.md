@@ -8,6 +8,7 @@ Optional authored skills and source compositions for use beyond Atlas’s core w
 | [Showdown](showdown/SKILL.md) | Benchmark contenders head-to-head on identical briefs with blind judges and a fighting-game report | Manual |
 | [Scout](scout/SKILL.md) | A short first analysis of a ticket: what it asks, what the code does today and what a change touches | Manual |
 | [Crew](crew/SKILL.md) | A coordinator that staffs worker chats, keeps a shared board and routes work through standing verifiers, while you steer it through the coordinator | Manual |
+| [Ticket Graph](ticket-graph/SKILL.md) | Implement dependency-linked tickets in parallel on one integration branch, through review and CI to a PR ready to merge | Manual |
 | [Delete Comment](delete-comment/SKILL.md) | Classify every code comment, delete or move each one, and ratchet a lint ban on new comments | Manual |
 | [Snap Out of It](snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call for overthinking or overengineering | Manual |
 | [Writing for Humans](writing-for-humans/SKILL.md) | Write, revise or critique prose for meaning, voice and reader experience | Manual |
@@ -38,3 +39,5 @@ Showdown runs on Team Up's Swarm: coverage for the contender audit and a race fo
 Registered utility compositions use the same builder, source watcher and reviewed-adoption pipeline as Core and creative packages. Standalone Skill Source Composition remains an independently authored package without a generated receipt. Directory grouping does not remove provenance or update coverage. Existing personal installations are not changed by this repository reorganization.
 
 Crew follows the publicly documented design of [Google Antigravity's `/swarm`](https://antigravity.google/docs/swarm): a coordinator, named workers, a shared board and standing verifiers. Antigravity's implementation is closed source; Crew is written from the documentation, with members as separately steerable chats. Team Up's Swarm remains the one-round fan-out that returns a report.
+
+Ticket Graph carries a patched [Matt Pocock Implement Spec](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) with its pinned original, MIT license, replayable patch and source receipt. It replaces Matt's tracker setup, `tdd` and `code-review` with local or tracker tickets, Engineering Principles and Atlas Review, and runs its own PR and CI delivery. Use it for a ticket graph you hand off; use Crew for work you steer as it goes, and Implement for one task.

@@ -24,7 +24,7 @@ Suppose users need to save a dashboard filter, return later and restore it, but 
 | A settled conversation needs a contract | Atlas To Spec | A local specification with behavior, exclusions and test seams |
 | The work needs executable slices | Atlas To Tickets | Vertical implementation tickets with explicit blockers |
 | Implementation shape, tests or version-specific APIs | Engineering Principles: Architect, TDD or Source-Driven as applicable | Working code with the selected method's evidence |
-| Agreed work should reach a reviewed PR with CI readiness | Implement: Task or All Tickets | One task PR or a selected ticket graph integrated into one PR, ready for the user to merge |
+| Agreed work should reach a reviewed PR with CI readiness | Implement, or the optional Ticket Graph utility for a dependency-linked ticket set | One task PR, or a ticket graph integrated into one PR, ready for the user to merge |
 | Progress must survive handoffs | Tracking Implementation, when requested | One durable Implementation Record alongside the executor |
 | An interface needs realistic edge-case data | Atlas Verify: UI Stress | An isolated data-switching harness and findings, with fixes handed to implementation |
 | Animation drops frames | Atlas Motion: Performance | A cause-based diagnosis with code evidence and available profiling results |

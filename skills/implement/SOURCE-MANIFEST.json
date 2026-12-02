@@ -2,10 +2,7 @@
   "version": 1,
   "workflow": "implement",
   "generated": true,
-  "managedFiles": [
-    "references/all-tickets.md",
-    "licenses/implement-spec.txt"
-  ],
+  "managedFiles": [],
   "authoredInputs": [
     "skills/implement/SKILL.md",
     "skills/implement/agents/openai.yaml"
@@ -23,59 +20,12 @@
       "relationship": "behavioral",
       "required": true,
       "condition": "For the complete change’s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
-    },
-    {
-      "id": "team-up",
-      "relationship": "behavioral",
-      "required": true,
-      "condition": "When All Tickets mode coordinates fresh ticket implementers, exploration or merger subagents."
     }
   ],
-  "sources": [
-    {
-      "id": "implement-spec",
-      "owner": "implement",
-      "classification": "patched",
-      "upstream": {
-        "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-        "path": "skills/engineering/implement-spec/SKILL.md",
-        "licensePath": "LICENSE",
-        "trackingRef": "main"
-      },
-      "supportingFiles": [],
-      "notices": [],
-      "sourceSha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
-      "carriedPath": "references/all-tickets.md",
-      "carriedSha256": "5cd559d1e9ff16bc353cb7cadd2456df9964307b4f6a3a1b1457bcc14cea48f3",
-      "licensePath": "licenses/implement-spec.txt",
-      "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-      "adaptation": "Keep upstream implement-spec prose nearly verbatim as Implement’s All Tickets mode, selected by dependency-linked tickets rather than a spec document. Support local tickets without Matt setup; use Team Up for assignments and Engineering Principles in place of tdd. Surgical changes only: base resets apply only to worktrees without their own work; mergers validate the merged result and only validated merges advance the frontier; implementers return missing test seams and consequential trade-offs to the coordinator; Implement’s shared delivery replaces the code-review step, after which the PR is marked ready and tickets are resolved per their closure mechanism.",
-      "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-05",
-      "rulings": [
-        "implement-spec-coordination"
-      ],
-      "patch": "sources/patches/implement-spec.patch",
-      "patchSha256": "576b6070d8bf400fcb5e57f0fb8fa697454354c9dbbaabbbc70a4343a1c12c6d"
-    }
-  ],
-  "rulings": [
-    {
-      "id": "implement-spec-coordination",
-      "owner": "implement",
-      "document": "skills/implement/references/all-tickets.md",
-      "section": "Steps",
-      "sources": [
-        "implement-spec"
-      ],
-      "decision": "All Tickets owns dependency scheduling, fresh workers and merger-validated integration; Implement owns the shared final review, PR and CI cycle. Engineering Principles supplies implementation methods. Local tickets need no external tracker setup. Base resets apply only to worktrees without their own work. The coordinator owns user decisions, including missing test seams."
-    }
-  ],
+  "sources": [],
+  "rulings": [],
   "files": {
-    "SKILL.md": "d7c67169256ca3bd84455319cc4a1338158861a5f8a2873af604f88bcf5e2437",
-    "agents/openai.yaml": "d001ea644c007ffadb65ecb249c180008ed044e883516111377e735a33a11e0c",
-    "references/all-tickets.md": "5cd559d1e9ff16bc353cb7cadd2456df9964307b4f6a3a1b1457bcc14cea48f3",
-    "licenses/implement-spec.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    "SKILL.md": "d47d533c038d544377dd9277c543fce57516b0603748d6c44432be658315eb14",
+    "agents/openai.yaml": "d001ea644c007ffadb65ecb249c180008ed044e883516111377e735a33a11e0c"
   }
 }

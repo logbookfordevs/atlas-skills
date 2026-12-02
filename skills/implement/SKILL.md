@@ -8,8 +8,6 @@ Implement the work established in this conversation, spec, or ticket. Fetch supp
 
 Use `engineering-principles` with TDD where applicable, at agreed test seams. Run focused checks as you go and complete relevant repository validation before review.
 
-**All Tickets:** When the requested scope needs coordination of dependency-linked tickets, read and follow [All Tickets](references/all-tickets.md), then return to the steps below. The coordinator owns those steps once for the complete change. A single ticket linked to a larger spec remains one ticket.
-
 When done:
 
 1. Use `atlas-review` unless I explicitly skip review. Fix valid findings within scope and verify the fixes.

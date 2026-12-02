@@ -27,7 +27,7 @@
         "sources/composition.json",
         "stacks/atlas.json"
       ],
-      "carriedSha256": "70fed942a44658d196f236082c7d958fd4dcb21667be95d23f6c95ece418d3f6"
+      "carriedSha256": "34f5157d744d01f3c75514d43752d8d9a3393c7973e30f1db799f63c49a036b1"
     },
     {
       "generator": "stack-manifest",
@@ -45,7 +45,7 @@
     "SKILL.md": "d4c951cb74327f5ebc64479780d8a9a381718323372687df5fa6f17fd6d7662c",
     "agents/openai.yaml": "caf11b5bc46d0b1181c27f69da4135b287be82ebfcfe9dfff4d2048dda6812f7",
     "references/cleanup.md": "0fd0efee090c394d5cade57c44180b5fce9f40e1e7b8bc5ef3b644b07eac93de",
-    "references/dependencies.json": "70fed942a44658d196f236082c7d958fd4dcb21667be95d23f6c95ece418d3f6",
+    "references/dependencies.json": "34f5157d744d01f3c75514d43752d8d9a3393c7973e30f1db799f63c49a036b1",
     "references/stack.json": "f9acec4c3eba6843881b53002a3748a096879b943aa47ff8c9e2fbe92f30f7df"
   }
 }
