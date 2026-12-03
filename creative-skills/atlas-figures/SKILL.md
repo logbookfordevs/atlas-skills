@@ -1,12 +1,15 @@
 ---
 name: atlas-figures
-description: "Build explanatory figures, interactive objects or illustrated charts in a chosen treatment, or explore eight options."
-disable-model-invocation: true
+description: "Use when the user asks for an illustrated figure, or has granted atlas-figures and one would help explain something."
 ---
 
 # Atlas Figures
 
-When the request or conversation already selects a treatment, read its method and proceed directly. When no treatment is selected, present the full menu below with a short description of each option. Recommend suitable treatments from the user's subject, medium and intended use, explaining the fit, then wait for their choice before loading a method or building a figure. Selection belongs to the user.
+When the request or conversation already selects a treatment, read its method and proceed directly.
+
+A grant is the line `atlas-figures: allowed` in the chat, project instructions or lesson notes, optionally followed by a preferred treatment. Under a grant, add a figure where one helps explain the subject, depicting the subject itself: the object, mechanism or data drawn as objects. Use the preferred treatment or choose the best fit, name it in one line, and build without the menu. When the user grants figures in conversation, offer to record the grant line in the project instructions or lesson notes so it persists.
+
+When the user asks for a figure with no treatment selected, present the full menu below with a short description of each option. Recommend suitable treatments from the user's subject, medium and intended use, explaining the fit, then wait for their choice before loading a method or building a figure. Here selection belongs to the user.
 
 Show each option's sample from `assets/samples/` beside its description, as an inline image by absolute path when the host displays images. Where images do not display, point to `assets/gallery.html`. When the user asks to see, compare or demo the treatments, open that gallery.
 

@@ -3395,8 +3395,8 @@
   ],
   "rulings": [],
   "files": {
-    "SKILL.md": "41d3311ab762e5c4093f370843e9719b8586d5d664505e761f5944c53fa980f2",
-    "agents/openai.yaml": "4defcf175d3a415cd3f67c1893a5cac0f0be95e6467f071056326343f4c654af",
+    "SKILL.md": "8a226828d12d61f26f2dd4290c291dbc548b3406561ddfdc491e5543ffb4f5e7",
+    "agents/openai.yaml": "d715b5478bd7c537203ac17cda9979bcbf4c66901aba25647e3dea6838ef5a41",
     "references/hairline-create/hairline-create.md": "8675ceec106ec227aec00cd6a4ec883333e1acc16da5cc96e8e10a3c758ea841",
     "licenses/hairline-create.txt": "948d56f0bc8c383c04c453136dcfb78407f97de65ff8bb4fabff2b79ddd17f59",
     "references/hairline-create/bench.html": "0870fd54e137be0f7635cd309b48a4703a791cfca5915bf22d46b941ebc33278",
