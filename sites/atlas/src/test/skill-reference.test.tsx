@@ -26,4 +26,20 @@ describe('Skill reference samples', () => {
 
     expect(screen.queryAllByRole('img', { name: / sample$/ })).toHaveLength(0);
   });
+
+  it('shows the day scenario on skills that define one', async () => {
+    open('/skills/atlas-explain/');
+    await screen.findByRole('heading', { level: 1, name: 'Atlas Explain' });
+
+    const scenario = skills.find((skill) => skill.id === 'atlas-explain')!.scenario!;
+    expect(screen.getByRole('heading', { level: 2, name: scenario.title })).toBeTruthy();
+    for (const moment of scenario.moments) expect(screen.getByText(moment.seeking)).toBeTruthy();
+  });
+
+  it('omits the scenario section on skills without one', async () => {
+    open('/skills/atlas-review/');
+    await screen.findByRole('heading', { level: 1, name: 'Atlas Review' });
+
+    expect(screen.queryByRole('heading', { level: 2, name: 'One day, three methods' })).toBeNull();
+  });
 });

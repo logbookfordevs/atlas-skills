@@ -3,7 +3,7 @@ import { AtlasLink } from '@/components/AtlasLink';
 import { CopyCommand } from '@/components/CopyCommand';
 import { Arrow } from '@/components/Icons';
 import { SkillOrigins } from '@/components/SkillOrigins';
-import { repository, skills, skillPath, sourceLabel, thirdPartyPath, thirdPartySkills, type Skill } from '@/data';
+import { repository, skills, skillPath, sourceLabel, thirdPartyPath, thirdPartySkills, type Skill, type SkillScenario } from '@/data';
 import { NotFound } from '@/pages/NotFound';
 
 export function SkillReference() {
@@ -26,6 +26,7 @@ export function SkillReference() {
       <p className="small-copy">With this skill selected, describe your task in your own words. Adapt these examples to your project.</p>
       <dl className="method-list">{skill.modes.map((mode) => <MethodItem key={mode.title} mode={mode} />)}</dl>
     </section>
+    {skill.scenario && <Scenario scenario={skill.scenario} />}
     <section><h2>Install</h2><CopyCommand command={`npx skills add ${repository} --skill ${skill.id}`} />
       <p className="small-copy">Install this package by name. Then use <AtlasLink to={skillPath('atlas-setup')}>Atlas Setup</AtlasLink> to check any independent dependencies.</p>
       {hasCompanions && <div className="companions">
@@ -58,4 +59,17 @@ function MethodItem({ mode }: { mode: Skill['modes'][number] }) {
       <blockquote className="method-example"><span className="example-label">Try this</span><p>“{mode.example}”</p></blockquote>
     </dd>
   </div>;
+}
+
+function Scenario({ scenario }: { scenario: SkillScenario }) {
+  return <section>
+    <h2>{scenario.title}</h2>
+    <p>{scenario.intro}</p>
+    <ol className="scenario-list">{scenario.moments.map((moment) => <li key={moment.time}>
+      <p className="scenario-meta"><time>{moment.time}</time> · {moment.method}</p>
+      <p>{moment.story}</p>
+      <p className="scenario-seeking"><span className="example-label">You’re looking for</span> {moment.seeking}</p>
+    </li>)}</ol>
+    <p className="scenario-rule">{scenario.rule}</p>
+  </section>;
 }

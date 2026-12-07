@@ -13,10 +13,18 @@ export interface Skill {
   intro: string;
   use: string;
   modes: { title: string; description: string; example: string; image?: string }[];
+  scenario?: SkillScenario;
   note: string;
   origin?: string;
   optional?: boolean;
   sourceDirectory?: string;
+}
+
+export interface SkillScenario {
+  title: string;
+  intro: string;
+  moments: { time: string; method: string; story: string; seeking: string }[];
+  rule: string;
 }
 
 export interface UpstreamCredit {
