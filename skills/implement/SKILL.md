@@ -13,6 +13,6 @@ When done:
 1. Use `atlas-review` unless I explicitly skip review. Fix valid findings within scope and verify the fixes.
 2. When I ask for QA or verification, use `atlas-verify` on the reviewed change. Fix task-caused failures and re-verify.
 3. Create or reuse the task's branch, commit, and push.
-4. Open or update the PR with verification evidence, including any QA report and recording.
+4. Open or update the PR with verification evidence.
 5. Wait for CI; fix task-caused failures, verify, and push.
 6. Share review and QA outcomes, ready for me to merge, or explain remaining blockers.
