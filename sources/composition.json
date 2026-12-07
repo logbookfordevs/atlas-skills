@@ -5572,13 +5572,13 @@
           "id": "engineering-principles",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For each worker's implementation, test-first at agreed test seams."
+          "condition": "For code slices: each worker's implementation, test-first at agreed test seams."
         },
         {
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For the complete change's final review unless the user skips it."
+          "condition": "For the round review of code work unless the user skips it."
         }
       ],
       "directory": "utility-skills/crew"

@@ -19,19 +19,19 @@
       "id": "engineering-principles",
       "relationship": "behavioral",
       "required": true,
-      "condition": "For each worker's implementation, test-first at agreed test seams."
+      "condition": "For code slices: each worker's implementation, test-first at agreed test seams."
     },
     {
       "id": "atlas-review",
       "relationship": "behavioral",
       "required": true,
-      "condition": "For the complete change's final review unless the user skips it."
+      "condition": "For the round review of code work unless the user skips it."
     }
   ],
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "9b78695203e5a291a1a13ab47f8df45d12669cdb49fb2789afb70ab8e6a61770",
+    "SKILL.md": "1f21019796c0134aaf6e9091623636c58d69b2c91151c15e9f0ac83ec244f9ec",
     "agents/openai.yaml": "6509aebb44985afc7cbe5e1ed3f9ae3e5de1fb7ca896b62bd0592b2adc37e4e0"
   }
 }
