@@ -213,6 +213,11 @@
           "condition": "When review needs behavior checks or recorded QA evidence."
         },
         {
+          "skill": "implement",
+          "required": false,
+          "condition": "When the user asks for QA or verification, after review fixes and before the PR."
+        },
+        {
           "skill": "atlas-mode",
           "required": false,
           "condition": "When the conversation calls for behavior QA, UI stress testing, reusable project verification assets or measured performance evidence."
