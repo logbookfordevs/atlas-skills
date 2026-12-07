@@ -20,12 +20,18 @@
       "relationship": "behavioral",
       "required": true,
       "condition": "For the complete change’s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
+    },
+    {
+      "id": "atlas-verify",
+      "relationship": "behavioral",
+      "required": false,
+      "condition": "When the user asks for QA or verification, after review fixes and before the PR."
     }
   ],
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "d47d533c038d544377dd9277c543fce57516b0603748d6c44432be658315eb14",
+    "SKILL.md": "db1a2d607aaaea9ee02a1647f7c8e4d18ef5fcb91eebe84ed8649ea89a24ab68",
     "agents/openai.yaml": "d001ea644c007ffadb65ecb249c180008ed044e883516111377e735a33a11e0c"
   }
 }

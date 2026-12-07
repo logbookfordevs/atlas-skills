@@ -5797,6 +5797,12 @@
           "relationship": "behavioral",
           "required": true,
           "condition": "For the complete change\u2019s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
+        },
+        {
+          "id": "atlas-verify",
+          "relationship": "behavioral",
+          "required": false,
+          "condition": "When the user asks for QA or verification, after review fixes and before the PR."
         }
       ]
     },
