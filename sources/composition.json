@@ -1049,7 +1049,7 @@
       "method": "skills/atlas-verify/references/behavior.md",
       "carriedPath": "references/behavior.md",
       "patch": "sources/patches/pe-verify.patch",
-      "adaptation": "Carry PE Verify as the Behavior method behind the Atlas Verify selector. Preserve the complete report engine and root support paths. Adapt executor/review handoffs, QA-list discovery, browser-driver choice, report naming and project-verifier use. Behavior keeps product code read-only and owns the structured report.",
+      "adaptation": "Carry PE Verify as the Behavior method behind the Atlas Verify selector. Preserve the complete report engine and root support paths. Adapt executor/review handoffs, QA-list discovery, browser-driver choice, report naming and project-verifier use. Scope settles browser access, test data and side-effect consent in one question, so skipped means unobtainable or declined. Behavior keeps product code read-only and owns the structured report.",
       "consumers": [
         "atlas-verify"
       ],
