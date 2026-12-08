@@ -64,9 +64,9 @@ Decide per item, at run time. A list entry may carry a hint ("— browser"); mos
 - **mixed** — both: a behavior in the browser plus the code path behind it.
 
 In feature mode and when selecting, bias is liberal: run any check the change can
-plausibly affect. `skipped` means the check could not be run (no browser, no
-fixture, no access) and its `summary` says why; choosing not to run an entry is
-`not-run`, which exists only in selective runs.
+plausibly affect. `skipped` means the check could not be run after Scope: no browser,
+or access or data the user could not provide or declined; its `summary` says which.
+Choosing not to run an entry is `not-run`, which exists only in selective runs.
 
 ## Orchestrate with what exists
 
@@ -88,6 +88,11 @@ fragment shaped by the contract; the orchestrator assembles `report.json`, sets
    Check the available browser driver once, following [Evidence](evidence.md).
    When none is available, offer installation and continue code checks; without an
    available browser, browser items report `skipped` with the reason.
+   For browser items, list what reaching the behavior needs: environment, account and
+   sign-in route, test data, and any writes or messages a check would cause. Obtain
+   what the user's or project's instructions provide; ask for the rest, with consent
+   for those side effects, in one question before running. Prefer the local
+   environment or one the user named, and data the run creates.
 2. **Classify** each check as above.
 3. **Run.** Browser items per `references/evidence.md`: a recording, three to six
    checkpoints with stills, one-line narration each. Code items: the command or the
@@ -99,6 +104,8 @@ fragment shaped by the contract; the orchestrator assembles `report.json`, sets
 5. **Report in chat:** the path, the selection and its basis for list runs, counts by
    status, and one line per fail or flag. Return failures with their evidence to the
    selected executor, or to the user when this is a standalone verification.
+   When skipped items carry the behavior the request is about, lead with that: the
+   behavior is unverified, and name what would unblock it.
 
 ## Handoffs
 
