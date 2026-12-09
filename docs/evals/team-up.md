@@ -18,6 +18,9 @@ These are observable acceptance cases, not completed model trials. Record the ha
 | Missing input or failed tool | Resolve the input or tool issue directly. |
 | First result meets acceptance criteria | Finish without further escalation. |
 | Suitable custom role fixes its model or effort | Preserve those fixed settings. |
+| Review, audit, second-opinion or council-judge seat, including a Standards pass | Start at the review-seat floor; never assign Haiku or Luna. |
+| Spec or other behavior-tracing review seat | Start at the behavior-tracing floor. |
+| Narrow bounded check feeding a capable reviewer | Haiku or Luna may run it; the reviewer owns the verdict. |
 | User explicitly requests a supported model or effort | Honor the request ahead of the ladder. |
 | User explicitly requests an unsupported model or effort | Explain the limitation and resolve the alternative before dispatch. |
 | Display name has no confirmed harness identifier or alias | Resolve the identifier before dispatch rather than inventing one. |
