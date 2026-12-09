@@ -549,7 +549,7 @@
       "license": "sources/upstream/code-review/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-review/references/code/code-review.md",
-      "adaptation": "Atlas review adaptations on the pinned upstream baseline; the historical fork-origin revision is unknown. Scope covers branch, PR, commit and working-tree changes. Spec sources follow Atlas intent and tracking records, and Spec verifies tracking claims. Standards discovery adds AGENTS.md and CLAUDE.md and checks comments against the repository comment policy. Reviewer selection defers to Team Up, with the stronger reviewer on Spec. Other upstream wording, the smell baseline, foreground dispatch and aggregation stay verbatim.",
+      "adaptation": "Atlas review adaptations on the pinned upstream baseline; the historical fork-origin revision is unknown. Scope covers branch, PR, commit and working-tree changes. Spec sources follow Atlas intent and tracking records, and Spec verifies tracking claims. Standards discovery adds AGENTS.md and CLAUDE.md and checks comments against the repository comment policy. Reviewer selection defers to Team Up's review floors, with the stronger reviewer on Spec. Other upstream wording, the smell baseline, foreground dispatch and aggregation stay verbatim.",
       "consumers": [
         "atlas-review"
       ],
