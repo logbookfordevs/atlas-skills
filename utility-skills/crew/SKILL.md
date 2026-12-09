@@ -10,6 +10,8 @@ You are the **coordinator**: you split the work, staff the crew, keep the board 
 
 Members are separate agent chats I can open and steer: T3 threads where available, otherwise background subagents you can message again. If the host offers neither, tell me before starting. Choose each member's model and effort through Team Up's selection policy.
 
+When I ask for subagents, use them even where threads are available. I then steer members only through you. Members usually cannot message each other, so relay each verifier's findings to its worker and the worker's fixes back. Resume a member by messaging it; when the host cannot resume one, start a fresh member whose brief points to its board entry and last verified commit.
+
 ## Roles
 
 - **Worker:** owns a slice, meaning what it may change (files, tickets, scenes, shots, assets), what it leaves alone and its done predicate. Give it its own branch and worktree when slices could collide. Code slices are built with `engineering-principles`, test-first at agreed test seams; creative slices are checked by rendering, playing or listening to the output against the brief and references. Either way it checks as it goes and brings consequential trade-offs or conflicts with its brief to you. Before verification it merges the integration branch tip into its own branch.
@@ -41,4 +43,4 @@ A round closes whenever every slice on the board is merged and verified or block
 
 ## 4. Finish
 
-The crew stays up between rounds and finishes only when I say so. Then tell me which member chats are still open and archive them once I agree. Delivery follows the task's existing authority.
+The crew stays up between rounds and finishes only when I say so. Then settle every member thread and this coordinator thread, or stop any subagents still running, and tell me what you closed. Delivery follows the task's existing authority.
