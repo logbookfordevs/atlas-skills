@@ -1,10 +1,10 @@
 # Project verifiers
 
-A project-local verifier owns app-specific launch, doctor, driving, feature-map and cleanup knowledge. Keep it usable directly, without a copied Atlas report engine. Select Create or Maintain when reusable assets are the requested outcome; Behavior checks can use existing recipes without modifying them.
+A project-local verifier owns app-specific launch, doctor, driving, feature-map and cleanup knowledge. Keep it usable directly, without a copied Atlas report engine. Select App Driver when reusable assets are the requested outcome; Behavior checks can use existing recipes without modifying them.
 
 ## Scope and live sessions
 
-Create and Maintain write only the selected verifier directory. Startup failures in product code are reported to the implementation executor. Disposable scaffolding is limited to verification-owned state and has explicit cleanup. Real messages, purchases or other external effects require the task's authorization; use isolated test data and environments within that scope.
+App Driver writes only the selected verifier directory. Startup failures in product code are reported to the implementation executor. Disposable scaffolding is limited to verification-owned state and has explicit cleanup. Real messages, purchases or other external effects require the task's authorization; use isolated test data and environments within that scope.
 
 One coordinator owns driving and cleanup for a shared app instance. Parallel source readers are read-only; parallel drivers need isolated instances and data. Follow the verifier's doctor/reset rules, tear down what the run started, and confirm evidence survives cleanup.
 

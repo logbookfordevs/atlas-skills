@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Rename Atlas Verifiers' modes by what they produce: App Driver (formerly Create and Maintain) and Property Check (formerly Formal Create and Formal Maintain). Each mode now creates or refreshes its asset based on what the project already holds.
 - Retire Atlas Debug. Matt Pocock’s Diagnosing Bugs installs directly in the shared stack, and Scout uses it for bug tickets without a lead.
 
 - Restore April Zhu’s original description for Playable; its only adaptation is manual-only invocation.

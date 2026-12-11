@@ -88,11 +88,10 @@ fragment shaped by the contract; the orchestrator assembles `report.json`, sets
    Check the available browser driver once, following [Evidence](evidence.md).
    When none is available, offer installation and continue code checks; without an
    available browser, browser items report `skipped` with the reason.
-   For browser items, list what reaching the behavior needs: environment, account and
-   sign-in route, test data, and any writes or messages a check would cause. Obtain
-   what the user's or project's instructions provide; ask for the rest, with consent
-   for those side effects, in one question before running. Prefer the local
-   environment or one the user named, and data the run creates.
+   For browser items, ask in one question before running for what the user's or
+   project's instructions don't name: environment, the way through any gate (account,
+   sign-in route) and consent for writes or messages a check causes. Offer what you
+   find as choices. Prefer local environments and data the run creates.
 2. **Classify** each check as above.
 3. **Run.** Browser items per `references/evidence.md`: a recording, three to six
    checkpoints with stills, one-line narration each. Code items: the command or the

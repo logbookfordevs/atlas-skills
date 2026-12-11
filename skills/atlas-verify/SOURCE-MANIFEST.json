@@ -38,7 +38,7 @@
       "input": "skills/atlas-verifiers/references/project-verifiers.md",
       "target": "references/project-verifiers.md",
       "classification": "atlas-authored",
-      "carriedSha256": "3bdb48f1fc52bfa3d6d4ea673db2f43dee7df2c1ea0d9f7e7cc4d883b3bf96b5"
+      "carriedSha256": "0be63b5e86ec8dd78932afccb61f894e6c8ef4ea6083213d7660e4f84ed9361f"
     }
   ],
   "dependencies": [
@@ -191,10 +191,10 @@
       ],
       "sourceSha256": "18a7611a2dfa5a977000eb4223cb3e917b98c8ead0b8b9dce9fe2baba26379aa",
       "carriedPath": "references/behavior.md",
-      "carriedSha256": "24587e1c56d58c4d31f21c08e03e2021bb341735e123d716703bfcbbec05904c",
+      "carriedSha256": "7d84740787e507dbbfbcb685cc53af3fc870cdef056c46b70ac6591280111783",
       "licensePath": "licenses/pe-verify.txt",
       "licenseSha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
-      "adaptation": "Carry PE Verify as the Behavior method behind the Atlas Verify selector. Preserve the complete report engine and root support paths. Adapt executor/review handoffs, QA-list discovery, browser-driver choice, report naming and project-verifier use. Scope settles browser access, test data and side-effect consent in one question, so skipped means unobtainable or declined. Behavior keeps product code read-only and owns the structured report.",
+      "adaptation": "Carry PE Verify as the Behavior method behind the Atlas Verify selector. Preserve the complete report engine and root support paths. Adapt executor/review handoffs, QA-list discovery, browser-driver choice, report naming and project-verifier use. Scope asks in one question for the environment, the way through any gate (account, sign-in route) and side-effect consent that the user's or project's instructions don't name; found options are offered as choices. Skipped means unobtainable or declined. Behavior keeps product code read-only and owns the structured report.",
       "licenseSpdx": "Apache-2.0",
       "adoptedAt": "2026-10-14",
       "rulings": [
@@ -206,7 +206,7 @@
         "verify-performance-evidence"
       ],
       "patch": "sources/patches/pe-verify.patch",
-      "patchSha256": "8763760c997c5ed5f62d3d5fbef96bf126fef6e55e6e2f0362f4712d3e88cbf8"
+      "patchSha256": "8067964ebd141cbbb7348c34fdeae6bd13b596999532636c4d532e9c8882572b"
     },
     {
       "id": "pstack-benchmark-checklist",
@@ -342,8 +342,8 @@
   "files": {
     "SKILL.md": "9f6e990092f80508779a15cf3aac49789db3871bdcc64037d9c3d03104245ae4",
     "agents/openai.yaml": "d325b63ea9503ab25ac2950f68530f4675a0db95755c90df5a555f88e638251c",
-    "references/project-verifiers.md": "3bdb48f1fc52bfa3d6d4ea673db2f43dee7df2c1ea0d9f7e7cc4d883b3bf96b5",
-    "references/behavior.md": "24587e1c56d58c4d31f21c08e03e2021bb341735e123d716703bfcbbec05904c",
+    "references/project-verifiers.md": "0be63b5e86ec8dd78932afccb61f894e6c8ef4ea6083213d7660e4f84ed9361f",
+    "references/behavior.md": "7d84740787e507dbbfbcb685cc53af3fc870cdef056c46b70ac6591280111783",
     "licenses/pe-verify.txt": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
     "assets/report-template.html": "1930221f277f20c83f263539ed9d429e92396e76633805214d9fb7b4c48f7721",
     "assets/report.schema.json": "684b3c117fb07b436222793549c64431dbd81730e02ef1635753ab492d5324de",

@@ -12,11 +12,11 @@ Read the selected methods before planning or performing their work. Combine meth
 
 | Method | Outcome | Read and follow |
 | --- | --- | --- |
-| Create | A reusable project skill for launching and driving the real app, with evidence recipes and a feature map | [Project verifiers](references/project-verifiers.md), then [Create](references/create/create-verification-skill.md) |
-| Maintain | Bring an existing app-driving skill, harness and feature map back in line with the app | [Project verifiers](references/project-verifiers.md), then [Maintain](references/maintain/maintain-verification-skill.md) |
-| Formal Create | Build reusable checks for important properties, with explicit tools, bounds, assumptions and code coverage | [Formal Create](references/formal-create/formal-create.md) |
-| Formal Maintain | Reconcile existing formal checks with changed code, distinguishing verification drift from product bugs | [Formal Maintain](references/formal-maintain/formal-maintain.md) |
+| App Driver | A reusable project skill for launching, signing in to and driving the real app, with evidence recipes and a feature map | [Project verifiers](references/project-verifiers.md), then [Create](references/create/create-verification-skill.md) or, when one exists, [Maintain](references/maintain/maintain-verification-skill.md) |
+| Property Check | Reusable checks that a property holds in every case within stated bounds, with explicit tools, assumptions and code coverage | [Create](references/formal-create/formal-create.md) or, when checks exist, [Maintain](references/formal-maintain/formal-maintain.md) |
 
-Create and Maintain write verification assets. Formal methods may introduce temporary defects to prove checks can fail; restore those experiments before handoff and preserve existing product changes. Product repairs require implementation authority. Keep each method's evidence and deliverable contract, including bounds, assumptions and unverified coverage.
+Each method creates a new asset or brings an existing one back in line with the code; choose by inspecting the project, not by asking. Maintaining property checks distinguishes verification drift from product bugs.
+
+Both methods write verification assets. Property Check may introduce temporary defects to prove checks can fail; restore those experiments before handoff and preserve existing product changes. Product repairs require implementation authority. Keep each method's evidence and deliverable contract, including bounds, assumptions and unverified coverage.
 
 Running QA, UI stress checks or performance measurements belongs to Atlas Verify. Reusable app-driving skills remain usable directly; they do not require a copied Atlas report engine.
