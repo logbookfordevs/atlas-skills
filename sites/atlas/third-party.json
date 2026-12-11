@@ -99,7 +99,7 @@
       {
         "skill": "atlas-verifiers",
         "required": true,
-        "condition": "When Formal Create selects a TLA+ model, use independently installed Statechart to read model-checking results. If unavailable, report the gap and offer targeted installation before dependent work."
+        "condition": "When Property Check selects a TLA+ model, use independently installed Statechart to read model-checking results. If unavailable, report the gap and offer targeted installation before dependent work."
       }
     ]
   },

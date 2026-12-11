@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index f5bd8b1..c4880bf 100644
+index f5bd8b1..4b182e2 100644
 --- a/source.md
 +++ b/source.md
 @@ -1,22 +1,24 @@
@@ -73,7 +73,7 @@ index f5bd8b1..c4880bf 100644
  Use the running harness as it is: parallel subagents when they exist, a cheaper model
  for quick code checks and a stronger one for browser or multi-step checks where the
  choice exists, sequential execution when nothing else is available. Never require a
-@@ -79,23 +85,30 @@ fragment shaped by the contract; the orchestrator assembles `report.json`, sets
+@@ -79,23 +85,29 @@ fragment shaped by the contract; the orchestrator assembles `report.json`, sets
  
  1. **Scope.** Name the mode, the target (a feature, or the list and its path), the
     commit, and how the product will be reached (local server, built artifact, CLI).
@@ -83,11 +83,10 @@ index f5bd8b1..c4880bf 100644
 +   Check the available browser driver once, following [Evidence](evidence.md).
 +   When none is available, offer installation and continue code checks; without an
 +   available browser, browser items report `skipped` with the reason.
-+   For browser items, list what reaching the behavior needs: environment, account and
-+   sign-in route, test data, and any writes or messages a check would cause. Obtain
-+   what the user's or project's instructions provide; ask for the rest, with consent
-+   for those side effects, in one question before running. Prefer the local
-+   environment or one the user named, and data the run creates.
++   For browser items, ask in one question before running for what the user's or
++   project's instructions don't name: environment, the way through any gate (account,
++   sign-in route) and consent for writes or messages a check causes. Offer what you
++   find as choices. Prefer local environments and data the run creates.
  2. **Classify** each check as above.
  3. **Run.** Browser items per `references/evidence.md`: a recording, three to six
     checkpoints with stills, one-line narration each. Code items: the command or the

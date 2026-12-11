@@ -37,7 +37,7 @@ Select checks from the task and material uncertainty; Tracking does not select v
 
 | Skill | Methods and selection |
 | --- | --- |
-| `atlas-verifiers` | **Create:** build a reusable app-driving verifier and feature map. **Maintain:** refresh that verifier against source and live behavior. **Formal Create:** build reusable property checks with a suitable model checker or code-level verifier. **Formal Maintain:** bring those checks back in sync with changed code. Select from the requested outcome and project context; explain and recommend options when the user describes only a problem, and obtain a choice when approaches imply materially different work. This manual skill can be selected within Atlas Mode; ordinary QA stays in Atlas Verify. |
+| `atlas-verifiers` | **App Driver:** build a reusable app-driving verifier and feature map, or refresh an existing one against source and live behavior. **Property Check:** build reusable property checks with a suitable model checker or code-level verifier, or bring existing checks back in sync with changed code. Select from the requested outcome and project context; explain and recommend options when the user describes only a problem, and obtain a choice when approaches imply materially different work. This manual skill can be selected within Atlas Mode; ordinary QA stays in Atlas Verify. |
 
 ## Coordinate and improve the work
 

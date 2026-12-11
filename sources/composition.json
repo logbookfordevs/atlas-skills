@@ -1049,7 +1049,7 @@
       "method": "skills/atlas-verify/references/behavior.md",
       "carriedPath": "references/behavior.md",
       "patch": "sources/patches/pe-verify.patch",
-      "adaptation": "Carry PE Verify as the Behavior method behind the Atlas Verify selector. Preserve the complete report engine and root support paths. Adapt executor/review handoffs, QA-list discovery, browser-driver choice, report naming and project-verifier use. Scope settles browser access, test data and side-effect consent in one question, so skipped means unobtainable or declined. Behavior keeps product code read-only and owns the structured report.",
+      "adaptation": "Carry PE Verify as the Behavior method behind the Atlas Verify selector. Preserve the complete report engine and root support paths. Adapt executor/review handoffs, QA-list discovery, browser-driver choice, report naming and project-verifier use. Scope asks in one question for the environment, the way through any gate (account, sign-in route) and side-effect consent that the user's or project's instructions don't name; found options are offered as choices. Skipped means unobtainable or declined. Behavior keeps product code read-only and owns the structured report.",
       "consumers": [
         "atlas-verify"
       ],
@@ -1474,7 +1474,7 @@
       "method": "skills/atlas-verifiers/references/create/create-verification-skill.md",
       "carriedPath": "references/create/create-verification-skill.md",
       "patch": "sources/patches/pstack-create-verification-skill.patch",
-      "adaptation": "Bound generator writes to the project verifier directory, report product startup failures instead of repairing them, distinguish unmet prerequisites from verified regressions, and route maintenance to the bundled method. Preserve self-proof, cleanup and the complete feature-map examples.",
+      "adaptation": "Bound generator writes to the project verifier directory, report product startup failures instead of repairing them, distinguish unmet prerequisites from verified regressions, record the user's chosen sign-in access, and route maintenance to the bundled method. Preserve self-proof, cleanup and the complete feature-map examples.",
       "consumers": [
         "atlas-verifiers"
       ],
@@ -4100,7 +4100,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "method": "skills/atlas-verifiers/references/formal-create/formal-create.md",
       "carriedPath": "references/formal-create/formal-create.md",
-      "adaptation": "Resolve Formal Maintain through its bundled method. Keep Statechart an independently installed conditional dependency for TLA+ results and generated verifier instructions; report missing availability before dependent work. Update bundled reference links for ordinary Markdown filenames.",
+      "adaptation": "Resolve Property Check maintenance through its bundled method. Keep Statechart an independently installed conditional dependency for TLA+ results and generated verifier instructions; report missing availability before dependent work. Update bundled reference links for ordinary Markdown filenames.",
       "consumers": [
         "atlas-verifiers"
       ],
@@ -6046,7 +6046,7 @@
           "id": "statechart",
           "relationship": "behavioral",
           "required": true,
-          "condition": "When Formal Create selects a TLA+ model, use independently installed Statechart to read model-checking results. If unavailable, report the gap and offer targeted installation before dependent work."
+          "condition": "When Property Check selects a TLA+ model, use independently installed Statechart to read model-checking results. If unavailable, report the gap and offer targeted installation before dependent work."
         }
       ]
     },
