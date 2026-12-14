@@ -21,6 +21,8 @@ When I ask for subagents, use them even where threads are available. I then stee
 
 One markdown file outside the repository, its path in every brief, written only by you. It holds each member's brief and status (active, waiting, blocked, done), handoffs, decisions and blockers, as context pointers to the spec, tickets and commits rather than copies. Members report status and handoffs to you and read the board when they start. The board is the record, not the messenger: wake a member by messaging it.
 
+Keep a **Direction** section on the board too: my instructions and preferences in my words, the current vision, decisions I made in chat and questions waiting on me. Update it when I give direction, not at round end. After a compaction, handoff or resumed session, re-read the whole board before acting.
+
 ## 1. Plan
 
 Split the work into slices from whatever I give you: tickets, a spec or just our conversation. Post the first crew to me in a few lines (each member and its slice, the verifier pairings, the board path and the integration branch) and start; I redirect it whenever I want.
