@@ -5572,7 +5572,7 @@
           "id": "implement",
           "relationship": "behavioral",
           "required": true,
-          "condition": "Code worker threads start with /implement, which reviews each slice and reports its PR to the coordinator."
+          "condition": "Code worker threads start with $implement, which reviews each slice and reports its PR to the coordinator."
         },
         {
           "id": "atlas-review",

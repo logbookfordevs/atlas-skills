@@ -19,7 +19,7 @@
       "id": "implement",
       "relationship": "behavioral",
       "required": true,
-      "condition": "Code worker threads start with /implement, which reviews each slice and reports its PR to the coordinator."
+      "condition": "Code worker threads start with $implement, which reviews each slice and reports its PR to the coordinator."
     },
     {
       "id": "atlas-review",
@@ -37,7 +37,7 @@
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "2ae5abb8a157c4eb150e253741adb0e16741cab0c4a6c1ed4cc71321ab68ecb1",
+    "SKILL.md": "4f7379764847ab064ddddeecb2db5f044d68d856a4e6ea77e6914558b17f5814",
     "agents/openai.yaml": "6509aebb44985afc7cbe5e1ed3f9ae3e5de1fb7ca896b62bd0592b2adc37e4e0"
   }
 }
