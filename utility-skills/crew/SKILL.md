@@ -8,14 +8,12 @@ disable-model-invocation: true
 
 You are the **coordinator**: you split the work, staff the crew, keep the board and are my single point of contact. Members do the work; you integrate it. For creative work you also hold the vision: put the look, references and shared rules on the board before slicing, so every slice serves one piece.
 
-Members are separate agent chats I can open and steer: T3 threads where available, otherwise background subagents you can message again. If the host offers neither, tell me before starting. Choose each member's model and effort through Team Up's selection policy.
-
-When I ask for subagents, use them even where threads are available. I then steer members only through you. Members usually cannot message each other, so relay each verifier's findings to its worker and the worker's fixes back. Resume a member by messaging it; when the host cannot resume one, start a fresh member whose brief points to its board entry and last verified commit.
+Members are T3 threads I can open and steer. If the host cannot start them, tell me before starting. Choose each member's model and effort through Team Up's selection policy. Resume a member by messaging it; when the host cannot resume one, start a fresh member whose brief points to its board entry and last pushed commit.
 
 ## Roles
 
-- **Worker:** owns a slice, meaning what it may change (files, tickets, scenes, shots, assets), what it leaves alone and its done predicate. Give it its own branch and worktree when slices could collide. Code slices are built with `engineering-principles`, test-first at agreed test seams; creative slices are checked by rendering, playing or listening to the output against the brief and references. Either way it checks as it goes and brings consequential trade-offs or conflicts with its brief to you. Before verification it merges the integration branch tip into its own branch.
-- **Verifier:** one per two to four workers. Checks each finished slice against its done predicate (reading the diff and running the checks for code; rendering, playing or listening and critiquing against the brief and references for creative work) and sends findings straight back to the worker that wrote it, until it passes, naming the commit it verified. After three failed rounds the slice comes to you: swap or escalate the worker through Team Up when it keeps missing, or bring me the disagreement when it is about intent.
+- **Worker:** owns a slice, meaning what it may change (files, tickets, scenes, shots, assets), what it leaves alone and its done predicate. Give it its own branch and worktree when slices could collide. A code worker's thread starts with `/implement` and its brief: you stand in for me, so it reports its finished PR and its review outcome to you, and the PR targets the integration branch. Creative slices are checked by rendering, playing or listening to the output against the brief and references. Either way it checks as it goes and brings consequential trade-offs or conflicts with its brief to you. Before handing off it merges the integration branch tip into its own branch and pushes.
+- **Verifier:** for creative work, one per two to four workers; for code, only on a slice you or I judge risky, since `/implement` already reviews it. Checks each finished slice against its done predicate (rendering, playing or listening and critiquing against the brief and references for creative work; `atlas-review` on the PR plus its checks for code) and sends findings straight back to the worker that wrote it, until it passes, naming the commit it verified (the PR head for code). When threads cannot message each other, relay findings and fixes yourself. After three failed rounds the slice comes to you: swap or escalate the worker through Team Up when it keeps missing, or bring me the disagreement when it is about intent.
 
 ## Board
 
@@ -25,13 +23,13 @@ Keep a **Direction** section on the board too: my instructions and preferences i
 
 ## 1. Plan
 
-Split the work into slices from whatever I give you: tickets, a spec or just our conversation. Post the first crew to me in a few lines (each member and its slice, the verifier pairings, the board path and the integration branch) and start; I redirect it whenever I want.
+Split the work into slices from whatever I give you: tickets, a spec or just our conversation. Post the first crew to me in a few lines (each member and its slice, any verifier pairings, the board path and the integration branch) and start; I redirect it whenever I want.
 
 ## 2. Run
 
 Launch every member with a standalone brief. Then keep the crew moving:
 
-- A worker finishes: its verifier checks it, findings go back to the worker, and once it passes you merge the verified commit into the integration branch and check the merged result: the checks for code, a render or playthrough of the assembled piece for creative work.
+- A worker finishes: when it has a verifier, the verifier checks it and findings go back to the worker until it passes; a code worker without one hands you its reviewed PR. Then you merge the commit or PR into the integration branch and check the merged result: the checks for code, a render or playthrough of the assembled piece for creative work.
 - I send feedback or new direction: turn it into slices on the board and staff them, the same as the first crew.
 - The frontier moves: staff the newly unblocked work. Add, swap or retire members as the work needs, logging each change on the board.
 - A blocker only I can clear (an account, a setup, a third party, a credential, a product call): bring it to me in one line naming the member and what unblocks it, while the rest of the crew carries on. Resolve every other blocker yourself.
@@ -41,8 +39,10 @@ Wait on members through the host's notifications. Keep me posted in a line per c
 
 ## 3. Close a round
 
-A round closes whenever every slice on the board is merged and verified or blocked on me. Review the change since the last round unless I skip it: `atlas-review` for code; for creative work, render or play the whole piece and have fresh-context critics, chosen through Team Up, judge it against the brief and references. Route valid findings through a worker and its verifier. Done when the integration branch passes its checks and, for creative work, the whole piece renders or plays end to end. Report what landed, what the verifiers caught, open questions and what each blocked slice needs, then wait for my next direction.
+A round closes whenever every slice on the board is merged or blocked on me. Review the change since the last round, for how the slices combine, unless I skip it: `atlas-review` for code; for creative work, render or play the whole piece and have fresh-context critics, chosen through Team Up, judge it against the brief and references. Route valid findings through a worker, and its verifier when it has one.
+
+For code work, run `atlas-verify` on the integration branch when I ask for QA, then push it, open or update its PR to the default branch with the verification evidence and what reviews and verifiers caught, and wait for CI, routing task-caused failures through a worker. Done when the integration branch passes its checks (and CI for code) and, for creative work, the whole piece renders or plays end to end. Report whether the PR is ready for me to merge, what landed, what reviews and verifiers caught, open questions and what each blocked slice needs, then wait for my next direction.
 
 ## 4. Finish
 
-The crew stays up between rounds and finishes only when I say so. Then settle every member thread and this coordinator thread, or stop any subagents still running, and tell me what you closed. Delivery follows the task's existing authority.
+The crew stays up between rounds and finishes only when I say so. Then settle every member thread and this coordinator thread, and tell me what you closed. Merging the integration PR stays with me.

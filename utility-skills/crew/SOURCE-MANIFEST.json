@@ -16,22 +16,28 @@
       "condition": "For choosing each crew member's model and effort through Team Up's selection policy."
     },
     {
-      "id": "engineering-principles",
+      "id": "implement",
       "relationship": "behavioral",
       "required": true,
-      "condition": "For code slices: each worker's implementation, test-first at agreed test seams."
+      "condition": "Code worker threads start with /implement, which reviews each slice and reports its PR to the coordinator."
     },
     {
       "id": "atlas-review",
       "relationship": "behavioral",
       "required": true,
-      "condition": "For the round review of code work unless the user skips it."
+      "condition": "For the round review of code work unless the user skips it, and for a verifier on a risky code slice."
+    },
+    {
+      "id": "atlas-verify",
+      "relationship": "behavioral",
+      "required": false,
+      "condition": "When the user asks for QA on the integration branch."
     }
   ],
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "06321d9a0aa6383eee65726f98a4fe046d305be76e1cc76d5ae3b7eb8d33953f",
+    "SKILL.md": "2ae5abb8a157c4eb150e253741adb0e16741cab0c4a6c1ed4cc71321ab68ecb1",
     "agents/openai.yaml": "6509aebb44985afc7cbe5e1ed3f9ae3e5de1fb7ca896b62bd0592b2adc37e4e0"
   }
 }
