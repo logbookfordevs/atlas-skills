@@ -146,7 +146,7 @@
         {
           "skill": "crew",
           "required": true,
-          "condition": "For each verifier's slice review, and for the round review of code work unless the user skips it."
+          "condition": "For the round review of code work unless the user skips it, and for a verifier on a risky code slice."
         },
         {
           "skill": "ticket-graph",
@@ -380,7 +380,7 @@
         {
           "skill": "crew",
           "required": true,
-          "condition": "Code worker threads start with /implement, reporting their PR to the coordinator."
+          "condition": "Code worker threads start with /implement, which reviews each slice and reports its PR to the coordinator."
         },
         {
           "skill": "atlas-mode",
