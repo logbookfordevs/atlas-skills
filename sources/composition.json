@@ -5569,16 +5569,22 @@
           "condition": "For choosing each crew member's model and effort through Team Up's selection policy."
         },
         {
-          "id": "engineering-principles",
+          "id": "implement",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For code slices: each worker's implementation, test-first at agreed test seams."
+          "condition": "Code worker threads start with /implement, reporting their PR to the coordinator."
         },
         {
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For the round review of code work unless the user skips it."
+          "condition": "For each verifier's slice review, and for the round review of code work unless the user skips it."
+        },
+        {
+          "id": "atlas-verify",
+          "relationship": "behavioral",
+          "required": false,
+          "condition": "When the user asks for QA on the integration branch."
         }
       ],
       "directory": "utility-skills/crew"
