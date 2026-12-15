@@ -577,7 +577,7 @@
     }
   ],
   "files": {
-    "SKILL.md": "d562b40cd36d0b86416f62adc96b1bc2cf64b7a794dacb0690a81d3db8e9a8d1",
+    "SKILL.md": "8e9847e4eea80507af728d97bea135eeac63fb6f9b5df54a7632d70cb87620be",
     "agents/openai.yaml": "d630294f262a5b68160c3eb861e0242f568b98696021a87f1317f770b998ed87",
     "references/tdd/tdd.md": "ce62a1a96ae6df6033be485d7ad5fc0089dbb2bf341331d9cd683b266ed3a93e",
     "licenses/tdd.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
