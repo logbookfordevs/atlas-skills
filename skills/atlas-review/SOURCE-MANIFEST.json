@@ -820,7 +820,7 @@
     }
   ],
   "files": {
-    "SKILL.md": "7518dedd8107dffe37a2b9fd5dbb7273b211d2620e97261e025c0f26510738b9",
+    "SKILL.md": "bfd44beea53a7ca9d32dc9bc9b802de4ea60df26db392cb026eb4be633d1e693",
     "agents/openai.yaml": "e2fe120651702da96d2cf7453a4465bbf9ea263fa8370b63aabe1d04a2aaa726",
     "references/accessibility/index.md": "21560657cf3fd8b03c5f2e28095ed0d2d72570d2d789caa36bcef0553c1b0b5f",
     "licenses/better-accessibility.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
