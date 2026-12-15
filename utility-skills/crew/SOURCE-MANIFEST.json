@@ -25,19 +25,19 @@
       "id": "atlas-review",
       "relationship": "behavioral",
       "required": true,
-      "condition": "For the round review of code work unless the user skips it, and for a verifier on a risky code slice."
+      "condition": "For the round review of code work unless the user skips it."
     },
     {
       "id": "atlas-verify",
       "relationship": "behavioral",
       "required": false,
-      "condition": "When the user asks for QA on the integration branch."
+      "condition": "For a code verifier proving a risky slice against its oracle, and for QA on the integration branch when the user asks."
     }
   ],
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "4f7379764847ab064ddddeecb2db5f044d68d856a4e6ea77e6914558b17f5814",
+    "SKILL.md": "92e3a699bce08f40b55272d8e40c3870e6ae174c1274ce55f8e3ce3da83d371d",
     "agents/openai.yaml": "6509aebb44985afc7cbe5e1ed3f9ae3e5de1fb7ca896b62bd0592b2adc37e4e0"
   }
 }

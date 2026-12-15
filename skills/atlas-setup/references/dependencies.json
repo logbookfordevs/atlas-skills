@@ -146,7 +146,7 @@
         {
           "skill": "crew",
           "required": true,
-          "condition": "For the round review of code work unless the user skips it, and for a verifier on a risky code slice."
+          "condition": "For the round review of code work unless the user skips it."
         },
         {
           "skill": "ticket-graph",
@@ -215,7 +215,7 @@
         {
           "skill": "crew",
           "required": false,
-          "condition": "When the user asks for QA on the integration branch."
+          "condition": "For a code verifier proving a risky slice against its oracle, and for QA on the integration branch when the user asks."
         },
         {
           "skill": "implement",
