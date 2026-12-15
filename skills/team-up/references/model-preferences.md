@@ -20,10 +20,10 @@ Rows run from least to most capable along the coding-benchmark cost/intelligence
 | 5 | GPT-6.1 Terra / medium | Opus 5.5 / medium | GPT-6.1 Terra / low |
 | 6 | GPT-6.1 Terra / high | Opus 5.5 / high | Haiku 5.5 / high |
 | 7 | GPT-6.1 Sol / high |  | GPT-6.1 Terra / medium |
-| 8 | GPT-6 Astra / high |  | GPT-6.1 Terra / high |
+| 8 | GPT-6.3 Astra / high |  | GPT-6.1 Terra / high |
 | 9 |  |  | GPT-6.1 Sol / high |
 | 10 |  |  | Gemini 4 Hydrogen / high |
 | 11 |  |  | Opus 5.5 / high |
-| 12 |  |  | GPT-6 Astra / high |
+| 12 |  |  | GPT-6.3 Astra / high |
 
 This is the Code only cost/intelligence frontier; non-reasoning, max and xhigh are excluded. The benchmark is a selection heuristic, not a task-success guarantee. Claude Sonnet and Opus variants were benchmarked “with fallback”; do not assume the host reproduces that configuration or equate unsupported effort labels.
