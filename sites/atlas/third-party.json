@@ -4,13 +4,7 @@
     "name": "Code Simplification",
     "source": "https://github.com/addyosmani/agent-skills",
     "command": "npx skills add https://github.com/addyosmani/agent-skills --skill code-simplification",
-    "consumers": [
-      {
-        "skill": "tracking-implementation",
-        "required": false,
-        "condition": "When the user authorizes a material simplification opportunity identified during tracked work."
-      }
-    ]
+    "consumers": []
   },
   {
     "id": "codebase-design",

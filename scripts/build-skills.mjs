@@ -5,8 +5,6 @@ import { fileURLToPath } from 'node:url';
 
 import { replayPatch } from './source-patches.mjs';
 
-import { setupDependencies } from './setup-dependencies.mjs';
-
 export const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 export const packageDirectory = workflow => {
@@ -82,19 +80,6 @@ export function composeSkills(root = repositoryRoot) {
       put(reference.target, read(reference.input));
       return { ...reference, classification: 'atlas-authored', carriedSha256: sha256(read(reference.input)) };
     });
-    const generatedReferences = (workflow.generatedReferences ?? []).map(reference => {
-      let bytes;
-      let inputs;
-      if (reference.generator === 'setup-dependencies') {
-        bytes = Buffer.from(json(setupDependencies(composition, JSON.parse(read('stacks/atlas.json')))));
-        inputs = ['sources/composition.json', 'stacks/atlas.json'];
-      } else if (reference.generator === 'stack-manifest') {
-        bytes = read('stacks/atlas.json');
-        inputs = ['stacks/atlas.json'];
-      } else throw new Error(`Unknown reference generator: ${reference.generator}`);
-      put(reference.target, bytes);
-      return { ...reference, inputs, carriedSha256: sha256(bytes) };
-    });
     const receipts = workflow.methods.map(id => {
       const source = sources.get(id);
       if (!source || !source.consumers.includes(workflow.id)) throw new Error(`Undeclared consumer: ${workflow.id}/${id}`);
@@ -140,7 +125,6 @@ export function composeSkills(root = repositoryRoot) {
     });
     const managedFiles = [...new Set([
       ...receipts.flatMap(source => [source.carriedPath, source.licensePath, ...source.supportingFiles.map(file => file.carriedPath), ...source.notices.map(file => file.carriedPath)]),
-      ...generatedReferences.map(reference => reference.target),
     ])];
     const directory = join(root, packageDirectory(workflow));
     const receiptPath = join(directory, 'SOURCE-MANIFEST.json');
@@ -158,7 +142,7 @@ export function composeSkills(root = repositoryRoot) {
       if (path !== 'SOURCE-MANIFEST.json' && !output.has(path) && !previousManaged.has(path)) put(path, readFileSync(join(directory, path)));
     }
     output.set('SOURCE-MANIFEST.json', Buffer.from(json({ version: 1, workflow: workflow.id, generated: true, managedFiles,
-      authoredInputs: [workflow.entry, workflow.agent, ...(workflow.authoredReferences ?? []).map(reference => reference.input)], authoredReferences, ...(generatedReferences.length ? { generatedReferences } : {}), dependencies: workflow.dependencies, sources: receipts,
+      authoredInputs: [workflow.entry, workflow.agent, ...(workflow.authoredReferences ?? []).map(reference => reference.input)], authoredReferences, dependencies: workflow.dependencies, sources: receipts,
       rulings: (composition.rulings ?? []).filter(ruling => ruling.owner === workflow.id),
       files: Object.fromEntries([...output].map(([path, bytes]) => [path, sha256(bytes)])) })));
     packages.set(workflow.id, output);

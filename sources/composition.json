@@ -604,41 +604,6 @@
       "patch": "sources/patches/review-animations.patch"
     },
     {
-      "id": "show-me",
-      "owner": "tracking-implementation",
-      "classification": "verbatim",
-      "upstream": {
-        "repository": "https://github.com/humanlayer/skills",
-        "commit": "ca7c8088db69e315a8b2deea43820270457f8f3c",
-        "path": "plugins/show-me/skills/show-me/SKILL.md",
-        "licensePath": "LICENSE",
-        "trackingRef": "main"
-      },
-      "snapshot": "sources/upstream/show-me/source.md",
-      "sourceSha256": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100",
-      "license": "sources/upstream/show-me/LICENSE",
-      "licenseSha256": "5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f",
-      "method": "sources/upstream/show-me/source.md",
-      "adaptation": "Complete Show Me source preserved verbatim, including manual invocation frontmatter and examples. Tracking loads its method when creating or updating the Implementation Record, to govern artifact presentation throughout the work. Required state, evidence and acceptance remain governed by Tracking. The independent Show Me skill remains unchanged; host-specific artifact opening uses the caller\u2019s supported mechanism.",
-      "consumers": [
-        "tracking-implementation"
-      ],
-      "rulings": [
-        "tracking-show-me-handoff"
-      ],
-      "carriedPath": "references/show-me.md",
-      "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-06",
-      "supportingFiles": [
-        {
-          "relativePath": "agents/openai.yaml",
-          "upstreamPath": "plugins/show-me/skills/show-me/agents/openai.yaml",
-          "snapshot": "sources/upstream/show-me/supporting/agents/openai.yaml",
-          "sourceSha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
-        }
-      ]
-    },
-    {
       "id": "better-accessibility",
       "owner": "Jakub Krehel",
       "classification": "patched",
@@ -1700,11 +1665,10 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "method": "utility-skills/writing-for-humans/references/unslop/unslop.md",
       "carriedPath": "references/unslop/unslop.md",
-      "adaptation": "Share one editorial catalog across Writing for Humans, Explain and Tracking Audit Trail. Apply patterns within the requested genre and author voice; keep factual qualifications, citations, quotations and exact technical strings. Keep stable rule IDs.",
+      "adaptation": "Share one editorial catalog across Writing for Humans and Explain. Apply patterns within the requested genre and author voice; keep factual qualifications, citations, quotations and exact technical strings. Keep stable rule IDs.",
       "consumers": [
         "atlas-explain",
-        "writing-for-humans",
-        "tracking-implementation"
+        "writing-for-humans"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
@@ -2218,49 +2182,6 @@
       "adoptedAt": "2026-11-18",
       "rulings": [
         "human-writing-technical-contract"
-      ]
-    },
-    {
-      "id": "pstack-show-me-your-work",
-      "owner": "tracking-implementation",
-      "classification": "patched",
-      "upstream": {
-        "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
-        "path": "skills/show-me-your-work/SKILL.md",
-        "licensePath": "LICENSE",
-        "trackingRef": "main"
-      },
-      "snapshot": "sources/upstream/pstack-show-me-your-work/source.md",
-      "sourceSha256": "c681a767b7b59d064ee721b38afa6148cbdbc06f6392c0b7e23bd72840fb3098",
-      "license": "sources/upstream/pstack-show-me-your-work/LICENSE",
-      "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-      "method": "skills/tracking-implementation/references/audit-trail/audit-trail.md",
-      "carriedPath": "references/audit-trail/audit-trail.md",
-      "patch": "sources/patches/pstack-show-me-your-work.patch",
-      "adaptation": "Select Audit Trail explicitly within Tracking, keeping one canonical state home and a linked append-only TSV. Preserve the full format, run ownership and helper/template. Use bundled Unslop and the evidence principle. Resolve transcript discovery and cross-family review against actual host capabilities with explicit gaps; Attention appears at checkpoint handoffs instead of every progress reply. Tracking retains commit, code-review and acceptance policy. Update bundled reference links for ordinary Markdown filenames.",
-      "consumers": [
-        "tracking-implementation"
-      ],
-      "supportingFiles": [
-        {
-          "snapshot": "sources/upstream/pstack-show-me-your-work/references/decision-log-template.tsv",
-          "relativePath": "references/decision-log-template.tsv",
-          "upstreamPath": "skills/show-me-your-work/references/decision-log-template.tsv",
-          "sourceSha256": "6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76"
-        },
-        {
-          "snapshot": "sources/upstream/pstack-show-me-your-work/scripts/log.sh",
-          "relativePath": "scripts/log.sh",
-          "upstreamPath": "skills/show-me-your-work/scripts/log.sh",
-          "sourceSha256": "a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e"
-        }
-      ],
-      "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
-      "rulings": [
-        "tracking-audit-trail-ownership",
-        "tracking-audit-trail-coverage"
       ]
     },
     {
@@ -5428,52 +5349,6 @@
       "directory": "utility-skills/writing-for-humans"
     },
     {
-      "id": "tracking-implementation",
-      "entry": "skills/tracking-implementation/SKILL.md",
-      "agent": "skills/tracking-implementation/agents/openai.yaml",
-      "methods": [
-        "show-me",
-        "pstack-show-me-your-work",
-        "pstack-unslop"
-      ],
-      "authoredReferences": [
-        {
-          "input": "skills/tracking-implementation/references/resume.md",
-          "target": "references/resume.md"
-        },
-        {
-          "input": "skills/tracking-implementation/references/review-guides.md",
-          "target": "references/review-guides.md"
-        }
-      ],
-      "dependencies": [
-        {
-          "id": "atlas-review",
-          "relationship": "behavioral",
-          "required": true,
-          "condition": "For automatic checkpoint review; Atlas Review owns method selection and execution, reusing adequate evidence for the same checkpoint and question."
-        },
-        {
-          "id": "plannotator",
-          "relationship": "tool",
-          "required": false,
-          "condition": "When available for interactive checkpoint diff review and local implementation-record annotation."
-        },
-        {
-          "id": "engineering-principles",
-          "relationship": "behavioral",
-          "required": false,
-          "condition": "When tracked implementation selects TDD or Source-Driven Development; record each selected method and its evidence; the Audit Trail's evidence preference cites its Encode Lessons in Structure principle."
-        },
-        {
-          "id": "code-simplification",
-          "relationship": "behavioral",
-          "required": false,
-          "condition": "When the user authorizes a material simplification opportunity identified during tracked work."
-        }
-      ]
-    },
-    {
       "id": "animated-driven-frontend",
       "entry": "skills/animated-driven-frontend/SKILL.md",
       "agent": "skills/animated-driven-frontend/agents/openai.yaml",
@@ -5652,29 +5527,6 @@
       "directory": "utility-skills/snap-out-of-it"
     },
     {
-      "id": "atlas-setup",
-      "entry": "skills/atlas-setup/SKILL.md",
-      "agent": "skills/atlas-setup/agents/openai.yaml",
-      "methods": [],
-      "dependencies": [],
-      "generatedReferences": [
-        {
-          "generator": "setup-dependencies",
-          "target": "references/dependencies.json"
-        },
-        {
-          "generator": "stack-manifest",
-          "target": "references/stack.json"
-        }
-      ],
-      "authoredReferences": [
-        {
-          "input": "skills/atlas-setup/references/cleanup.md",
-          "target": "references/cleanup.md"
-        }
-      ]
-    },
-    {
       "id": "atlas-to-spec",
       "entry": "skills/atlas-to-spec/SKILL.md",
       "agent": "skills/atlas-to-spec/agents/openai.yaml",
@@ -5763,7 +5615,7 @@
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": false,
-          "condition": "When implementation or refactoring needs a review; Tracking retains its own review gate."
+          "condition": "When implementation or refactoring needs a review."
         },
         {
           "id": "codebase-design",
@@ -5963,12 +5815,6 @@
           "condition": "When delegation is authorized and useful."
         },
         {
-          "id": "tracking-implementation",
-          "relationship": "behavioral",
-          "required": false,
-          "condition": "When tracking or resuming tracked implementation is requested."
-        },
-        {
           "id": "atlas-wayfinder",
           "relationship": "behavioral",
           "required": false,
@@ -6133,16 +5979,6 @@
       "decision": "Resolve named better-* calls locally."
     },
     {
-      "id": "tracking-show-me-handoff",
-      "owner": "tracking-implementation",
-      "document": "skills/tracking-implementation/SKILL.md",
-      "section": "Artifact presentation",
-      "sources": [
-        "show-me"
-      ],
-      "decision": "Tracking sets HTML as the default for new local records, allows an explicitly requested alternative, and preserves existing formats unless conversion is requested. Load Show Me before creating or updating the tracking artifact to guide layout and representations within that format, preserving complete evidence, structured state and the existing acceptance contract."
-    },
-    {
       "id": "review-interface-routing",
       "owner": "atlas-review",
       "document": "skills/atlas-review/references/ownership.md",
@@ -6223,7 +6059,7 @@
       "sources": [
         "tdd"
       ],
-      "decision": "Approved source-artifact Test Seams count as pre-agreed. Ask only for missing, ambiguous or invalidated seams. Use host-supported named skill loading for optional Codebase Design vocabulary and Atlas Review for refactoring review; Tracking retains its acceptance gate."
+      "decision": "Approved source-artifact Test Seams count as pre-agreed. Ask only for missing, ambiguous or invalidated seams. Use host-supported named skill loading for optional Codebase Design vocabulary and Atlas Review for refactoring review."
     },
     {
       "id": "implement-source-receipts",
@@ -6437,29 +6273,6 @@
         "pstack-unslop"
       ],
       "decision": "One shared Unslop catalog; rules apply within genre and author voice, and never remove evidence qualifications or exact strings."
-    },
-    {
-      "id": "tracking-audit-trail-ownership",
-      "owner": "tracking-implementation",
-      "document": "skills/tracking-implementation/SKILL.md",
-      "section": "Optional Audit Trail",
-      "sources": [
-        "pstack-show-me-your-work",
-        "show-me"
-      ],
-      "decision": "Audit Trail activates on explicit request or resume of a selected trail. Its append-only TSV is linked evidence attached to the single Tracking Home, not a second execution-state system. Show Me still owns presentation; Tracking retains commit, code-review, handoff and acceptance policy. Only selected Audit Trail adds an extra required tracking artifact."
-    },
-    {
-      "id": "tracking-audit-trail-coverage",
-      "owner": "tracking-implementation",
-      "document": "skills/tracking-implementation/references/audit-trail/audit-trail.md",
-      "section": "Cross-model review of the trail",
-      "sources": [
-        "pstack-show-me-your-work",
-        "pstack-unslop",
-        "pstack-principle-encode-lessons-in-structure"
-      ],
-      "decision": "Reconcile only the current run's stretches against its workspace-scoped transcript and evidence. Use a different-family read-only reviewer when available; report missing transcript access, independence or review as gaps without substituting self-review or unperformed No flags. Preserve append-only corrections and run ownership. Attention is recorded at checkpoint handoffs, not every progress reply; audit findings feed existing tracking state without a new acceptance gate."
     },
     {
       "id": "retro-mode-authority",

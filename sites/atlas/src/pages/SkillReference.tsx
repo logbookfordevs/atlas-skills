@@ -2,6 +2,7 @@ import { useParams, useViewTransitionState } from 'react-router';
 import { AtlasLink } from '@/components/AtlasLink';
 import { CopyCommand } from '@/components/CopyCommand';
 import { Arrow } from '@/components/Icons';
+import { BetaBadge } from '@/components/BetaBadge';
 import { SkillOrigins } from '@/components/SkillOrigins';
 import { repository, skills, skillPath, sourceLabel, thirdPartyPath, thirdPartySkills, type Skill, type SkillScenario } from '@/data';
 import { NotFound } from '@/pages/NotFound';
@@ -17,7 +18,7 @@ export function SkillReference() {
 
   return <article className="article" key={skill.id}>
     <header className="article-header">
-      <h1 style={{ viewTransitionName: isTransitioning ? 'skill-title' : 'none', width: 'fit-content' }}>{skill.name}</h1>
+      <h1 style={{ viewTransitionName: isTransitioning ? 'skill-title' : 'none', width: 'fit-content' }}>{skill.name}{skill.beta && <BetaBadge />}</h1>
       <p className="lead">{skill.intro}</p><code className="skill-id">{skill.id}</code>
     </header>
     <section><h2>When to use it</h2><p>{skill.use}</p></section>
@@ -28,7 +29,7 @@ export function SkillReference() {
     </section>
     {skill.scenario && <Scenario scenario={skill.scenario} />}
     <section><h2>Install</h2><CopyCommand command={`npx skills add ${repository} --skill ${skill.id}`} />
-      <p className="small-copy">Install this package by name. Then use <AtlasLink to={skillPath('atlas-setup')}>Atlas Setup</AtlasLink> to check any independent dependencies.</p>
+      <p className="small-copy">Install this package by name. Skills from other authors it works with are listed below.</p>
       {hasCompanions && <div className="companions">
         <h3>Works with</h3>
         <ul>{companions.map((companion) => <li key={companion.id}>

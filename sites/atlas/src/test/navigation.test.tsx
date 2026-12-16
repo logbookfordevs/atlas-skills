@@ -4,7 +4,7 @@ import userEvent from '@testing-library/user-event';
 import { createMemoryRouter } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
 import { routes } from '@/routes';
-import { site, skills, skillGroups, thirdPartySkills } from '@/data';
+import { repository, site, skills, skillGroups, stack, thirdPartySkills } from '@/data';
 
 function open(path = '/') {
   const router = createMemoryRouter(routes, { initialEntries: [path] });
@@ -78,7 +78,7 @@ describe('Atlas navigation', () => {
   it('opens direct references, changes references, and returns to the skills section', async () => {
     const user = userEvent.setup();
     const router = open('/skills/animated-driven-frontend/');
-    await screen.findByRole('heading', { level: 1, name: 'Animated-Driven Frontend' });
+    await screen.findByRole('heading', { level: 1, name: 'Animated-Driven Frontend Beta' });
     await user.click(screen.getByRole('link', { name: 'Atlas Motion' }));
     await screen.findByRole('heading', { level: 1, name: 'Atlas Motion' });
     expect(document.activeElement?.id).toBe('main');
@@ -125,8 +125,8 @@ describe('Atlas navigation', () => {
     const artifact = within(origins).getByRole('link', { name: 'Design Artifact' });
     expect(artifact.getAttribute('href')).toMatch(/^https:\/\/github.com\/plannotator\/effective-html\/blob\/[a-f0-9]{40}\/skills\/design-artifact\/SKILL.md$/);
     expect(within(origins).getAllByText('Plannotator')).toHaveLength(3);
-    await user.click(screen.getByRole('link', { name: 'Animated-Driven Frontend' }));
-    await screen.findByRole('heading', { level: 1, name: 'Animated-Driven Frontend' });
+    await user.click(screen.getByRole('link', { name: 'Animated-Driven Frontend Beta' }));
+    await screen.findByRole('heading', { level: 1, name: 'Animated-Driven Frontend Beta' });
     expect(screen.queryByRole('region', { name: 'Built on' })).toBeNull();
     expect(screen.getByRole('link', { name: 'Source receipt' })).toBeTruthy();
   });
@@ -152,6 +152,12 @@ describe('Atlas navigation', () => {
     const router = open('/skills/atlas-craft/');
     await screen.findByRole('heading', { level: 1, name: 'Atlas Review' });
     expect(router.state.location.pathname).toBe('/skills/atlas-review/');
+  });
+
+  it('redirects the retired Tracking Implementation URL to Implement', async () => {
+    const router = open('/skills/tracking-implementation/');
+    await screen.findByRole('heading', { level: 1, name: 'Implement' });
+    expect(router.state.location.pathname).toBe('/skills/implement/');
   });
 
   it('shows both original authors and the collection behind Review’s interface domains', () => {
@@ -194,7 +200,7 @@ it('keeps the complete grouped skill navigation available on overview, workflow 
     for (const group of skillGroups) {
       const section = within(directory).getByRole('group', { name: group });
       for (const skill of skills.filter((entry) => entry.group === group)) {
-        expect(within(section).getByRole('link', { name: skill.name }).getAttribute('href')).toBe(`/skills/${skill.id}/`);
+        expect(within(section).getByRole('link', { name: skill.beta ? `${skill.name} Beta` : skill.name }).getAttribute('href')).toBe(`/skills/${skill.id}/`);
       }
     }
   }
@@ -211,7 +217,6 @@ it('opens the workflow from the overview and copies a usable implementation prom
   const prompt = await navigator.clipboard.readText();
   expect(prompt).toContain('docs/tickets/saved-filters/');
   expect(prompt).toContain('/implement');
-  expect(prompt).toContain('track the implementation');
   expect(prompt).toContain('QA with atlas-verify');
   expect(prompt).toContain('give me a report');
   expect(prompt).toContain('leave the PR ready for me to merge');
@@ -268,10 +273,12 @@ it('explores workflow stations, copies the selected request and returns from acc
 it('lists third-party skills apart, with install commands, and links them from the skills that need them', async () => {
   const user = userEvent.setup();
   const router = open();
-  const section = screen.getByRole('region', { name: 'Install separately' });
+  const section = screen.getByRole('region', { name: 'Recommended skills beyond Atlas' });
   await user.click(within(section).getByRole('button', { name: 'Copy Impeccable installation command' }));
   expect(await navigator.clipboard.readText()).toBe('npx skills add https://github.com/pbakaus/impeccable --skill impeccable');
   expect(within(section).getByRole('link', { name: 'Atlas Figures' }).getAttribute('href')).toBe('/skills/atlas-figures/');
+  await user.click(within(section).getByRole('button', { name: 'Copy Code Simplification installation command' }));
+  expect(await navigator.clipboard.readText()).toBe('npx skills add https://github.com/addyosmani/agent-skills --skill code-simplification');
 
   await router.navigate('/skills/atlas-wayfinder/');
   await screen.findByRole('heading', { level: 1, name: 'Atlas Wayfinder' });
@@ -279,4 +286,17 @@ it('lists third-party skills apart, with install commands, and links them from t
   await user.click(within(main).getByRole('link', { name: 'Research' }));
   expect(router.state.location.pathname).toBe('/');
   expect(router.state.location.hash).toBe('#install-research');
+});
+
+it('copies a Start now prompt that installs the Atlas Core skills and asks where first', async () => {
+  const user = userEvent.setup();
+  open();
+  const section = screen.getByRole('region', { name: 'Start now' });
+  await user.click(within(section).getByRole('button', { name: 'Copy Start now prompt' }));
+  const prompt = await navigator.clipboard.readText();
+  const coreSkills = stack.sources.find((source) => source.source === repository)?.skills ?? [];
+  expect(prompt).toMatch(/Ask me which coding agents .* globally or only in this project/);
+  expect(prompt).toContain(`npx skills add ${repository} --skill ${coreSkills.join(' ')} --agent`);
+  expect(prompt).toContain('/atlas-mode');
+  expect(prompt).toContain(`${site.origin}/#install-separately`);
 });

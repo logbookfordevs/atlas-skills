@@ -18,7 +18,7 @@ export function RecommendedTools() {
     </section>
     <section aria-labelledby="review-tools">
       <h2 id="review-tools">Review with Plannotator</h2>
-      <p><a href="https://plannotator.ai/">Plannotator</a> gives you an interactive place to review a diff and leave annotations. Configure it for your agent host; Tracking uses it at the human acceptance checkpoint when available.</p>
+      <p><a href="https://plannotator.ai/">Plannotator</a> gives you an interactive place to review a diff and leave annotations. Configure it for your agent host, then ask the agent to open a change in it when you want to review the diff yourself.</p>
     </section>
     <section aria-labelledby="worktree-tools">
       <h2 id="worktree-tools">Keep parallel work separate</h2>

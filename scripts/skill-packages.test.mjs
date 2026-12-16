@@ -235,25 +235,6 @@ test('automatic design discovery metadata and supporting receipts agree', () => 
   for (const reference of receipt.authoredReferences) assert.equal(sha256(files.get(reference.target)), reference.carriedSha256);
 });
 
-
-test('Tracking Implementation is automatically discoverable with portable runtime references', () => {
-  const files = composeSkills().get('tracking-implementation');
-  assert.ok(files);
-  assert.match(files.get('SKILL.md').toString().split('---')[1], /disable-model-invocation: false/);
-  assert.match(files.get('agents/openai.yaml').toString(), /allow_implicit_invocation: true/);
-  const receipt = JSON.parse(files.get('SOURCE-MANIFEST.json'));
-  for (const source of receipt.sources) {
-    assert.equal(sha256(files.get(source.carriedPath)), source.carriedSha256);
-    assert.equal(sha256(files.get(source.licensePath)), source.licenseSha256);
-  }
-  for (const reference of receipt.authoredReferences) assert.equal(sha256(files.get(reference.target)), reference.carriedSha256);
-  const packagePrefix = 'skills/tracking-implementation/';
-  for (const ruling of receipt.rulings) {
-    assert.ok(ruling.document.startsWith(packagePrefix));
-    assert.ok(files.has(ruling.document.slice(packagePrefix.length)), `Missing bundled ruling: ${ruling.document}`);
-  }
-});
-
 test('Atlas Verify validates and renders from a portable package without the source repo', t => {
   const python = spawnSync('python3', ['--version'], { encoding: 'utf8' });
   if (python.error?.code === 'ENOENT') {

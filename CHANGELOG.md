@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Retire Tracking Implementation and Atlas Setup. Implement owns delivery through Atlas Review; skills from other authors are listed on the website under Recommended skills beyond Atlas, with AFK managing them alongside the Core. Remove the Show Me and Show Me Your Work sources that only Tracking used, and redirect the old Tracking reference to Implement.
+- Add a Start now prompt to the website overview: the agent asks where to install, installs the Atlas Core skills with Skills CLI, then explains what Atlas helps with.
+- Mark Animated-Driven Frontend as beta on the website and in the README.
 - Rename Atlas Verifiers' modes by what they produce: App Driver (formerly Create and Maintain) and Property Check (formerly Formal Create and Formal Maintain). Each mode now creates or refreshes its asset based on what the project already holds.
 - Retire Atlas Debug. Matt Pocock’s Diagnosing Bugs installs directly in the shared stack, and Scout uses it for bug tickets without a lead.
 
