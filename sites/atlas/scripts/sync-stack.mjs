@@ -15,23 +15,21 @@ const content = JSON.parse(readFileSync(new URL('../content.json', import.meta.u
 const stack = JSON.parse(bytes);
 const atlas = stack.sources.find(source => source.source === 'https://github.com/logbookfordevs/atlas-skills');
 assert.deepEqual(content.filter(skill => !skill.optional).map(skill => skill.id).sort(), [...atlas.skills].sort(), 'Website references must cover the Atlas stack selection exactly');
+const thirdPartySnapshot = new URL('../third-party.json', import.meta.url);
 if (existsSync(canonical)) {
   const composition = JSON.parse(readFileSync(new URL('../../../sources/composition.json', import.meta.url)));
   assert.deepEqual(content.map(skill => skill.id).sort(), composition.workflows.map(workflow => workflow.id).sort(), 'Website references must cover every active Atlas package');
-}
-const dependencies = new URL('../../../skills/atlas-setup/references/dependencies.json', import.meta.url);
-const thirdPartySnapshot = new URL('../third-party.json', import.meta.url);
-if (existsSync(dependencies)) {
+  const { dependencyRegistry } = await import('../../../scripts/dependency-registry.mjs');
   const smallWords = new Set(['for', 'and', 'of', 'to']);
   const title = id => id.split('-').map((word, index) => index > 0 && smallWords.has(word) ? word : word[0].toUpperCase() + word.slice(1)).join(' ');
-  const thirdParty = JSON.parse(readFileSync(dependencies)).dependencies
+  const thirdParty = dependencyRegistry(composition, stack)
     .filter(dependency => dependency.source.replace(/\.git$/, '') !== atlas.source)
     .map(dependency => ({
       id: dependency.id,
       name: title(dependency.skill),
       source: dependency.source,
       command: dependency.command,
-      consumers: dependency.consumers.map(({ skill, required, condition }) => ({ skill, required, condition })),
+      consumers: dependency.consumers,
     }));
   const bytes = JSON.stringify(thirdParty, null, 2) + '\n';
   if (check) assert.equal(readFileSync(thirdPartySnapshot, 'utf8'), bytes, 'Stale third-party snapshot: third-party.json');

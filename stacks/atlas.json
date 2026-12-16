@@ -33,7 +33,6 @@
         "atlas-motion",
         "atlas-retro",
         "atlas-review",
-        "atlas-setup",
         "atlas-to-spec",
         "atlas-to-tickets",
         "atlas-verifiers",
@@ -42,8 +41,7 @@
         "engineering-principles",
         "html-ui",
         "implement",
-        "team-up",
-        "tracking-implementation"
+        "team-up"
       ]
     },
     {

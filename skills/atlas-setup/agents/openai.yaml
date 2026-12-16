@@ -1,6 +1,0 @@
-interface:
-  display_name: "Atlas Setup"
-  short_description: "Check dependencies, stack alignment and approved cleanup."
-  default_prompt: "Use $atlas-setup to check my Atlas dependencies and current stack alignment, offer missing skills, and propose obsolete installations for my approval before removing anything."
-policy:
-  allow_implicit_invocation: false

@@ -193,15 +193,7 @@
     "collections": []
   },
   "implement": {
-    "references": [
-      {
-        "id": "implement-spec",
-        "title": "Implement Spec",
-        "author": "Matt Pocock",
-        "url": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/engineering/implement-spec/SKILL.md",
-        "classification": "patched"
-      }
-    ],
+    "references": [],
     "collections": []
   },
   "atlas-verify": {
@@ -504,32 +496,6 @@
     ],
     "collections": []
   },
-  "tracking-implementation": {
-    "references": [
-      {
-        "id": "show-me",
-        "title": "Show Me",
-        "author": "HumanLayer",
-        "url": "https://github.com/humanlayer/skills/blob/ca7c8088db69e315a8b2deea43820270457f8f3c/plugins/show-me/skills/show-me/SKILL.md",
-        "classification": "verbatim"
-      },
-      {
-        "id": "pstack-show-me-your-work",
-        "title": "Show Me Your Work",
-        "author": "Lauren Tan / Pstack mirror",
-        "url": "https://github.com/backnotprop/pstack/blob/0d2dc00df47d7686c94324cfe9c3444710d9f16d/skills/show-me-your-work/SKILL.md",
-        "classification": "patched"
-      },
-      {
-        "id": "pstack-unslop",
-        "title": "Unslop",
-        "author": "Lauren Tan / Pstack mirror",
-        "url": "https://github.com/backnotprop/pstack/blob/0d2dc00df47d7686c94324cfe9c3444710d9f16d/skills/unslop/SKILL.md",
-        "classification": "patched"
-      }
-    ],
-    "collections": []
-  },
   "atlas-retro": {
     "references": [
       {
@@ -547,10 +513,6 @@
         "classification": "patched"
       }
     ],
-    "collections": []
-  },
-  "atlas-setup": {
-    "references": [],
     "collections": []
   },
   "atlas-figures": {
@@ -649,7 +611,15 @@
     "collections": []
   },
   "ticket-graph": {
-    "references": [],
+    "references": [
+      {
+        "id": "implement-spec",
+        "title": "Implement Spec",
+        "author": "Matt Pocock",
+        "url": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/engineering/implement-spec/SKILL.md",
+        "classification": "patched"
+      }
+    ],
     "collections": []
   },
   "delete-comment": {

@@ -17,6 +17,7 @@ export interface Skill {
   note: string;
   origin?: string;
   optional?: boolean;
+  beta?: boolean;
   sourceDirectory?: string;
 }
 

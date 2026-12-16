@@ -82,12 +82,6 @@
       "condition": "When delegation is authorized and useful."
     },
     {
-      "id": "tracking-implementation",
-      "relationship": "behavioral",
-      "required": false,
-      "condition": "When tracking or resuming tracked implementation is requested."
-    },
-    {
       "id": "atlas-wayfinder",
       "relationship": "behavioral",
       "required": false,
@@ -133,8 +127,8 @@
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "7bfaf5891083a2cd03ba0fc8ffb4f1efd3720989739d7b00492ab23457f7fd64",
+    "SKILL.md": "94b649461b9ad30a1b1900e461eadfb26f642bc98a1efa6935a55fe34eef933b",
     "agents/openai.yaml": "a702cacd9b54e4c83fd63333bc69967a5e03a04c2454f717143ab8fd57575081",
-    "references/methods.md": "368769bd649dbb6bb8d927b7690165ddb7812eabc36839580e3840c634739af0"
+    "references/methods.md": "c44b5d34b2fa7a11614ba147602828b589169f4051770b7403510a6fb45ba937"
   }
 }

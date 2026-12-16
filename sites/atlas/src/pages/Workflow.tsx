@@ -19,8 +19,7 @@ export function Workflow() {
       <h2 id="setup-title">Before your first run</h2>
       <p>Install Atlas through Skills CLI, or install the Logbook Atlas Core from its <AtlasLink to="/stack/">installation guide</AtlasLink>.</p>
       <CopyCommand command={`npx skills add ${repository}`} />
-      <p>Choose the skills, agent and installation destination when prompted. You can ask <AtlasLink to={skillPath('atlas-setup')}>Atlas Setup</AtlasLink> to check installed skills and any missing companions.</p>
-      <CopyCommand variant="prompt" label="Atlas Setup prompt" command="/atlas-setup Check my installed Atlas skills and recommend any missing companions." />
+      <p>Choose the skills, agent and installation destination when prompted. To hand the installation to your agent instead, copy the <AtlasLink to="/#start">Start now prompt</AtlasLink>.</p>
       <p>For browser access, interactive code review, worktrees and agent hosts, see <AtlasLink to="/tools/">Recommended Tools</AtlasLink>. It also includes a shareable <AtlasLink to="/tools/#agent-instructions">AGENTS.md example</AtlasLink> you can adapt.</p>
     </section>
 
@@ -71,23 +70,23 @@ export function Workflow() {
         </li>
         <li id="stage-build">
           <h3>Build one ticket in a fresh chat</h3>
-          <p>Give the new chat the ticket and spec paths. Ask for tracking and QA explicitly so both outcomes are part of the assignment. Replace the paths below with the ones your agent created.</p>
-          <CopyCommand variant="prompt" label="implementation prompt" command="/implement Implement ticket 1 from docs/tickets/saved-filters/ and its linked spec. Work test-first and track the implementation. When it is ready, do a proper QA with atlas-verify, give me a report, and leave the PR ready for me to merge." />
+          <p>Give the new chat the ticket and spec paths. Ask for QA explicitly so it is part of the assignment. Replace the paths below with the ones your agent created.</p>
+          <CopyCommand variant="prompt" label="implementation prompt" command="/implement Implement ticket 1 from docs/tickets/saved-filters/ and its linked spec. Work test-first. When it is ready, do a proper QA with atlas-verify, give me a report, and leave the PR ready for me to merge." />
           <details className="workflow-mode-example">
             <summary>With Atlas Mode</summary>
-            <CopyCommand variant="prompt" label="Atlas Mode implementation prompt" command="/atlas-mode Use implement for ticket 1 from docs/tickets/saved-filters/ and its linked spec. Work test-first and track the implementation. When it is ready, do a proper QA, give me a report, and leave the PR ready for me to merge." />
+            <CopyCommand variant="prompt" label="Atlas Mode implementation prompt" command="/atlas-mode Use implement for ticket 1 from docs/tickets/saved-filters/ and its linked spec. Work test-first. When it is ready, do a proper QA, give me a report, and leave the PR ready for me to merge." />
           </details>
-          <p><AtlasLink to={skillPath('engineering-principles')}>Engineering Principles</AtlasLink> offers Architect, TDD and Source-Driven implementation methods. <AtlasLink to={skillPath('implement')}>Implement</AtlasLink> coordinates delivery through review and CI to a PR ready for you to merge. <AtlasLink to={skillPath('tracking-implementation')}>Tracking Implementation</AtlasLink> maintains the explicitly requested record and opens it when the host supports that. <AtlasLink to={skillPath('atlas-verify')}>Atlas Verify</AtlasLink> supplies the requested QA and report.</p>
-          <p className="workflow-result"><strong>You leave with:</strong> working code, a tracking record, QA evidence, a PR ready to merge and clearly identified checks that could not run.</p>
+          <p><AtlasLink to={skillPath('engineering-principles')}>Engineering Principles</AtlasLink> offers Architect, TDD and Source-Driven implementation methods. <AtlasLink to={skillPath('implement')}>Implement</AtlasLink> coordinates delivery through review and CI to a PR ready for you to merge. <AtlasLink to={skillPath('atlas-verify')}>Atlas Verify</AtlasLink> supplies the requested QA and report.</p>
+          <p className="workflow-result"><strong>You leave with:</strong> working code, review findings, QA evidence, a PR ready to merge and clearly identified checks that could not run.</p>
         </li>
         <li id="stage-accept">
           <h3>Review the checkpoint yourself</h3>
-          <p>Tracking runs the code review and applicable specialist reviews before handing the checkpoint to you. With <a href="https://plannotator.ai/">Plannotator</a> configured, it opens an interactive diff review for your annotations and acceptance.</p>
-          <p>Inspect the change and the QA report. Send corrections back to the agent, let it update the checkpoint and affected checks, then accept when you are satisfied. If Plannotator is unavailable, the agent reports that gap and leaves acceptance pending.</p>
+          <p>Implement runs <AtlasLink to={skillPath('atlas-review')}>Atlas Review</AtlasLink> before handing the PR to you. With <a href="https://plannotator.ai/">Plannotator</a> configured, you can ask for an interactive diff review to leave your annotations.</p>
+          <p>Inspect the change and the QA report. Send corrections back to the agent, let it update the checkpoint and affected checks, then accept when you are satisfied.</p>
           <p className="workflow-result"><strong>You leave with:</strong> a checkpoint you have reviewed and accepted, or a clear list of what still needs work. A commit, a push and publication remain separate actions.</p>
         </li>
       </ol>
-      <p>For each remaining ticket, start a fresh chat with its ticket and spec, then repeat implementation, QA and review. Keep completed records as references.</p>
+      <p>For each remaining ticket, start a fresh chat with its ticket and spec, then repeat implementation, QA and review. Keep completed specs and reports as references.</p>
     </section>
 
     <section id="full-stack" aria-labelledby="full-stack-title">

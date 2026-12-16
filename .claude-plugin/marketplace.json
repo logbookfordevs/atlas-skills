@@ -19,7 +19,6 @@
         "./skills/atlas-motion",
         "./skills/atlas-retro",
         "./skills/atlas-review",
-        "./skills/atlas-setup",
         "./skills/atlas-to-spec",
         "./skills/atlas-to-tickets",
         "./skills/atlas-verifiers",
@@ -28,8 +27,7 @@
         "./skills/engineering-principles",
         "./skills/html-ui",
         "./skills/implement",
-        "./skills/team-up",
-        "./skills/tracking-implementation"
+        "./skills/team-up"
       ]
     },
     {

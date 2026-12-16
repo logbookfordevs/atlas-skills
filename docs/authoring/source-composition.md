@@ -1,6 +1,6 @@
 # Skill maintenance
 
-Use [Atlas's distribution premise](../../README.md) when choosing what to bundle. Atlas packages rely on each other. When another Atlas package owns a method, name that package at the point of use and record a `behavioral` dependency instead of carrying a copy. Carry a copy only when the owner is manual-only, because other skills cannot fire it. Outside upstream methods are carried into the package that composes them, with independent source records and provenance. Declare complementary external skills and their loading conditions explicitly; Atlas Setup reports missing dependencies.
+Use [Atlas's distribution premise](../../README.md) when choosing what to bundle. Atlas packages rely on each other. When another Atlas package owns a method, name that package at the point of use and record a `behavioral` dependency instead of carrying a copy. Carry a copy only when the owner is manual-only, because other skills cannot fire it. Outside upstream methods are carried into the package that composes them, with independent source records and provenance. Declare complementary external skills and their loading conditions explicitly; the website lists them under Install separately.
 
 ## Ownership
 
@@ -14,7 +14,7 @@ Use [Atlas's distribution premise](../../README.md) when choosing what to bundle
 | `sources/patches/` | Replayable differences from pinned upstream entries |
 | `stacks/atlas.json` | Shared installation selection, including independent upstream skills |
 
-The builder refreshes bundled upstream files, Setup’s dependency registry and package receipts. It preserves Atlas-owned files. Read a package’s `SOURCE-MANIFEST.json` to distinguish managed resources from local authoring; edit the composition manifest rather than generated receipts.
+The builder refreshes bundled upstream files and package receipts. It preserves Atlas-owned files. Read a package’s `SOURCE-MANIFEST.json` to distinguish managed resources from local authoring; edit the composition manifest rather than generated receipts.
 
 Standalone authored utilities carry their own `SKILL.md` and `agents/openai.yaml`; keep invocation metadata aligned and document them in `utility-skills/README.md`. Validate Skills CLI discovery directly. Register utility compositions with `directory: "utility-skills/<id>"` to retain generated receipts, bundled sources and reviewed upstream updates. Independent authored utilities may remain outside the builder; importing upstream material always requires provenance and license evidence.
 
@@ -80,9 +80,9 @@ Upstream updates follow [reviewed adoption](upstream-updates.md#reviewed-adoptio
 
 ## Change dependencies or the recommended stack
 
-A behavioral dependency record names `id`, `relationship: "behavioral"`, `required` and the loading `condition`. External dependencies need a matching skill selection in `stacks/atlas.json`; Atlas-owned dependencies resolve to registered packages. Tool capabilities use `relationship: "tool"` and are excluded from Setup’s skill-install recommendations. Setup includes Atlas-owned dependencies for every consumer as well: independent package installation and selected subsets do not imply that all Core or optional packages are installed. The runtime check filters these records against the actual installed set.
+A behavioral dependency record names `id`, `relationship: "behavioral"`, `required` and the loading `condition`. External dependencies need a matching skill selection in `stacks/atlas.json`; Atlas-owned dependencies resolve to registered packages. Tool capabilities use `relationship: "tool"` and are excluded from skill-install recommendations.
 
-Update the consumer relationship and stack selection together when a dependency changes. Rebuilding generates `skills/atlas-setup/references/dependencies.json`; edit its inputs, not that registry. An unchanged independent skill needs only its stack selection unless an Atlas package depends on it. See [stack sharing](../atlas-stack.md) for AFK import behavior.
+Update the consumer relationship and stack selection together when a dependency changes. `node sites/atlas/scripts/sync-stack.mjs` (also run before the site builds) regenerates the website’s `third-party.json` from these records. An unchanged independent skill needs only its stack selection unless an Atlas package depends on it. See [stack sharing](../atlas-stack.md) for AFK import behavior.
 
 ## Remove a skill or bundled source
 

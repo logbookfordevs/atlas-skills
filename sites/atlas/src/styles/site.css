@@ -119,6 +119,11 @@ main { min-width: 0; max-width: 720px; }
 .companions ul { margin: 0; padding-left: 18px; }
 .companions li { color: var(--muted); font-size: 14px; line-height: 1.8; }
 .closing-note { margin-top: 68px; padding-top: 34px; border-top: 1px solid var(--border); }
+.start-now { margin-top: 64px; scroll-margin-top: 36px; }
+.start-now .section-copy { margin-bottom: 0; }
+.start-now .prompt-command code { white-space: pre-wrap; font-size: 14px; }
+.beta-badge { display: inline-block; margin-inline-start: 4px; padding: 0 6px; border: 1px solid currentColor; border-radius: 4px; color: var(--focus); font: 500 10px/1.6 var(--mono); letter-spacing: .06em; text-transform: uppercase; vertical-align: middle; text-decoration: none; }
+h1 .beta-badge { margin-inline-start: 6px; font-size: 12px; vertical-align: .35em; }
 .text-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; font: 400 13px/1.5 var(--sans); }
 .footer { margin-top: 96px; padding: 30px 0 36px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .footer-brand { display: flex; align-items: center; gap: 14px; }

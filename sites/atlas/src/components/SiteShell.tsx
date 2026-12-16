@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Outlet, ScrollRestoration, useLocation } from 'react-router';
 import { AtlasLink } from '@/components/AtlasLink';
+import { BetaBadge } from '@/components/BetaBadge';
 import { Arrow, Moon } from '@/components/Icons';
 import { repository, skills, skillGroups, skillPath, thirdPartyByRecommendation, thirdPartyPath } from '@/data';
 import { updatePageMetadata } from '@/metadata';
@@ -74,10 +75,10 @@ function Contents() {
       <nav id="skill-reference" className="reference-nav" aria-label="Skill reference" data-expanded={directoryOpen} tabIndex={0}>
         {skillGroups.map((group, index) => <div className="reference-group" role="group" aria-labelledby={`skill-group-${index}`} key={group}>
           <p className="reference-group-title" id={`skill-group-${index}`}>{group}</p>
-          {skills.filter((skill) => skill.group === group).map((skill) => <AtlasLink key={skill.id} to={skillPath(skill.id)} onClick={() => setDirectoryOpen(false)} aria-current={location.pathname.replace(/\/$/, '') === skillPath(skill.id).replace(/\/$/, '') ? 'page' : undefined}>{skill.name}</AtlasLink>)}
+          {skills.filter((skill) => skill.group === group).map((skill) => <AtlasLink key={skill.id} to={skillPath(skill.id)} onClick={() => setDirectoryOpen(false)} aria-current={location.pathname.replace(/\/$/, '') === skillPath(skill.id).replace(/\/$/, '') ? 'page' : undefined}>{skill.name}{skill.beta && <BetaBadge />}</AtlasLink>)}
         </div>)}
         <div className="reference-group third-party-group" role="group" aria-labelledby="skill-group-third-party">
-          <p className="reference-group-title" id="skill-group-third-party">Install separately</p>
+          <p className="reference-group-title" id="skill-group-third-party">Beyond Atlas</p>
           {thirdPartyByRecommendation.map((skill) => <AtlasLink key={skill.id} to={thirdPartyPath(skill.id)} onClick={() => setDirectoryOpen(false)}>{skill.name}</AtlasLink>)}
         </div>
       </nav>

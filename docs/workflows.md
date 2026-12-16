@@ -10,7 +10,7 @@ Choose the next method from what remains unresolved. A small change can go strai
 
 Atlas packages group related methods while preserving their source records and concrete ownership rules. Engineering Principles offers Architect, TDD and Source-Driven Development; choosing TDD does not require running Architect too. Implement owns end-to-end delivery, using Task for one unit of work or All Tickets for dependency-linked tickets.
 
-Required source methods and supporting files ship inside the consuming package. Some independent companions, such as Research and Prototype for Wayfinder ticket types, still require their own installation. Atlas Setup checks declared dependencies when requested. The [composition manifest](../sources/composition.json) records package contents; the [stack manifest](../stacks/atlas.json) selects packages to install. Neither is a runtime execution schedule.
+Required source methods and supporting files ship inside the consuming package. Some independent companions, such as Research and Prototype for Wayfinder ticket types, still require their own installation. The [composition manifest](../sources/composition.json) records package contents; the [stack manifest](../stacks/atlas.json) selects packages to install. Neither is a runtime execution schedule.
 
 AFK — AI Field Kit is optional installation and management tooling. Its packs group skills for activation, independently of Atlas workflow stages. See [Core installation](atlas-stack.md) for terminal and interface instructions.
 
@@ -25,20 +25,19 @@ Suppose users need to save a dashboard filter, return later and restore it, but 
 | The work needs executable slices | Atlas To Tickets | Vertical implementation tickets with explicit blockers |
 | Implementation shape, tests or version-specific APIs | Engineering Principles: Architect, TDD or Source-Driven as applicable | Working code with the selected method's evidence |
 | Agreed work should reach a reviewed PR with CI readiness | Implement, or the optional Ticket Graph utility for a dependency-linked ticket set | One task PR, or a ticket graph integrated into one PR, ready for the user to merge |
-| Progress must survive handoffs | Tracking Implementation, when requested | One durable Implementation Record alongside the executor |
 | An interface needs realistic edge-case data | Atlas Verify: UI Stress | An isolated data-switching harness and findings, with fixes handed to implementation |
 | Animation drops frames | Atlas Motion: Performance | A cause-based diagnosis with code evidence and available profiling results |
 | Completed behavior needs proof | Atlas Verify: Behavior, when requested or selected for the task | A structured verification report with actual evidence and coverage gaps |
 | Verification knowledge should be reusable | Atlas Verifiers, explicitly invoked | A project verifier or maintained checks, selected from the problem |
-| The change needs judgment | Atlas Review, or Tracking's checkpoint review gate | Findings, their resolution and remaining uncertainty |
+| The change needs judgment | Atlas Review | Findings, their resolution and remaining uncertainty |
 
 Atlas Verify executes requested QA through Behavior, UI Stress or Performance. Atlas Verifiers is a separate manual entry for building or maintaining reusable checks and investigating state models. Describe the problem when invoking it; the agent recommends an approach from the context, proceeds when the intended outcome is clear, and helps you choose before starting materially different work.
 
 These are choices, not required phases. Once scope is settled, a request might be:
 
-> Build saved filters test-first. Track the implementation in a local HTML record, then run a verification of the completed behavior in my logged-in browser session.
+> Build saved filters test-first, then run a verification of the completed behavior in my logged-in browser session.
 
-Tracking records execution state; Engineering Principles supplies selected implementation methods, and Implement owns review/PR/CI delivery when requested. Tracking hands the checkpoint and evidence to Atlas Review, which selects its methods. Existing same-checkpoint evidence can be reused. At acceptance, Tracking launches Plannotator's interactive diff review when available, then offers annotation of the local implementation record. For delegated work, the parent able to host the interactive session owns its launch, records feedback and delegates requested implementation changes back. Final checkpoint acceptance remains the user's decision. Tracking does not automatically select Atlas Verify.
+Engineering Principles supplies selected implementation methods, and Implement owns review/PR/CI delivery when requested. Atlas Review selects its own methods, and existing same-checkpoint evidence can be reused. Final acceptance remains the user's decision; requested QA runs through Atlas Verify.
 
 For a tiny edit, ordinary project validation may be enough. A local test run, a review, a commit, a push and user acceptance are distinct outcomes.
 
@@ -72,8 +71,6 @@ Use Animated-Driven Frontend for synchronized progress, scroll sequences, render
 | Work benefits from teammates | Team Up: Delegation, Arena or Swarm | Choose the smallest capable team; use Arena for competing candidates, Swarm for structured coverage or races. |
 | You want a fresh opinion on possible overengineering | Reality Check (manual) | One reviewer from another model family questions the framing and recommends the simplest sufficient approach; advice stays advisory. |
 | A session exposes recurring workflow friction | Atlas Retro: Diagnose | Propose improvements. Enforce requires authorization to implement prevention. |
-| Installed dependencies or stack alignment need inspection | Atlas Setup | Installation and named removals retain their own approvals. Setup stays outside Atlas Mode. |
-| A tracked implementation needs continuation | Tracking Implementation: Resume | Recover the existing record, source, blockers, review selections and evidence. |
 
 ## Preserve useful handoffs
 
@@ -82,10 +79,9 @@ Use Animated-Driven Frontend for synchronized progress, scroll sequences, render
 | Specification | Intended behavior, constraints, accepted trade-offs, test seams and exclusions |
 | Approved visual reference | Authoritative states, viewports, must-preserve details and permitted adaptations |
 | Ticket | One executable slice, source references, blockers and acceptance criteria |
-| Implementation Record | Execution state, evidence, review findings, acceptance and continuation context |
 | Verification report | Checked behavior, results, recordings or other evidence, and coverage gaps |
 
-Tracking creates local HTML records by default, following repository or user storage conventions. Use remote tracking on user request; resume existing records in their current home. Link existing artifacts rather than duplicating their state.
+Link existing artifacts rather than duplicating their state.
 
 ## Current references and historical maps
 
