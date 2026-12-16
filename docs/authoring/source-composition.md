@@ -82,7 +82,7 @@ Upstream updates follow [reviewed adoption](upstream-updates.md#reviewed-adoptio
 
 A behavioral dependency record names `id`, `relationship: "behavioral"`, `required` and the loading `condition`. External dependencies need a matching skill selection in `stacks/atlas.json`; Atlas-owned dependencies resolve to registered packages. Tool capabilities use `relationship: "tool"` and are excluded from skill-install recommendations.
 
-Update the consumer relationship and stack selection together when a dependency changes. `node sites/atlas/scripts/sync-stack.mjs` (also run before the site builds) regenerates the website’s `third-party.json` from these records. An unchanged independent skill needs only its stack selection unless an Atlas package depends on it. See [stack sharing](../atlas-stack.md) for AFK import behavior.
+Update the consumer relationship and stack selection together when a dependency changes. `node sites/atlas/scripts/sync-stack.mjs` (also run before the site builds) regenerates the website’s `third-party.json` from these records. To recommend a stack skill that no Atlas package depends on, add its ID and a one-line reason to `thirdParty` in `sites/atlas/site.json`. An unchanged independent skill needs only its stack selection unless an Atlas package depends on it. See [stack sharing](../atlas-stack.md) for AFK import behavior.
 
 ## Remove a skill or bundled source
 

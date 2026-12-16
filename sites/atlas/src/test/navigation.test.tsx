@@ -277,6 +277,8 @@ it('lists third-party skills apart, with install commands, and links them from t
   await user.click(within(section).getByRole('button', { name: 'Copy Impeccable installation command' }));
   expect(await navigator.clipboard.readText()).toBe('npx skills add https://github.com/pbakaus/impeccable --skill impeccable');
   expect(within(section).getByRole('link', { name: 'Atlas Figures' }).getAttribute('href')).toBe('/skills/atlas-figures/');
+  await user.click(within(section).getByRole('button', { name: 'Copy Code Simplification installation command' }));
+  expect(await navigator.clipboard.readText()).toBe('npx skills add https://github.com/addyosmani/agent-skills --skill code-simplification');
 
   await router.navigate('/skills/atlas-wayfinder/');
   await screen.findByRole('heading', { level: 1, name: 'Atlas Wayfinder' });

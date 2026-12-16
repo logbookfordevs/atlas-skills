@@ -22,7 +22,17 @@ if (existsSync(canonical)) {
   const { dependencyRegistry } = await import('../../../scripts/dependency-registry.mjs');
   const smallWords = new Set(['for', 'and', 'of', 'to']);
   const title = id => id.split('-').map((word, index) => index > 0 && smallWords.has(word) ? word : word[0].toUpperCase() + word.slice(1)).join(' ');
-  const thirdParty = dependencyRegistry(composition, stack)
+  const site = JSON.parse(readFileSync(new URL('../site.json', import.meta.url)));
+  const dependencies = dependencyRegistry(composition, stack);
+  const standalone = Object.keys(site.thirdParty)
+    .filter(id => !dependencies.some(dependency => dependency.id === id))
+    .map(id => {
+      const group = stack.sources.find(source => source.skills.includes(id));
+      assert.ok(group, `Recommended skill is missing from the stack: ${id}`);
+      return { id, skill: id, source: group.source, command: `npx skills add ${group.source} --skill ${id}`, consumers: [] };
+    });
+  const thirdParty = [...dependencies, ...standalone]
+    .sort((a, b) => a.id.localeCompare(b.id))
     .filter(dependency => dependency.source.replace(/\.git$/, '') !== atlas.source)
     .map(dependency => ({
       id: dependency.id,

@@ -1,5 +1,12 @@
 [
   {
+    "id": "code-simplification",
+    "name": "Code Simplification",
+    "source": "https://github.com/addyosmani/agent-skills",
+    "command": "npx skills add https://github.com/addyosmani/agent-skills --skill code-simplification",
+    "consumers": []
+  },
+  {
     "id": "codebase-design",
     "name": "Codebase Design",
     "source": "https://github.com/mattpocock/skills",

@@ -25,13 +25,14 @@ function ConsumerLinks({ ids }: { ids: string[] }) {
 
 function ThirdPartyRow({ skill }: { skill: ThirdPartySkill }) {
   const recommendation = thirdPartyRecommendation(skill.id);
+  const hasConsumers = skill.consumers.length > 0;
   return <div className="third-party-row" id={`install-${skill.id}`}>
     <div className="third-party-heading">
       <h3>{skill.name}</h3>
       <a className="text-link" href={skill.source}>{sourceLabel(skill.source)} <Arrow /></a>
     </div>
     {recommendation && <p className="third-party-recommendation">{recommendation}</p>}
-    <p className="third-party-use">Used by <ConsumerLinks ids={skill.consumers.map((consumer) => consumer.skill)} /></p>
+    {hasConsumers && <p className="third-party-use">Used by <ConsumerLinks ids={skill.consumers.map((consumer) => consumer.skill)} /></p>}
     <CopyCommand command={skill.command} label={`${skill.name} installation command`} />
   </div>;
 }
