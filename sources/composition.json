@@ -4287,7 +4287,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/pasqualevitiello/plotter",
-        "commit": "01df092aed163462ca5902c7b21a9c9f7c60e68f",
+        "commit": "83c627fb43dba4aa6e2145edd83cb134dcb26479",
         "path": "skills/plotter/SKILL.md",
         "licensePath": "skills/plotter/LICENSE",
         "trackingRef": "main",
@@ -4296,11 +4296,11 @@
         ]
       },
       "snapshot": "sources/upstream/plotter/source.md",
-      "sourceSha256": "4a9dd8c155d3797fc524da0d01c1daa27acdd673e200083b9924ad7aa80197ab",
+      "sourceSha256": "faf467baed37e556a85263d0fe2edfe89cccbe9b5aa825a9bc372272221ea426",
       "license": "sources/upstream/plotter/LICENSE",
       "licenseSha256": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "method": "sources/upstream/plotter/source.md",
       "carriedPath": "references/plotter/plotter.md",
       "adaptation": "Carry Plotter as an Atlas Figures treatment. The entry, drafting rules, catalogue, foundation, scripts, font and examples remain verbatim; supporting references and the standard builder point to the renamed plotter.md entry. Keep the MIT license, NOTICE.md and the Cal Sans OFL with the package.",
@@ -5081,7 +5081,7 @@
           "snapshot": "sources/upstream/plotter/support/references/drawing.md",
           "relativePath": "references/drawing.md",
           "upstreamPath": "skills/plotter/references/drawing.md",
-          "sourceSha256": "5a5793c5722953d7b515423c17eb2fa34aed40ae591bdf628c8e3b0e698adaa4",
+          "sourceSha256": "232ff1c85b468ab98e17c136b8d33967c27e52c2a59ffdc875ee71d328360d6c",
           "method": "creative-skills/atlas-figures/references/plotter/references/drawing.md",
           "patch": "sources/patches/plotter/references/drawing.md.patch"
         },
@@ -5243,7 +5243,7 @@
           "snapshot": "sources/upstream/plotter/support/scripts/check.py",
           "relativePath": "scripts/check.py",
           "upstreamPath": "skills/plotter/scripts/check.py",
-          "sourceSha256": "178e048713f83d6a606764286ee8839cd65b0f4988d61f08f39ae69a3cef9917"
+          "sourceSha256": "7546427ae7d9fc80c85de20004857dbbedf00bf98c4988e7c25bd90e054f12fc"
         },
         {
           "snapshot": "sources/upstream/plotter/support/scripts/export-svg.py",
