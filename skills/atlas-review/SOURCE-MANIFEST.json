@@ -708,7 +708,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/blast-radius/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -722,7 +722,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Keep risk tracing and executable safety proof within read-only Review using owned scratch probes. Replace external How/Why/Arena/Unslop calls with scoped history/source evidence and concise cited output; remove the retired Interrogate handoff. No external skill installation is required.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "review-impact-proof"
       ],

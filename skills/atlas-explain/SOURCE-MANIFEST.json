@@ -35,7 +35,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/how/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -49,7 +49,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Carried as the How method within Atlas Explain.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-mode-choice",
         "explain-host-capabilities"
@@ -61,7 +61,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/why/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -75,7 +75,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Carried as the Why method within Atlas Explain.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing",
@@ -88,7 +88,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/teach/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -102,7 +102,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Load How, Why and Unslop directly from bundled references, within the selected explanation. Preserve Why's citations, marked inferences and stated gaps through prose cleanup. Adapt spatial teaching when image generation is unavailable.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing"
@@ -116,7 +116,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/unslop/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -130,7 +130,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Share one editorial catalog across Writing for Humans and Explain. Apply patterns within the requested genre and author voice; keep factual qualifications, citations, quotations and exact technical strings. Keep stable rule IDs.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-evidence-editing",
         "human-writing-editorial-contract"
@@ -206,7 +206,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/ketchup/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -220,7 +220,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Resolve Bro voice through a bundled reference and anchor the catch-up window to the current request rather than slash-command spelling.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-17",
       "rulings": [],
       "patch": "sources/patches/pstack-ketchup.patch",
       "patchSha256": "b061e80b70688167b3bdd5b4c81e9f6fec116ba824fb776d315be52c936c0e9d"
@@ -231,7 +231,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/bro/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -245,7 +245,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Unchanged Pstack Bro reference, consumed only for its voice by Catch Up.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     }
   ],

@@ -149,7 +149,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/architect/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -163,7 +163,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Route large or contested designs through Team Up's Arena method; keep sketches out of product code until one is chosen, with the chosen interface as TDD's proposed seam.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -178,7 +178,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-boundary-discipline/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -192,7 +192,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -201,7 +201,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -215,7 +215,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena and Audit Trail evidence reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -224,7 +224,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-exhaust-the-design-space/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -238,7 +238,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-candidate-ownership"
       ]
@@ -249,7 +249,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-fix-root-causes/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -263,7 +263,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Fix repeated faults within the task's scope and report the rest.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-principle-scope"
       ],
@@ -276,7 +276,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-foundational-thinking/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -290,7 +290,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -301,7 +301,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-guard-the-context-window/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -315,7 +315,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -324,7 +324,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-laziness-protocol/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -338,7 +338,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -349,7 +349,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-make-operations-idempotent/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -363,7 +363,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -372,7 +372,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-minimize-reader-load/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -386,7 +386,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -395,7 +395,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-outcome-oriented-execution/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -409,7 +409,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -420,7 +420,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-prove-it-works/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -434,7 +434,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -445,7 +445,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-redesign-from-first-principles/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -459,7 +459,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -470,7 +470,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -484,7 +484,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-candidate-ownership",
         "team-up-arena-policy"
@@ -496,7 +496,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-subtract-before-you-add/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -510,7 +510,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     }
   ],

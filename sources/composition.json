@@ -1427,7 +1427,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/create-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1445,26 +1445,32 @@
       ],
       "supportingFiles": [
         {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/create-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        },
+        {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/references/feature-map-example/README.md",
+          "relativePath": "references/feature-map-example/README.md",
           "upstreamPath": "skills/create-verification-skill/references/feature-map-example/README.md",
-          "snapshot": "sources/upstream/pstack-create-verification-skill/support/references/feature-map-example/README.md",
-          "sourceSha256": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
-          "relativePath": "references/feature-map-example/README.md"
+          "sourceSha256": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba"
         },
         {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/references/feature-map-example/create-note.md",
+          "relativePath": "references/feature-map-example/create-note.md",
           "upstreamPath": "skills/create-verification-skill/references/feature-map-example/create-note.md",
-          "snapshot": "sources/upstream/pstack-create-verification-skill/support/references/feature-map-example/create-note.md",
-          "sourceSha256": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
-          "relativePath": "references/feature-map-example/create-note.md"
+          "sourceSha256": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7"
         },
         {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/references/feature-map-example/search.md",
+          "relativePath": "references/feature-map-example/search.md",
           "upstreamPath": "skills/create-verification-skill/references/feature-map-example/search.md",
-          "snapshot": "sources/upstream/pstack-create-verification-skill/support/references/feature-map-example/search.md",
-          "sourceSha256": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823",
-          "relativePath": "references/feature-map-example/search.md"
+          "sourceSha256": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823"
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -1476,7 +1482,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/maintain-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1492,9 +1498,16 @@
       "consumers": [
         "atlas-verifiers"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-maintain-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/maintain-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -1506,7 +1519,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/benchmark-checklist/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1522,9 +1535,16 @@
       "consumers": [
         "atlas-verify"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-benchmark-checklist/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/benchmark-checklist/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "verify-method-authority",
         "verify-performance-evidence"
@@ -1536,7 +1556,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/blast-radius/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1552,9 +1572,16 @@
       "consumers": [
         "atlas-review"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-blast-radius/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/blast-radius/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "review-impact-proof"
       ]
@@ -1565,7 +1592,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/how/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1580,9 +1607,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-how/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/how/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-mode-choice",
         "explain-host-capabilities"
@@ -1594,7 +1628,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/why/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1609,9 +1643,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-why/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/why/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing",
@@ -1624,7 +1665,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/teach/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1639,9 +1680,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-teach/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/teach/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing"
@@ -1654,7 +1702,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/unslop/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1670,9 +1718,16 @@
         "atlas-explain",
         "writing-for-humans"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-unslop/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/unslop/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "explain-evidence-editing",
         "human-writing-editorial-contract"
@@ -1685,7 +1740,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/architect/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1700,9 +1755,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-architect/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/architect/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -1749,7 +1811,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-boundary-discipline/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1764,9 +1826,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-boundary-discipline/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-boundary-discipline/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -1775,7 +1844,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1790,9 +1859,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-encode-lessons-in-structure/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-encode-lessons-in-structure/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -1801,7 +1877,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-exhaust-the-design-space/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1816,9 +1892,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-exhaust-the-design-space/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-exhaust-the-design-space/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-candidate-ownership"
       ]
@@ -1829,7 +1912,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-fix-root-causes/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1844,9 +1927,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-fix-root-causes/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-fix-root-causes/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-principle-scope"
       ],
@@ -1858,7 +1948,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-foundational-thinking/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1873,9 +1963,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-foundational-thinking/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-foundational-thinking/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -1886,7 +1983,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-guard-the-context-window/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1901,9 +1998,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-guard-the-context-window/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-guard-the-context-window/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -1912,7 +2016,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-laziness-protocol/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1927,9 +2031,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-laziness-protocol/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-laziness-protocol/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -1940,7 +2051,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-make-operations-idempotent/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1955,9 +2066,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-make-operations-idempotent/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-make-operations-idempotent/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -1966,7 +2084,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-minimize-reader-load/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1981,9 +2099,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-minimize-reader-load/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-minimize-reader-load/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -1992,7 +2117,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-outcome-oriented-execution/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2007,9 +2132,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-outcome-oriented-execution/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-outcome-oriented-execution/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -2020,7 +2152,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-prove-it-works/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2035,9 +2167,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-prove-it-works/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-prove-it-works/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2048,7 +2187,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-redesign-from-first-principles/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2063,9 +2202,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-redesign-from-first-principles/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-redesign-from-first-principles/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2076,7 +2222,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2091,9 +2237,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-separate-before-serializing-shared-state/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-separate-before-serializing-shared-state/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "implement-candidate-ownership",
         "team-up-arena-policy"
@@ -2105,7 +2258,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-subtract-before-you-add/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2120,9 +2273,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-subtract-before-you-add/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-subtract-before-you-add/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -2131,7 +2291,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/swarm/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2147,9 +2307,16 @@
       "consumers": [
         "team-up"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-swarm/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/swarm/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-method-selection",
         "team-up-swarm-evidence"
@@ -2161,7 +2328,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/technical-writing/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2173,13 +2340,20 @@
       "method": "utility-skills/writing-for-humans/references/technical/technical-writing.md",
       "carriedPath": "references/technical/technical-writing.md",
       "patch": "sources/patches/pstack-technical-writing.patch",
-      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Di\u00e1taxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
+      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Diátaxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
       "consumers": [
         "writing-for-humans"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-technical-writing/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/technical-writing/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "human-writing-technical-contract"
       ]
@@ -2226,7 +2400,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "f51fdeba3d803ef90e4eaa4a95ffb4e76008ab37",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/correct/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2242,9 +2416,16 @@
       "consumers": [
         "atlas-retro"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-correct/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/correct/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-26",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "retro-mode-authority"
       ]
@@ -3580,7 +3761,7 @@
       "adoptedAt": "2026-10-26",
       "method": "creative-skills/atlas-figures/references/teardown/teardown.md",
       "carriedPath": "references/teardown/teardown.md",
-      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft\u2019s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
+      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft’s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
       "supportingFiles": [
         {
           "relativePath": "agents/openai.yaml",
@@ -3957,7 +4138,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/ketchup/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -3972,9 +4153,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-ketchup/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/ketchup/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-17",
       "rulings": [],
       "patch": "sources/patches/pstack-ketchup.patch"
     },
@@ -3984,7 +4172,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/bro/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -3999,9 +4187,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-bro/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/bro/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-17",
       "rulings": []
     },
     {
@@ -4010,7 +4205,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/create-formal-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -4025,9 +4220,16 @@
       "consumers": [
         "atlas-verifiers"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-create-formal-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/create-formal-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-17",
       "rulings": [],
       "patch": "sources/patches/pstack-create-formal-verification-skill.patch"
     },
@@ -4037,7 +4239,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/maintain-formal-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -4052,9 +4254,16 @@
       "consumers": [
         "atlas-verifiers"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-maintain-formal-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/maintain-formal-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-17",
       "rulings": [],
       "patch": "sources/patches/pstack-maintain-formal-verification-skill.patch"
     },
@@ -4100,7 +4309,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "4161d4ef5051574e825ffe70e2f43a2e49e4b3db",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/interrogate/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -4116,9 +4325,16 @@
       "consumers": [
         "challenge"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-interrogate/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/interrogate/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-09",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "challenge-composition"
       ]
@@ -4201,7 +4417,7 @@
       "adoptedAt": "2026-11-09",
       "method": "sources/upstream/minicharts/source.md",
       "carriedPath": "references/minicharts/minicharts.md",
-      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu\u2019s license, attribution and NOTICE.md; updates require manual download review.",
+      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu’s license, attribution and NOTICE.md; updates require manual download review.",
       "supportingFiles": [
         {
           "relativePath": "NOTICE.md",
@@ -5654,7 +5870,7 @@
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For the complete change\u2019s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
+          "condition": "For the complete change’s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
         },
         {
           "id": "atlas-verify",
@@ -5788,7 +6004,7 @@
           "id": "atlas-figures",
           "relationship": "behavioral",
           "required": false,
-          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures\u2019 menu and user-owned treatment selection."
+          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures’ menu and user-owned treatment selection."
         },
         {
           "id": "atlas-review",
@@ -5917,7 +6133,7 @@
           "id": "team-up",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For Arena Phase A steps 3\u20134, Phase B and Phase F, using Challenge\u2019s review brief, scope-based reviewer count and evidence rules."
+          "condition": "For Arena Phase A steps 3–4, Phase B and Phase F, using Challenge’s review brief, scope-based reviewer count and evidence rules."
         }
       ]
     },

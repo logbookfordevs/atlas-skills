@@ -55,7 +55,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "f51fdeba3d803ef90e4eaa4a95ffb4e76008ab37",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/correct/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -69,7 +69,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Keep recurring-class evidence, architecture/types/checks-first prevention and real-mistake proof. Activate only for explicit authorized Enforce scope; remove correction-triggered repairs and mandatory AGENTS rule tables. Respect existing validation, exceptions and delivery policy; distinguish local proof from actual CI execution.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-26",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "retro-mode-authority"
       ],

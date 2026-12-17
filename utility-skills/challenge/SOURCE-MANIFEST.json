@@ -30,7 +30,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "4161d4ef5051574e825ffe70e2f43a2e49e4b3db",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/interrogate/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -44,7 +44,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Preserve independent adversaries, selected Arena phases and lead verification. Route Arena through Team Up, broaden scope and evidence beyond runnable code, make reviewer count scope-dependent and apply Council synthesis and bounded Doubt discipline.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-09",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "challenge-composition"
       ],

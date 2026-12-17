@@ -74,7 +74,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/swarm/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -88,7 +88,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Select worker models through Team Up's selection policy instead of the pstack settings file; replace Cursor cloud dispatch with each host's subagent tool and per-worker worktrees. Name a patch for uncommitted work under test, and stop remaining workers once a race is decided.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "team-up-method-selection",
         "team-up-swarm-evidence"
