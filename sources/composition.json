@@ -222,13 +222,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-layout/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-layout/source.md",
-      "sourceSha256": "fda25f5dddffd5a7a0aa9252f76269f9602d9384bf0925a356c2431408e308d6",
+      "sourceSha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
       "license": "sources/upstream/better-layout/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/layout/index.md",
@@ -237,7 +237,7 @@
         "atlas-review"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/better-layout/supporting/agents/openai.yaml",
@@ -249,7 +249,7 @@
           "snapshot": "sources/upstream/better-layout/supporting/grouping-and-alignment.md",
           "relativePath": "grouping-and-alignment.md",
           "upstreamPath": "skills/better-layout/grouping-and-alignment.md",
-          "sourceSha256": "30057c8e063a3cb0026140c82de0c16510080c7c306876caacba1206d7e2483a",
+          "sourceSha256": "1e336424914cafb1e3afbcc599cacf1eb3211c24b09f4298b060a3ea84886ca2",
           "method": "skills/atlas-review/references/layout/grouping-and-alignment.md",
           "patch": "sources/patches/better-layout/grouping-and-alignment.md.patch"
         },
@@ -265,9 +265,7 @@
           "snapshot": "sources/upstream/better-layout/supporting/spacing-and-adaptivity.md",
           "relativePath": "spacing-and-adaptivity.md",
           "upstreamPath": "skills/better-layout/spacing-and-adaptivity.md",
-          "sourceSha256": "c823e1c53250497047d809206e4866a3de2ef335612e41d7422bde16cc6c93c0",
-          "method": "skills/atlas-review/references/layout/spacing-and-adaptivity.md",
-          "patch": "sources/patches/better-layout/spacing-and-adaptivity.md.patch"
+          "sourceSha256": "72323eed8434d18e78ab8d216246caae09465d7f253d1f0dd62fa273e5d30e8e"
         }
       ],
       "rulings": [
@@ -282,7 +280,7 @@
         "sha256": "658f42ba16a656be37ec7b8e337ba94ae50e123815f264e68319d07943e05737",
         "trackingRef": "main"
       },
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Upstream now carries the software-keyboard correction for dynamic viewport units.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "patch": "sources/patches/better-layout.patch"
     },
     {
@@ -291,13 +289,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-typography/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-typography/source.md",
-      "sourceSha256": "7fce3adcd4e8429c59eabef8726b06d2211fff8d7370f380e32906df0a6b0c2c",
+      "sourceSha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
       "license": "sources/upstream/better-typography/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/type/index.md",
@@ -306,7 +304,7 @@
         "atlas-review"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/better-typography/supporting/agents/openai.yaml",
@@ -318,7 +316,7 @@
           "snapshot": "sources/upstream/better-typography/supporting/choosing-fonts.md",
           "relativePath": "choosing-fonts.md",
           "upstreamPath": "skills/better-typography/choosing-fonts.md",
-          "sourceSha256": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46"
+          "sourceSha256": "f5afd27055735fc48d03b2ffb92b26eb561421912fea6f9e47d5bcce1af2afd4"
         },
         {
           "snapshot": "sources/upstream/better-typography/supporting/css-cheat-sheet.md",
@@ -330,7 +328,9 @@
           "snapshot": "sources/upstream/better-typography/supporting/details-and-accessibility.md",
           "relativePath": "details-and-accessibility.md",
           "upstreamPath": "skills/better-typography/details-and-accessibility.md",
-          "sourceSha256": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23"
+          "sourceSha256": "aa4b8740252a90ae0e26b23104c7794a7d4450f0de2679497e19d4e8ce7500cd",
+          "method": "skills/atlas-review/references/type/details-and-accessibility.md",
+          "patch": "sources/patches/better-typography/details-and-accessibility.md.patch"
         },
         {
           "snapshot": "sources/upstream/better-typography/supporting/reporting.md",
@@ -344,7 +344,7 @@
           "snapshot": "sources/upstream/better-typography/supporting/spacing-and-sizing.md",
           "relativePath": "spacing-and-sizing.md",
           "upstreamPath": "skills/better-typography/spacing-and-sizing.md",
-          "sourceSha256": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183"
+          "sourceSha256": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905"
         },
         {
           "snapshot": "sources/upstream/better-typography/supporting/variable-fonts-and-opentype.md",
@@ -371,7 +371,7 @@
         "sha256": "a5d9e3560ee84087f65443aad266e62bfd9c9d4143c48424c5046624ac5b631d",
         "trackingRef": "main"
       },
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Its SKILL.md pointer links the carried Typography index.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Its SKILL.md pointer links the carried Typography index.",
       "patch": "sources/patches/better-typography.patch"
     },
     {
@@ -380,13 +380,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-colors/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-colors/source.md",
-      "sourceSha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+      "sourceSha256": "2cf6ea56e3dd6acae58f4d87c738ef1c636d37cc49e74544da5995f15c9f2889",
       "license": "sources/upstream/better-colors/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/color/index.md",
@@ -395,7 +395,7 @@
         "atlas-review"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/better-colors/supporting/agents/openai.yaml",
@@ -407,13 +407,13 @@
           "snapshot": "sources/upstream/better-colors/supporting/color-formats.md",
           "relativePath": "color-formats.md",
           "upstreamPath": "skills/better-colors/color-formats.md",
-          "sourceSha256": "3218f763a4dded7a599eb27482647cb3c500d241e1b67399fe7dbf28decb4007"
+          "sourceSha256": "9f0afd3f963efb97609d1827c63ec13496dd7aea959cb8b20270052ed4c86c0f"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/color-usage.md",
           "relativePath": "color-usage.md",
           "upstreamPath": "skills/better-colors/color-usage.md",
-          "sourceSha256": "2e7d775c85f7168ffb61dcf7be7b04c8928ebebc54b4848dfc49d37618bb14d0"
+          "sourceSha256": "1260c1658a2f5108bca0bf41b0a7b8521b588b7b2c94c722188fdf9d06bc5327"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/contrast.md",
@@ -427,13 +427,13 @@
           "snapshot": "sources/upstream/better-colors/supporting/palette-generation.md",
           "relativePath": "palette-generation.md",
           "upstreamPath": "skills/better-colors/palette-generation.md",
-          "sourceSha256": "40c57150775debab7b073549c5e4a2cc8f9ec307e9045842eb57771f0e60c432"
+          "sourceSha256": "5aa3e75737fc16cd3b99aa6f74ce8716361527c2033c08f6ad8982860df92d06"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/palette-structure.md",
           "relativePath": "palette-structure.md",
           "upstreamPath": "skills/better-colors/palette-structure.md",
-          "sourceSha256": "55b9ff6fa3064ffc3c252c06712b4e4bbd04161b3b18f90b961412a5e420285b"
+          "sourceSha256": "03b27e19943912455029ae71f890ac954a5d18ef917fa9e9f78561ad5c5453a5"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/reporting.md",
@@ -447,7 +447,7 @@
           "snapshot": "sources/upstream/better-colors/supporting/token-naming.md",
           "relativePath": "token-naming.md",
           "upstreamPath": "skills/better-colors/token-naming.md",
-          "sourceSha256": "be879f4ef883f20c16b8aac3505e04c914fef2f230c601c9dec24eb36580c02a"
+          "sourceSha256": "993d8adb1843fb9d2d32bf717dd33427a923c7831325d9fe6a7b2052adf47395"
         }
       ],
       "rulings": [
@@ -462,7 +462,7 @@
         "sha256": "765d1dc6ff9bdd82b130c81c77095df21150f2c3fc8467ae429638a52e995f6d",
         "trackingRef": "main"
       },
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "patch": "sources/patches/better-colors.patch"
     },
     {
@@ -609,17 +609,17 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-accessibility/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-accessibility/source.md",
-      "sourceSha256": "6a6465c044783968bae9896fd9e2e78437b90578fe3309b6dee6ef6a920e45f9",
+      "sourceSha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
       "license": "sources/upstream/better-accessibility/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/accessibility/index.md",
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "consumers": [
         "atlas-review"
       ],
@@ -628,7 +628,7 @@
       ],
       "carriedPath": "references/accessibility/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-accessibility.patch",
       "supportingFiles": [
         {
@@ -641,9 +641,7 @@
           "snapshot": "sources/upstream/better-accessibility/supporting/focus-and-keyboard.md",
           "relativePath": "focus-and-keyboard.md",
           "upstreamPath": "skills/better-accessibility/focus-and-keyboard.md",
-          "sourceSha256": "ace66413242a31df97f1d5101bddc98d871c97716cbc936a439291ea5fda7e54",
-          "method": "skills/atlas-review/references/accessibility/focus-and-keyboard.md",
-          "patch": "sources/patches/better-accessibility-focus-and-keyboard.patch"
+          "sourceSha256": "4269eb91cf977b184b43b27e0c432fe5a22bc5dcf364d8f49b571618ad6b8d1f"
         },
         {
           "snapshot": "sources/upstream/better-accessibility/supporting/forms.md",
@@ -661,7 +659,7 @@
           "snapshot": "sources/upstream/better-accessibility/supporting/motion-and-zoom.md",
           "relativePath": "motion-and-zoom.md",
           "upstreamPath": "skills/better-accessibility/motion-and-zoom.md",
-          "sourceSha256": "743bae6a93843ff07ebb283d8de31e3ecd184e04f8de639b0e3b0949088fc13a",
+          "sourceSha256": "2b494485f8bdbf559bc118c04374696a55bae8b9fb55cddcf376b2a84a968d2b",
           "method": "skills/atlas-review/references/accessibility/motion-and-zoom.md",
           "patch": "sources/patches/better-accessibility/motion-and-zoom.md.patch"
         },
@@ -677,13 +675,13 @@
           "snapshot": "sources/upstream/better-accessibility/supporting/screen-readers.md",
           "relativePath": "screen-readers.md",
           "upstreamPath": "skills/better-accessibility/screen-readers.md",
-          "sourceSha256": "a65faa6f28ef972b71328d5aaafb1c13fc9796b02bfa0557ae23a02569267c3b"
+          "sourceSha256": "c160daac50123b9ea42cdb57f2c08aaebe6184b8b975f945c90bb6506f25d660"
         },
         {
           "snapshot": "sources/upstream/better-accessibility/supporting/semantics-and-aria.md",
           "relativePath": "semantics-and-aria.md",
           "upstreamPath": "skills/better-accessibility/semantics-and-aria.md",
-          "sourceSha256": "dfbadab983f65cd5f666ee4e1aecdf9a243ea206876a3f575a12f0b1314f6e37",
+          "sourceSha256": "5e9da08a9564797894c977e91352f895211184e0d71c790fcbf58403da52c9a7",
           "method": "skills/atlas-review/references/accessibility/semantics-and-aria.md",
           "patch": "sources/patches/better-accessibility/semantics-and-aria.md.patch"
         }

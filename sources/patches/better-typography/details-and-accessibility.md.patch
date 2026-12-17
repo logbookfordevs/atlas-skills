@@ -1,0 +1,13 @@
+diff --git a/source.md b/source.md
+index f260f37..404be4e 100644
+--- a/source.md
++++ b/source.md
+@@ -66,7 +66,7 @@ a:hover {
+ </div>
+ ```
+ 
+-`shrink-0` preserves the compensated width inside the flex wrapper. The wrapper clips the oversized layout box and draws an unscaled focus outline. How the focus ring looks is `better-accessibility`'s.
++`shrink-0` preserves the compensated width inside the flex wrapper. The wrapper clips the oversized layout box and draws an unscaled focus outline. How the focus ring looks is [Accessibility](../accessibility/index.md)'s.
+ 
+ The transform shrinks the whole box, not only the glyphs, so let a wrapper draw the field's surface and keep the input transparent. A background, border or ring on the scaled element shrinks with the text and misses the intended hit area.
+ 

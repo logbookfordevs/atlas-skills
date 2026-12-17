@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index 95ecb61..6a0fa22 100644
+index 0939acb..2315991 100644
 --- a/source.md
 +++ b/source.md
 @@ -5,9 +5,12 @@ description: Sets and reviews how text renders, from the type scale and spacing
@@ -29,8 +29,8 @@ index 95ecb61..6a0fa22 100644
  
  Set `text-underline-position: from-font` and `text-decoration-thickness: from-font`, or tune `text-underline-offset` and thickness by hand. A dotted `text-decoration-style` hints that a word carries extra information, such as an abbreviation or a defined term. See the [underline recipes](details-and-accessibility.md#underlines).
  
--Color is the only part of a real underline that animates reliably. Any other underline animation needs a separate element, and its motion is `better-ui`'s.
-+Color is the only part of a real underline that animates reliably. Any other underline animation needs a separate element, and its motion is [UI Polish](../ui/index.md)'s.
+-Color is the only part of a real underline that animates reliably. Any other underline animation needs a separate element, and its motion is `better-motion`'s.
++Color is the only part of a real underline that animates reliably. Any other underline animation needs a separate element, and its motion is Atlas Motion's.
  
  ## Inputs at 16px on mobile
  

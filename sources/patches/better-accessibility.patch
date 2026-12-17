@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index b5293ec..9540136 100644
+index 3197a11..4b0f40f 100644
 --- a/source.md
 +++ b/source.md
 @@ -5,11 +5,14 @@ description: Reviews and fixes keyboard and focus behavior, ARIA, accessible nam
@@ -13,8 +13,8 @@ index b5293ec..9540136 100644
  
  Reviewing means two walks. Keyboard-only, where every flow completes without a mouse. Then screen-reader, where every control announces a name, a role and its state. When unsure, take the platform default over a custom rebuild, and remove ARIA rather than add it.
  
--Contrast measurement and color fixes belong to `better-colors`. Text sizing, iOS input zoom and language metadata belong to `better-typography`. Spacing between targets and spatial RTL belong to `better-layout`. Label, error and alt-text wording belong to `better-writing`. Animation recipes, hover styling and scroll containment belong to `better-ui`.
-+Contrast measurement and color fixes belong to [Color](../color/index.md). Text sizing, iOS input zoom and language metadata belong to [Type](../type/index.md). Spacing between targets and spatial RTL belong to [Layout](../layout/index.md). Label, error and alt-text wording belong to [Copy](../copy/index.md). Animation recipes, hover styling and scroll containment belong to [UI Polish](../ui/index.md).
+-Contrast measurement and color fixes belong to `better-colors`. Text sizing, iOS input zoom and language metadata belong to `better-typography`. Spacing between targets and spatial RTL belong to `better-layout`. Label and error wording belong to `better-writing`. Animation recipes belong to `better-motion`. Hover styling and scroll containment belong to `better-ui`.
++Contrast measurement and color fixes belong to [Color](../color/index.md). Text sizing, iOS input zoom and language metadata belong to [Type](../type/index.md). Spacing between targets and spatial RTL belong to [Layout](../layout/index.md). Label and error wording belong to [Copy](../copy/index.md). Animation recipes belong to Atlas Motion. Hover styling and scroll containment belong to [UI Polish](../ui/index.md).
  
  ## Criteria, not conventions
  
@@ -22,12 +22,12 @@ index b5293ec..9540136 100644
  
  A custom ring needs a project focus token or another explicit color. It must reach 3:1 against every adjacent color it crosses under 1.4.11, and a ring drawn in `currentColor` gets the same check. A `2px` solid perimeter with a 3:1 change of contrast is the 2.4.13 AAA target. Never use `outline: none` without a verified replacement, and preserve system colors in forced-colors mode.
  
--A focused element must never sit fully hidden behind a sticky header, footer or banner (2.4.11). Pad the scroller by the sticky chrome's height, a fix `better-layout` owns. Recipes are in [focus-and-keyboard.md](focus-and-keyboard.md).
-+A focused element must never sit fully hidden behind a sticky header, footer or banner (2.4.11). Pad the scroller by the sticky chrome's height, a fix [Layout](../layout/index.md) owns. Recipes are in [focus-and-keyboard.md](focus-and-keyboard.md).
+-A focused element must never sit fully hidden behind a sticky header, footer or banner (2.4.11). Pad the scroller by the sticky chrome's height, a fix `better-layout` owns.
++A focused element must never sit fully hidden behind a sticky header, footer or banner (2.4.11). Pad the scroller by the sticky chrome's height, a fix [Layout](../layout/index.md) owns.
  
  ## Full keyboard support
  
-@@ -77,7 +80,7 @@ This skill decides which contrast requirement applies:
+@@ -77,11 +80,11 @@ This skill decides which contrast requirement applies:
  | 1.4.3 AA | Large text, at least `24px` or `18.67px` bold | 3:1 |
  | 1.4.11 AA | UI component boundaries, states and meaningful graphics | 3:1 |
  
@@ -36,12 +36,17 @@ index b5293ec..9540136 100644
  
  ## Honor prefers-reduced-motion
  
+-Wrap movement, scale and blur in `@media (prefers-reduced-motion: no-preference)` so they are opt-in. Opacity fades, loading spinners, instant state changes and a brief press scale stay outside it. Under reduced motion, kill parallax and autoplay entirely. The fallback recipe is `better-motion`'s. See [motion-and-zoom.md](motion-and-zoom.md).
++Wrap movement, scale and blur in `@media (prefers-reduced-motion: no-preference)` so they are opt-in. Opacity fades, loading spinners, instant state changes and a brief press scale stay outside it. Under reduced motion, kill parallax and autoplay entirely. The fallback recipe is Atlas Motion's. See [motion-and-zoom.md](motion-and-zoom.md).
+ 
+ ## Nothing the user needs runs on a timer
+ 
 @@ -103,7 +106,7 @@ Use headings that describe their sections and form a coherent outline. Expose on
  
  ## Survive zoom and text resize
  
--Text must survive 200% resize (1.4.4), and the page must reflow at 320px width without horizontal scrolling (1.4.10). Text containers take `min-height`, not `height`, and `better-layout` owns the rest of that fix. Never set `maximum-scale=1` or `user-scalable=no` in the viewport meta. iOS input zoom is fixed with `better-typography`'s `16px` rule instead.
-+Text must survive 200% resize (1.4.4), and the page must reflow at 320px width without horizontal scrolling (1.4.10). Text containers take `min-height`, not `height`, and [Layout](../layout/index.md) owns the rest of that fix. Never set `maximum-scale=1` or `user-scalable=no` in the viewport meta. iOS input zoom is fixed with [Type](../type/index.md)'s `16px` rule instead.
+-Text must survive 200% resize (1.4.4), and the page must reflow at 320px width without horizontal scrolling (1.4.10). `better-layout` owns the clipping fix. Never set `maximum-scale=1` or `user-scalable=no` in the viewport meta. iOS input zoom is fixed with `better-typography`'s `16px` rule instead.
++Text must survive 200% resize (1.4.4), and the page must reflow at 320px width without horizontal scrolling (1.4.10). [Layout](../layout/index.md) owns the clipping fix. Never set `maximum-scale=1` or `user-scalable=no` in the viewport meta. iOS input zoom is fixed with [Type](../type/index.md)'s `16px` rule instead.
  
  ## Before you finish
  
