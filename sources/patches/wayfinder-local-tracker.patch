@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index 0209a19..5e5617e 100644
+index 8b26afb..ffaaa00 100644
 --- a/source.md
 +++ b/source.md
 @@ -1,30 +1,12 @@
@@ -38,4 +38,4 @@ index 0209a19..5e5617e 100644
 -- **Frontier**: scan `.scratch/<effort>/issues/` for files that are open, unblocked, and unclaimed; first by number wins.
 +- **Frontier**: scan `docs/tickets/<effort>/issues/` for files that are open, unblocked, and unclaimed; first by number wins.
  - **Claim**: set `Status: claimed` and save before any work.
- - **Resolve**: append the answer under an `## Answer` heading, set `Status: resolved`, then append a context pointer (gist + link) to the map's Decisions-so-far in `map.md`.
+ - **Resolve**: append the answer under an `## Answer` heading, set `Status: resolved`, then add a context pointer (gist + link) under the `## Decisions so far` heading in `map.md`.

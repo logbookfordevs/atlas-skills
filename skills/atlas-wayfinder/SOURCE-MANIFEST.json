@@ -40,26 +40,26 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/wayfinder/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "supportingFiles": [],
       "notices": [],
-      "sourceSha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
+      "sourceSha256": "ef9b0a18d1300f0b5ffbda6c70e6c040b222b5d59deefd433963d34d428cfa5a",
       "carriedPath": "references/wayfinder/wayfinder.md",
-      "carriedSha256": "86334dde4bb21f5e6afa69e82d743041a224c40d685ed73fc1bc49579c32eb8b",
+      "carriedSha256": "1208342a9e23056cf074a1ae08f796e6c590a6ea8c904edd738600c52e405e1e",
       "licensePath": "licenses/wayfinder.txt",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "adaptation": "Replace Grilling and Domain Modeling skill calls with direct bundled-reference links. Load independent Research, Prototype and Notes skills through the active host mechanism. Use the configured tracker adapter or bundled local fallback instead of requiring upstream setup. Recognize the local Type field as the ticket type. Preserve map semantics, labels, research branches, human decisions and one-ticket session boundaries.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "wayfinder-local-routing"
       ],
       "patch": "sources/patches/wayfinder.patch",
-      "patchSha256": "23c6cc94b15d7004762eea5bc332349e67d45a3748823638454707d6a379aaa6"
+      "patchSha256": "4c9a429674c54e49edb45dfce9dd80340fb0cce44a07aa0034f56b90dd3a144a"
     },
     {
       "id": "wayfinder-local-tracker",
@@ -67,7 +67,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
         "licensePath": "LICENSE",
         "trackingRef": "main",
@@ -77,19 +77,19 @@
       },
       "supportingFiles": [],
       "notices": [],
-      "sourceSha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+      "sourceSha256": "53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d",
       "carriedPath": "references/tracker/local.md",
-      "carriedSha256": "a7947f998424fb7679ca215e9cb4ab0fd63ea09fe5f952b868ce876b776385a6",
+      "carriedSha256": "f26193ada06970af014e3f044b565a2415eca9a0c8113afd9c852696d21cadfa",
       "licensePath": "licenses/wayfinder-local-tracker.txt",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "adaptation": "Carry the upstream local Wayfinding operations as a focused fallback. Omit unrelated spec and implementation triage guidance. Honor repository or user storage conventions and otherwise use docs/tickets/<effort> instead of .scratch.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "wayfinder-local-routing"
       ],
       "patch": "sources/patches/wayfinder-local-tracker.patch",
-      "patchSha256": "2348b5c30f8a4ed51c9070a30f47e196f1587db3b0116eb1edc7449f1051ed76"
+      "patchSha256": "fe4d9e0850888a6512f47109c4435dad847e5e3a55149a570724035107f64513"
     }
   ],
   "rulings": [
@@ -110,9 +110,9 @@
   "files": {
     "SKILL.md": "99e0738c91750669e5b8b4ff64f5ffa430d23ce9626d1f1f83b97299d35d9b6d",
     "agents/openai.yaml": "3625f4453bfc36cc8741e352fa4422925fbcafdbc5708efd4c0490401ef48e5d",
-    "references/wayfinder/wayfinder.md": "86334dde4bb21f5e6afa69e82d743041a224c40d685ed73fc1bc49579c32eb8b",
+    "references/wayfinder/wayfinder.md": "1208342a9e23056cf074a1ae08f796e6c590a6ea8c904edd738600c52e405e1e",
     "licenses/wayfinder.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-    "references/tracker/local.md": "a7947f998424fb7679ca215e9cb4ab0fd63ea09fe5f952b868ce876b776385a6",
+    "references/tracker/local.md": "f26193ada06970af014e3f044b565a2415eca9a0c8113afd9c852696d21cadfa",
     "licenses/wayfinder-local-tracker.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
   }
 }
