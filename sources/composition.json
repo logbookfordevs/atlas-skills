@@ -4129,25 +4129,25 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/t3dotgg/tstack",
-        "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+        "commit": "b4260d887cf22bd26617cdf86847138577d46414",
         "path": "skills/council/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/tstack-council/source.md",
-      "sourceSha256": "91cab56e85ca2ce2920961b50931573890e0513adbc5a60b33969b1e2501251c",
+      "sourceSha256": "44c72131c024e50e781089898f104ef542f29c7dfe38e43c3c5cc733e34482f3",
       "license": "sources/upstream/tstack-council/LICENSE",
       "licenseSha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
       "method": "utility-skills/challenge/references/council.md",
       "carriedPath": "references/council.md",
       "patch": "sources/patches/tstack-council.patch",
-      "adaptation": "Retain broad independent feedback and synthesis of disagreements. Replace fixed three-provider roster with scope-based Arena selection; replace scores, automatic repairs, PR publication and unanimous-satisfaction loop with advisory evidence states and bounded reconciliation. Adopt incremental result checking while other reviewers run, without the upstream fix decisions or late-result scores.",
+      "adaptation": "Retain broad independent feedback and synthesis of disagreements. Replace fixed three-provider roster with scope-based Arena selection; replace pre-audit fixes, scores, automatic repairs, PR publication and the score-target loop with advisory evidence states and bounded reconciliation. Adopt incremental result checking with files left unchanged until the round finishes, the brief against low-value tests, and the scope-creep guard as a limit on recommendations.",
       "consumers": [
         "challenge"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
