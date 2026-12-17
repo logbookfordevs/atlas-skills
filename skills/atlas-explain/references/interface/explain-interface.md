@@ -71,7 +71,7 @@ Without the page there is no code to read. You are proposing how it could be bui
 
 A visual effect is rarely one declaration. It is a stack, such as an element oversized past its container, a low-alpha multi-stop gradient, a large `filter: blur()` and a `backdrop-filter` layer above.
 
-Report the stack in paint order with the declaration doing the work on each layer. The `linear-gradient()` alone explains little when the blur and the oversize produce most of what the reader sees. [find-the-effect.md](find-the-effect.md) holds the search recipes and the three things that otherwise cost you the answer.
+Report the stack in paint order with the declaration doing the work on each layer. The `linear-gradient()` alone explains little when the blur and the oversize produce most of what the reader sees. [find-the-effect.md](find-the-effect.md) holds the search recipes and the traps that otherwise cost you the answer.
 
 ## Explain the mechanism, not the readout
 
