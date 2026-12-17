@@ -505,24 +505,24 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "b0618bc436ad893b3c5e84e55fba86586d34a404",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/to-tickets/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/to-tickets/source.md",
-      "sourceSha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+      "sourceSha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
       "license": "sources/upstream/to-tickets/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-to-tickets/SKILL.md",
-      "adaptation": "Existing Leonardo fork bytes preserved. A replayable patch records differences against this pinned maintenance baseline; the historical fork-origin revision is unknown. This is not a claim about the original fork base. Public entry renamed to atlas-to-tickets; remaining behavior preserved. The description reflects local-first artifact storage and tracker publication on request.",
+      "adaptation": "Existing Leonardo fork bytes preserved. A replayable patch records differences against this pinned maintenance baseline; the historical fork-origin revision is unknown. This is not a claim about the original fork base. Public entry renamed to atlas-to-tickets; remaining behavior preserved. The description reflects local-first artifact storage and tracker publication on request. Ticket templates live in the bundled ticket-templates reference, which mirrors upstream template changes such as the optional Parent section.",
       "consumers": [
         "atlas-to-tickets"
       ],
       "rulings": [],
       "carriedPath": "SKILL.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-09",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/to-tickets.patch",
       "supportingFiles": [
         {
@@ -539,24 +539,24 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/code-review/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/code-review/source.md",
-      "sourceSha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+      "sourceSha256": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
       "license": "sources/upstream/code-review/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-review/references/code/code-review.md",
-      "adaptation": "Atlas review adaptations on the pinned upstream baseline; the historical fork-origin revision is unknown. Scope covers branch, PR, commit and working-tree changes. Spec sources follow Atlas intent and tracking records, and Spec verifies tracking claims. Standards discovery adds AGENTS.md and CLAUDE.md and checks comments against the repository comment policy. Reviewer selection defers to Team Up's review floors, with the stronger reviewer on Spec. Other upstream wording, the smell baseline, foreground dispatch and aggregation stay verbatim.",
+      "adaptation": "Atlas review adaptations on the pinned upstream baseline; the historical fork-origin revision is unknown. Upstream's merge-base diff with untracked files sets the scope; Atlas adds PR metadata as a fixed-point source, asks only when interpretations materially differ, and allows single-commit review. Spec sources follow Atlas intent and tracking records, and Spec verifies tracking claims. Standards discovery adds AGENTS.md and CLAUDE.md and checks comments against the repository comment policy. Reviewer selection defers to Team Up's review floors, with the stronger reviewer on Spec. Other upstream wording, the smell baseline, foreground dispatch and aggregation stay verbatim.",
       "consumers": [
         "atlas-review"
       ],
       "rulings": [],
       "carriedPath": "references/code/code-review.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/code-review.patch",
       "supportingFiles": [
         {
@@ -1139,13 +1139,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/tdd/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/tdd/source.md",
-      "sourceSha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+      "sourceSha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
       "license": "sources/upstream/tdd/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/engineering-principles/references/tdd/tdd.md",
@@ -1176,7 +1176,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-tdd-seam-and-review",
         "implement-architect-phases"
@@ -1218,13 +1218,13 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/productivity/grilling/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/grilling/source.md",
-      "sourceSha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+      "sourceSha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
       "license": "sources/upstream/grilling/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "sources/upstream/grilling/source.md",
@@ -1242,7 +1242,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1251,13 +1251,13 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/domain-modeling/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/domain-modeling/source.md",
-      "sourceSha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
+      "sourceSha256": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
       "license": "sources/upstream/domain-modeling/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "sources/upstream/domain-modeling/source.md",
@@ -1271,13 +1271,13 @@
           "upstreamPath": "skills/engineering/domain-modeling/ADR-FORMAT.md",
           "relativePath": "ADR-FORMAT.md",
           "snapshot": "sources/upstream/domain-modeling/support/ADR-FORMAT.md",
-          "sourceSha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+          "sourceSha256": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4"
         },
         {
           "upstreamPath": "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md",
           "relativePath": "GLOSSARY-FORMAT.md",
           "snapshot": "sources/upstream/domain-modeling/support/GLOSSARY-FORMAT.md",
-          "sourceSha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801"
+          "sourceSha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6"
         },
         {
           "upstreamPath": "skills/engineering/domain-modeling/agents/openai.yaml",
@@ -1287,7 +1287,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1332,7 +1332,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
         "licensePath": "LICENSE",
         "trackingRef": "main",
@@ -1341,7 +1341,7 @@
         ]
       },
       "snapshot": "sources/upstream/wayfinder-local-tracker/source.md",
-      "sourceSha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+      "sourceSha256": "53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d",
       "license": "sources/upstream/wayfinder-local-tracker/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-wayfinder/references/tracker/local.md",
@@ -1352,7 +1352,7 @@
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "wayfinder-local-routing"
       ],
@@ -1364,13 +1364,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/wayfinder/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/wayfinder/source.md",
-      "sourceSha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
+      "sourceSha256": "ef9b0a18d1300f0b5ffbda6c70e6c040b222b5d59deefd433963d34d428cfa5a",
       "license": "sources/upstream/wayfinder/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-wayfinder/references/wayfinder/wayfinder.md",
@@ -1388,7 +1388,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "wayfinder-local-routing"
       ],
@@ -2337,13 +2337,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/retro/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/matt-retro/source.md",
-      "sourceSha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+      "sourceSha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
       "license": "sources/upstream/matt-retro/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-retro/references/diagnose/retro.md",
@@ -2362,7 +2362,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "retro-mode-authority"
       ]
@@ -4246,13 +4246,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/implement-spec/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/implement-spec/source.md",
-      "sourceSha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+      "sourceSha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
       "license": "sources/upstream/implement-spec/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "utility-skills/ticket-graph/SKILL.md",
@@ -4271,7 +4271,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-05",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-spec-coordination"
       ]

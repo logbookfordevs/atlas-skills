@@ -8,7 +8,7 @@ The user has asked for a **retrospective**. You are suggesting improvements to t
 
 ## Steps
 
-1. When assessing agent instructions, load the available `writing-for-agents` skill for its writing criteria. If unavailable, report that criteria gap; continue independent investigation.
+1. Load the available `writing-for-agents` skill for the style guide to steering files. If unavailable, report that criteria gap; continue independent investigation.
 
 2. Read the primary sources for the session the user specifies. Use available transcript access for that conversation and its workspace, matching the session identity; do not search unrelated conversations. Report unavailable history as a gap. If the user doesn't specify a session, default to the current one.
 

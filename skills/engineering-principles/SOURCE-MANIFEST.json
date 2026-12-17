@@ -78,7 +78,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/tdd/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -100,20 +100,20 @@
         }
       ],
       "notices": [],
-      "sourceSha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+      "sourceSha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
       "carriedPath": "references/tdd/tdd.md",
-      "carriedSha256": "ce62a1a96ae6df6033be485d7ad5fc0089dbb2bf341331d9cd683b266ed3a93e",
+      "carriedSha256": "4e7cec3b3ed847ca6403e4c63966ca5356cec4425393a4213f2a6d079fc942f5",
       "licensePath": "licenses/tdd.txt",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "adaptation": "Keep the TDD method and all supporting examples. Preserve upstream invocation metadata in source snapshots only. Resolve helper skill loading through the active harness, route review ownership to Atlas Review, and honor Test Seams already approved in the source artifact. The red-green loop, public-interface test discipline and seam coverage notes remain intact.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-tdd-seam-and-review",
         "implement-architect-phases"
       ],
       "patch": "sources/patches/tdd.patch",
-      "patchSha256": "fad5c0a81610e95dd4517459b4ea9aeacde3bea770ae684b3d22eff06787417d"
+      "patchSha256": "b3b0cb6ed71a1b3b8fe72fa1b5e6c245508ce77a49e2754c774732db323fe196"
     },
     {
       "id": "source-driven-development",
@@ -579,7 +579,7 @@
   "files": {
     "SKILL.md": "8e9847e4eea80507af728d97bea135eeac63fb6f9b5df54a7632d70cb87620be",
     "agents/openai.yaml": "d630294f262a5b68160c3eb861e0242f568b98696021a87f1317f770b998ed87",
-    "references/tdd/tdd.md": "ce62a1a96ae6df6033be485d7ad5fc0089dbb2bf341331d9cd683b266ed3a93e",
+    "references/tdd/tdd.md": "4e7cec3b3ed847ca6403e4c63966ca5356cec4425393a4213f2a6d079fc942f5",
     "licenses/tdd.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "references/tdd/mocking.md": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
     "references/tdd/tests.md": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a",
