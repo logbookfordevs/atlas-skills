@@ -42,9 +42,9 @@ Use one of:
 
 <issue-template>
 
-## Parent
+## Parent (optional)
 
-A reference to the parent issue on the tracker (if the source was an existing issue, otherwise omit this section).
+The parent issue's title followed by its reference on the tracker.
 
 **Source:** <artifact names or links; relevant sections, headings, or line ranges; omit when there is no source artifact>
 
