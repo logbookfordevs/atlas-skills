@@ -1188,13 +1188,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/addyosmani/agent-skills",
-        "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "path": "skills/source-driven-development/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/source-driven-development/source.md",
-      "sourceSha256": "df38a852658679a67c7a9e4840160570c95094a13a63307e834045ddbf8aa287",
+      "sourceSha256": "36d95022095067b424c533041132e03577be99d4eb8165d30d76f1bb719e04c8",
       "license": "sources/upstream/source-driven-development/LICENSE",
       "licenseSha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
       "method": "skills/engineering-principles/references/source-driven/source-driven.md",
@@ -1206,7 +1206,7 @@
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-source-receipts",
         "implement-architect-phases"
@@ -1751,24 +1751,27 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/arena/SKILL.md",
         "licensePath": "LICENSE",
-        "trackingRef": "main"
+        "trackingRef": "main",
+        "includePaths": [
+          "skills/arena/SKILL.md"
+        ]
       },
       "snapshot": "sources/upstream/pstack-arena/source.md",
-      "sourceSha256": "a805e26bae282f952752892d1ca4d66d5a1834d3c32a5486cdd1ed4da7c4ca38",
+      "sourceSha256": "378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d",
       "license": "sources/upstream/pstack-arena/LICENSE",
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "method": "skills/team-up/references/arena/arena.md",
       "carriedPath": "references/arena/arena.md",
-      "adaptation": "Shared Arena method for Team Up candidate comparison and Architect. Use the shared role/model/effort selection reference instead of provider settings and fixed defaults; use cross-family judges when available and disclose skipped or uncheckable judging. Preserve bounded scheduling, output isolation, sequential fallback and caller minimums. Carry the complete contextual principle closure. Update bundled reference links for ordinary Markdown filenames. Permit callers to execute only explicitly selected phases with their own brief and evidence contract.",
+      "adaptation": "Shared Arena method for Team Up candidate comparison and Architect. Use the shared role/model/effort selection reference instead of provider settings and fixed defaults; use cross-family judges when available and disclose skipped or uncheckable judging. Preserve bounded scheduling, output isolation, sequential fallback and caller minimums. Carry the complete contextual principle closure. Update bundled reference links for ordinary Markdown filenames. Permit callers to execute only explicitly selected phases with their own brief and evidence contract. Scope tracking to SKILL.md: the generated agents/openai.yaml host policy applies only to a standalone skill root, and Team Up owns its own host metadata.",
       "consumers": [
         "team-up"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -4318,25 +4321,25 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/t3dotgg/tstack",
-        "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+        "commit": "b4260d887cf22bd26617cdf86847138577d46414",
         "path": "skills/council/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/tstack-council/source.md",
-      "sourceSha256": "91cab56e85ca2ce2920961b50931573890e0513adbc5a60b33969b1e2501251c",
+      "sourceSha256": "44c72131c024e50e781089898f104ef542f29c7dfe38e43c3c5cc733e34482f3",
       "license": "sources/upstream/tstack-council/LICENSE",
       "licenseSha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
       "method": "utility-skills/challenge/references/council.md",
       "carriedPath": "references/council.md",
       "patch": "sources/patches/tstack-council.patch",
-      "adaptation": "Retain broad independent feedback and synthesis of disagreements. Replace fixed three-provider roster with scope-based Arena selection; replace scores, automatic repairs, PR publication and unanimous-satisfaction loop with advisory evidence states and bounded reconciliation. Adopt incremental result checking while other reviewers run, without the upstream fix decisions or late-result scores.",
+      "adaptation": "Retain broad independent feedback and synthesis of disagreements. Replace fixed three-provider roster with scope-based Arena selection; replace pre-audit fixes, scores, automatic repairs, PR publication and the score-target loop with advisory evidence states and bounded reconciliation. Adopt incremental result checking with files left unchanged until the round finishes, the brief against low-value tests, and the scope-creep guard as a limit on recommendations.",
       "consumers": [
         "challenge"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
@@ -4347,25 +4350,28 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/addyosmani/agent-skills",
-        "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "path": "skills/doubt-driven-development/SKILL.md",
         "licensePath": "LICENSE",
-        "trackingRef": "main"
+        "trackingRef": "main",
+        "includePaths": [
+          "skills/doubt-driven-development/SKILL.md"
+        ]
       },
       "snapshot": "sources/upstream/doubt-driven-development/source.md",
-      "sourceSha256": "7a7d53d9d2b93ca7af8d882718753dc7887716f143e7937ecbc381f26416bda7",
+      "sourceSha256": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8",
       "license": "sources/upstream/doubt-driven-development/LICENSE",
       "licenseSha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
       "method": "utility-skills/challenge/references/doubt.md",
       "carriedPath": "references/doubt.md",
       "patch": "sources/patches/doubt-driven-development.patch",
-      "adaptation": "Extract fresh reviewer context, reconcile findings against constraints and bound review cycles. Apply only to the selected challenge; preserve the claim when it is the assessment under review. Use Team Up instead of persona/CLI orchestration and mandatory repeated cross-model permission flows.",
+      "adaptation": "Extract fresh reviewer context, reconcile findings against constraints and bound review cycles. Apply only to the selected challenge; preserve the claim when it is the assessment under review. Use Team Up instead of persona/CLI orchestration and mandatory repeated cross-model permission flows. Scope tracking to SKILL.md: the bundled references/shared/orchestration-patterns.md documents the upstream repository's persona and slash-command catalog, which only the replaced Loading Constraints linked.",
       "consumers": [
         "challenge"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-09",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
@@ -4473,7 +4479,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/pasqualevitiello/plotter",
-        "commit": "01df092aed163462ca5902c7b21a9c9f7c60e68f",
+        "commit": "83c627fb43dba4aa6e2145edd83cb134dcb26479",
         "path": "skills/plotter/SKILL.md",
         "licensePath": "skills/plotter/LICENSE",
         "trackingRef": "main",
@@ -4482,11 +4488,11 @@
         ]
       },
       "snapshot": "sources/upstream/plotter/source.md",
-      "sourceSha256": "4a9dd8c155d3797fc524da0d01c1daa27acdd673e200083b9924ad7aa80197ab",
+      "sourceSha256": "faf467baed37e556a85263d0fe2edfe89cccbe9b5aa825a9bc372272221ea426",
       "license": "sources/upstream/plotter/LICENSE",
       "licenseSha256": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "method": "sources/upstream/plotter/source.md",
       "carriedPath": "references/plotter/plotter.md",
       "adaptation": "Carry Plotter as an Atlas Figures treatment. The entry, drafting rules, catalogue, foundation, scripts, font and examples remain verbatim; supporting references and the standard builder point to the renamed plotter.md entry. Keep the MIT license, NOTICE.md and the Cal Sans OFL with the package.",
@@ -5267,7 +5273,7 @@
           "snapshot": "sources/upstream/plotter/support/references/drawing.md",
           "relativePath": "references/drawing.md",
           "upstreamPath": "skills/plotter/references/drawing.md",
-          "sourceSha256": "5a5793c5722953d7b515423c17eb2fa34aed40ae591bdf628c8e3b0e698adaa4",
+          "sourceSha256": "232ff1c85b468ab98e17c136b8d33967c27e52c2a59ffdc875ee71d328360d6c",
           "method": "creative-skills/atlas-figures/references/plotter/references/drawing.md",
           "patch": "sources/patches/plotter/references/drawing.md.patch"
         },
@@ -5429,7 +5435,7 @@
           "snapshot": "sources/upstream/plotter/support/scripts/check.py",
           "relativePath": "scripts/check.py",
           "upstreamPath": "skills/plotter/scripts/check.py",
-          "sourceSha256": "178e048713f83d6a606764286ee8839cd65b0f4988d61f08f39ae69a3cef9917"
+          "sourceSha256": "7546427ae7d9fc80c85de20004857dbbedf00bf98c4988e7c25bd90e054f12fc"
         },
         {
           "snapshot": "sources/upstream/plotter/support/scripts/export-svg.py",

@@ -2268,7 +2268,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/pasqualevitiello/plotter",
-        "commit": "01df092aed163462ca5902c7b21a9c9f7c60e68f",
+        "commit": "83c627fb43dba4aa6e2145edd83cb134dcb26479",
         "path": "skills/plotter/SKILL.md",
         "licensePath": "skills/plotter/LICENSE",
         "trackingRef": "main",
@@ -3169,11 +3169,11 @@
         {
           "upstreamPath": "skills/plotter/references/drawing.md",
           "classification": "patched",
-          "sourceSha256": "5a5793c5722953d7b515423c17eb2fa34aed40ae591bdf628c8e3b0e698adaa4",
+          "sourceSha256": "232ff1c85b468ab98e17c136b8d33967c27e52c2a59ffdc875ee71d328360d6c",
           "carriedPath": "references/plotter/references/drawing.md",
-          "carriedSha256": "a0ed9c1857bf8e09d9fd18910cb38acd7cb3ac57a7662ddfe6ae0a4605652e86",
+          "carriedSha256": "0ab6e220fb18d44bc59988eb1985155cb45a427c0fcd5e1921e75c1dabc7702e",
           "patch": "sources/patches/plotter/references/drawing.md.patch",
-          "patchSha256": "61b81ef54d4c7150764b257f025d491c022fbc6e6d21885914f8a275a270670b"
+          "patchSha256": "aa91e637c028d981bc1a6f76e07c6ea0b3b55b06bc57a01d30a48c009de4bb66"
         },
         {
           "upstreamPath": "skills/plotter/references/drawings/EMP-03.svg",
@@ -3357,9 +3357,9 @@
         {
           "upstreamPath": "skills/plotter/scripts/check.py",
           "classification": "verbatim",
-          "sourceSha256": "178e048713f83d6a606764286ee8839cd65b0f4988d61f08f39ae69a3cef9917",
+          "sourceSha256": "7546427ae7d9fc80c85de20004857dbbedf00bf98c4988e7c25bd90e054f12fc",
           "carriedPath": "references/plotter/scripts/check.py",
-          "carriedSha256": "178e048713f83d6a606764286ee8839cd65b0f4988d61f08f39ae69a3cef9917"
+          "carriedSha256": "7546427ae7d9fc80c85de20004857dbbedf00bf98c4988e7c25bd90e054f12fc"
         },
         {
           "upstreamPath": "skills/plotter/scripts/export-svg.py",
@@ -3382,14 +3382,14 @@
           "carriedSha256": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603"
         }
       ],
-      "sourceSha256": "4a9dd8c155d3797fc524da0d01c1daa27acdd673e200083b9924ad7aa80197ab",
+      "sourceSha256": "faf467baed37e556a85263d0fe2edfe89cccbe9b5aa825a9bc372272221ea426",
       "carriedPath": "references/plotter/plotter.md",
-      "carriedSha256": "4a9dd8c155d3797fc524da0d01c1daa27acdd673e200083b9924ad7aa80197ab",
+      "carriedSha256": "faf467baed37e556a85263d0fe2edfe89cccbe9b5aa825a9bc372272221ea426",
       "licensePath": "licenses/plotter.txt",
       "licenseSha256": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603",
       "adaptation": "Carry Plotter as an Atlas Figures treatment. The entry, drafting rules, catalogue, foundation, scripts, font and examples remain verbatim; supporting references and the standard builder point to the renamed plotter.md entry. Keep the MIT license, NOTICE.md and the Cal Sans OFL with the package.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     }
   ],
@@ -3645,7 +3645,7 @@
     "references/minicharts/references/kit.md": "780258dba601290c79693bb1a2e503484d51a14d76cfab417b83abdd9d90e36e",
     "references/minicharts/references/types.md": "ca34a1e0044131fa8e89f31a3102ce582767eef76c0bb77b59dc7faf29cfb40a",
     "references/minicharts/LICENSE": "0c96c4ad865df96c508fa445521104c1104fe48bfa8856d76cbfc15c9f0564de",
-    "references/plotter/plotter.md": "4a9dd8c155d3797fc524da0d01c1daa27acdd673e200083b9924ad7aa80197ab",
+    "references/plotter/plotter.md": "faf467baed37e556a85263d0fe2edfe89cccbe9b5aa825a9bc372272221ea426",
     "licenses/plotter.txt": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603",
     "references/plotter/NOTICE.md": "fffca2483621bf831ba8dbca4787087563b0f7c4e7e559860f6a35542bfb32ff",
     "references/plotter/README.md": "cd2f0d76ac3648417e7ce9d24f5c83aae631f77d4c859a34f47c0cadb93daa2e",
@@ -3774,7 +3774,7 @@
     "references/plotter/references/catalogue/index.md": "49a92f3b0dd85322cf3827d3512e371e7b65f080ad7bfbb031779201b07905cb",
     "references/plotter/references/direction.md": "d34c484ccd1e2a2176a41ab4b8d6d262ef57d1a2641daf9f016e1b6783881e86",
     "references/plotter/references/drafting-standard.md": "0e8e14d4397f8c152ee1f30774c48cdfa80bf72626abacdda319d5d97e338224",
-    "references/plotter/references/drawing.md": "a0ed9c1857bf8e09d9fd18910cb38acd7cb3ac57a7662ddfe6ae0a4605652e86",
+    "references/plotter/references/drawing.md": "0ab6e220fb18d44bc59988eb1985155cb45a427c0fcd5e1921e75c1dabc7702e",
     "references/plotter/references/drawings/EMP-03.svg": "595d5174194ac7cfef182eb86488a8dda7ee53a20b0b0ed0b3197f60b04b0f66",
     "references/plotter/references/drawings/GEO-01.svg": "4082ec9a1000107cb1580fcd6826cff15cc15c2c3d919a79291d1d7070cce1d4",
     "references/plotter/references/drawings/INT-02.svg": "4b203778a9d05394ca1f436f09962330d712b998f9996fd195e61cdb24cc99f0",
@@ -3800,7 +3800,7 @@
     "references/plotter/references/verification-prompt.md": "3522b0cb833c3149234b6c40b09d04a3deefb5ffa58cb6eb0cb700d2de7974fc",
     "references/plotter/references/visual-grammar.md": "e7f7bdb8bf193105c043ceca60249e6792be5118896768984affe4db4950839e",
     "references/plotter/scripts/build-standard.py": "e4d47c5df687777e4366bdb275115ec72746368080504b3f4c8a4b26b9a52b90",
-    "references/plotter/scripts/check.py": "178e048713f83d6a606764286ee8839cd65b0f4988d61f08f39ae69a3cef9917",
+    "references/plotter/scripts/check.py": "7546427ae7d9fc80c85de20004857dbbedf00bf98c4988e7c25bd90e054f12fc",
     "references/plotter/scripts/export-svg.py": "3bf1db5e5d1bf5801a9be2a2a45afa8f1bb661bd190877068260976a0417216d",
     "references/plotter/scripts/render.py": "fac39056165eeed8abdfb369680cc52a0c0beef166aba650e58f09ec6ecbadab",
     "references/plotter/LICENSE": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603",
