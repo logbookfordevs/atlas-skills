@@ -735,7 +735,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/review-animations/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -752,14 +752,14 @@
         }
       ],
       "notices": [],
-      "sourceSha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+      "sourceSha256": "1b883627bc5b1fc7ed0b37dd5277ca37195b678e0474429af91129a179235d2f",
       "carriedPath": "references/motion/review-animations.md",
-      "carriedSha256": "a7e6c66eeab8bf3faa65b1e841f0f010deeb75e086207c3f52f99cc010d8ca0e",
+      "carriedSha256": "8e76524d20cff62a84609ca8d11e8da85c2f1d63653cf1417516ceeb104c891e",
       "licensePath": "licenses/review-animations.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Name Atlas Motion's Choreograph method in place of the sibling choreograph path in the entry and STANDARDS.md; otherwise the selected runtime tree and frontmatter are preserved.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [],
       "patch": "sources/patches/review-animations.patch",
       "patchSha256": "3e788a481f57a233d074aa9887e28864eb5e931c8d0cdd034d281e6093187250"
@@ -882,7 +882,7 @@
     "references/interface/changes/scope-resolution.md": "e36533b0b3989086d4485daeee0af31af84b809b5797616446419e06d388c064",
     "references/impact/blast-radius.md": "0633aee39637eebd36b2baa4dc6fd9aa3e82b4335d467d6d5605ce591d498d19",
     "licenses/pstack-blast-radius.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "references/motion/review-animations.md": "a7e6c66eeab8bf3faa65b1e841f0f010deeb75e086207c3f52f99cc010d8ca0e",
+    "references/motion/review-animations.md": "8e76524d20cff62a84609ca8d11e8da85c2f1d63653cf1417516ceeb104c891e",
     "licenses/review-animations.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "references/motion/STANDARDS.md": "de4c2f66153bfbf895c4ddcc559415184362c62a36cdc00a6a2ac84617589435",
     "references/ownership.md": "58f17dea6e8d70f346d5745ac5207cb5564c8d90d5a62de3ff678fc5561776af"

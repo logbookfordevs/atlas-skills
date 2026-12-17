@@ -193,13 +193,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/apple-design/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/apple-design/source.md",
-      "sourceSha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+      "sourceSha256": "9f2bcfe67110632119406acc2582a13a7c3d5e04f92cb71f6c67edac2bae7ed1",
       "license": "sources/upstream/apple-design/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-motion/references/fluid/apple-design.md",
@@ -208,7 +208,7 @@
         "atlas-motion"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "carriedPath": "references/fluid/apple-design.md",
       "supportingFiles": [],
       "rulings": [
@@ -573,13 +573,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/review-animations/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/review-animations/source.md",
-      "sourceSha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+      "sourceSha256": "1b883627bc5b1fc7ed0b37dd5277ca37195b678e0474429af91129a179235d2f",
       "license": "sources/upstream/review-animations/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-review/references/motion/review-animations.md",
@@ -590,7 +590,7 @@
       "rulings": [],
       "carriedPath": "references/motion/review-animations.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/review-animations/supporting/STANDARDS.md",
@@ -2173,7 +2173,7 @@
       "method": "utility-skills/writing-for-humans/references/technical/technical-writing.md",
       "carriedPath": "references/technical/technical-writing.md",
       "patch": "sources/patches/pstack-technical-writing.patch",
-      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Di\u00e1taxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
+      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Diátaxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
       "consumers": [
         "writing-for-humans"
       ],
@@ -3580,7 +3580,7 @@
       "adoptedAt": "2026-10-26",
       "method": "creative-skills/atlas-figures/references/teardown/teardown.md",
       "carriedPath": "references/teardown/teardown.md",
-      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft\u2019s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
+      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft’s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
       "supportingFiles": [
         {
           "relativePath": "agents/openai.yaml",
@@ -4201,7 +4201,7 @@
       "adoptedAt": "2026-11-09",
       "method": "sources/upstream/minicharts/source.md",
       "carriedPath": "references/minicharts/minicharts.md",
-      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu\u2019s license, attribution and NOTICE.md; updates require manual download review.",
+      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu’s license, attribution and NOTICE.md; updates require manual download review.",
       "supportingFiles": [
         {
           "relativePath": "NOTICE.md",
@@ -5654,7 +5654,7 @@
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For the complete change\u2019s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
+          "condition": "For the complete change’s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
         },
         {
           "id": "atlas-verify",
@@ -5788,7 +5788,7 @@
           "id": "atlas-figures",
           "relationship": "behavioral",
           "required": false,
-          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures\u2019 menu and user-owned treatment selection."
+          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures’ menu and user-owned treatment selection."
         },
         {
           "id": "atlas-review",
@@ -5917,7 +5917,7 @@
           "id": "team-up",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For Arena Phase A steps 3\u20134, Phase B and Phase F, using Challenge\u2019s review brief, scope-based reviewer count and evidence rules."
+          "condition": "For Arena Phase A steps 3–4, Phase B and Phase F, using Challenge’s review brief, scope-based reviewer count and evidence rules."
         }
       ]
     },
