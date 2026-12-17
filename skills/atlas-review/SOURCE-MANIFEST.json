@@ -99,7 +99,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-accessibility/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -107,12 +107,10 @@
       "supportingFiles": [
         {
           "upstreamPath": "skills/better-accessibility/focus-and-keyboard.md",
-          "classification": "patched",
-          "sourceSha256": "ace66413242a31df97f1d5101bddc98d871c97716cbc936a439291ea5fda7e54",
+          "classification": "verbatim",
+          "sourceSha256": "4269eb91cf977b184b43b27e0c432fe5a22bc5dcf364d8f49b571618ad6b8d1f",
           "carriedPath": "references/accessibility/focus-and-keyboard.md",
-          "carriedSha256": "21fea7f1389850cc047a2a3ffca2b245d59faf50b54c95f9a9b34a78145f82df",
-          "patch": "sources/patches/better-accessibility-focus-and-keyboard.patch",
-          "patchSha256": "113b8a5afde0b1eaded1f3280a2716072a7a9344adff8f3d46090609fc6b47b1"
+          "carriedSha256": "4269eb91cf977b184b43b27e0c432fe5a22bc5dcf364d8f49b571618ad6b8d1f"
         },
         {
           "upstreamPath": "skills/better-accessibility/forms.md",
@@ -131,11 +129,11 @@
         {
           "upstreamPath": "skills/better-accessibility/motion-and-zoom.md",
           "classification": "patched",
-          "sourceSha256": "743bae6a93843ff07ebb283d8de31e3ecd184e04f8de639b0e3b0949088fc13a",
+          "sourceSha256": "2b494485f8bdbf559bc118c04374696a55bae8b9fb55cddcf376b2a84a968d2b",
           "carriedPath": "references/accessibility/motion-and-zoom.md",
-          "carriedSha256": "25f16a89ed89f299fcf410ed8eb86f45ddb48f22bdb2b7963de2316796d4191b",
+          "carriedSha256": "efef8edaa3a6d6da351c730d87db84439fde64eff2d677b6e5780e8ce845bbbe",
           "patch": "sources/patches/better-accessibility/motion-and-zoom.md.patch",
-          "patchSha256": "5d1fe52429a0926fd0a8b6ecd0dbf43057a8a7620dc80a7ee46fd6b0ad4fd746"
+          "patchSha256": "6e5f11625df6c49f1a3fcf53b65d0aac59ecaee40f7f749c700bfa183c79bca6"
         },
         {
           "upstreamPath": "skills/better-accessibility/reporting.md",
@@ -149,34 +147,34 @@
         {
           "upstreamPath": "skills/better-accessibility/screen-readers.md",
           "classification": "verbatim",
-          "sourceSha256": "a65faa6f28ef972b71328d5aaafb1c13fc9796b02bfa0557ae23a02569267c3b",
+          "sourceSha256": "c160daac50123b9ea42cdb57f2c08aaebe6184b8b975f945c90bb6506f25d660",
           "carriedPath": "references/accessibility/screen-readers.md",
-          "carriedSha256": "a65faa6f28ef972b71328d5aaafb1c13fc9796b02bfa0557ae23a02569267c3b"
+          "carriedSha256": "c160daac50123b9ea42cdb57f2c08aaebe6184b8b975f945c90bb6506f25d660"
         },
         {
           "upstreamPath": "skills/better-accessibility/semantics-and-aria.md",
           "classification": "patched",
-          "sourceSha256": "dfbadab983f65cd5f666ee4e1aecdf9a243ea206876a3f575a12f0b1314f6e37",
+          "sourceSha256": "5e9da08a9564797894c977e91352f895211184e0d71c790fcbf58403da52c9a7",
           "carriedPath": "references/accessibility/semantics-and-aria.md",
-          "carriedSha256": "ebd2e87df6ec86599280c3204da1e542378f735c3a882f65d25fe043c97a74fb",
+          "carriedSha256": "822138b68c732dd85c998747eac4aca7bc18b8bbbba5b3592440018693f14546",
           "patch": "sources/patches/better-accessibility/semantics-and-aria.md.patch",
-          "patchSha256": "a93e065622d68afb229c7d3df7530ac5ef583745499fcacd4619773183a0d780"
+          "patchSha256": "b7c2248982422c6f9415669d58e92112b1c20ea4db1ed03e5acc44a4decb9e8f"
         }
       ],
       "notices": [],
-      "sourceSha256": "6a6465c044783968bae9896fd9e2e78437b90578fe3309b6dee6ef6a920e45f9",
+      "sourceSha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
       "carriedPath": "references/accessibility/index.md",
-      "carriedSha256": "21560657cf3fd8b03c5f2e28095ed0d2d72570d2d789caa36bcef0553c1b0b5f",
+      "carriedSha256": "553bce49ca824d7d1569025ab42204c0c8f458e0dd7dfa4c820b83bb20dfbaa6",
       "licensePath": "licenses/better-accessibility.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-interface-routing"
       ],
       "patch": "sources/patches/better-accessibility.patch",
-      "patchSha256": "6b2ab2d212dedd85b960810c037bc62c573fa991230fc65b6a3022cfe05c1632"
+      "patchSha256": "94638ff3aada7730fba3c18bad0202008cc0ccb8d111a2d1431da90a585817c6"
     },
     {
       "id": "better-colors",
@@ -184,7 +182,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-colors/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -193,16 +191,16 @@
         {
           "upstreamPath": "skills/better-colors/color-formats.md",
           "classification": "verbatim",
-          "sourceSha256": "3218f763a4dded7a599eb27482647cb3c500d241e1b67399fe7dbf28decb4007",
+          "sourceSha256": "9f0afd3f963efb97609d1827c63ec13496dd7aea959cb8b20270052ed4c86c0f",
           "carriedPath": "references/color/color-formats.md",
-          "carriedSha256": "3218f763a4dded7a599eb27482647cb3c500d241e1b67399fe7dbf28decb4007"
+          "carriedSha256": "9f0afd3f963efb97609d1827c63ec13496dd7aea959cb8b20270052ed4c86c0f"
         },
         {
           "upstreamPath": "skills/better-colors/color-usage.md",
           "classification": "verbatim",
-          "sourceSha256": "2e7d775c85f7168ffb61dcf7be7b04c8928ebebc54b4848dfc49d37618bb14d0",
+          "sourceSha256": "1260c1658a2f5108bca0bf41b0a7b8521b588b7b2c94c722188fdf9d06bc5327",
           "carriedPath": "references/color/color-usage.md",
-          "carriedSha256": "2e7d775c85f7168ffb61dcf7be7b04c8928ebebc54b4848dfc49d37618bb14d0"
+          "carriedSha256": "1260c1658a2f5108bca0bf41b0a7b8521b588b7b2c94c722188fdf9d06bc5327"
         },
         {
           "upstreamPath": "skills/better-colors/contrast.md",
@@ -216,16 +214,16 @@
         {
           "upstreamPath": "skills/better-colors/palette-generation.md",
           "classification": "verbatim",
-          "sourceSha256": "40c57150775debab7b073549c5e4a2cc8f9ec307e9045842eb57771f0e60c432",
+          "sourceSha256": "5aa3e75737fc16cd3b99aa6f74ce8716361527c2033c08f6ad8982860df92d06",
           "carriedPath": "references/color/palette-generation.md",
-          "carriedSha256": "40c57150775debab7b073549c5e4a2cc8f9ec307e9045842eb57771f0e60c432"
+          "carriedSha256": "5aa3e75737fc16cd3b99aa6f74ce8716361527c2033c08f6ad8982860df92d06"
         },
         {
           "upstreamPath": "skills/better-colors/palette-structure.md",
           "classification": "verbatim",
-          "sourceSha256": "55b9ff6fa3064ffc3c252c06712b4e4bbd04161b3b18f90b961412a5e420285b",
+          "sourceSha256": "03b27e19943912455029ae71f890ac954a5d18ef917fa9e9f78561ad5c5453a5",
           "carriedPath": "references/color/palette-structure.md",
-          "carriedSha256": "55b9ff6fa3064ffc3c252c06712b4e4bbd04161b3b18f90b961412a5e420285b"
+          "carriedSha256": "03b27e19943912455029ae71f890ac954a5d18ef917fa9e9f78561ad5c5453a5"
         },
         {
           "upstreamPath": "skills/better-colors/reporting.md",
@@ -239,9 +237,9 @@
         {
           "upstreamPath": "skills/better-colors/token-naming.md",
           "classification": "verbatim",
-          "sourceSha256": "be879f4ef883f20c16b8aac3505e04c914fef2f230c601c9dec24eb36580c02a",
+          "sourceSha256": "993d8adb1843fb9d2d32bf717dd33427a923c7831325d9fe6a7b2052adf47395",
           "carriedPath": "references/color/token-naming.md",
-          "carriedSha256": "be879f4ef883f20c16b8aac3505e04c914fef2f230c601c9dec24eb36580c02a"
+          "carriedSha256": "993d8adb1843fb9d2d32bf717dd33427a923c7831325d9fe6a7b2052adf47395"
         }
       ],
       "notices": [],
@@ -253,20 +251,20 @@
         "sha256": "765d1dc6ff9bdd82b130c81c77095df21150f2c3fc8467ae429638a52e995f6d",
         "trackingRef": "main"
       },
-      "sourceSha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+      "sourceSha256": "2cf6ea56e3dd6acae58f4d87c738ef1c636d37cc49e74544da5995f15c9f2889",
       "carriedPath": "references/color/index.md",
-      "carriedSha256": "09534893032a7a0f924906e25ae1136ebab06acc722a7a01dedca499669113f3",
+      "carriedSha256": "11b5927907bdabd3c8861a7b552be97df794ab52ad155500a71faa53917c6f28",
       "licensePath": "licenses/better-colors.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "craft-local-names",
         "review-interface-routing"
       ],
       "patch": "sources/patches/better-colors.patch",
-      "patchSha256": "e18de651e2de147f496de0fd197e8b089be2e685f7c1d1ff757220f499122f68"
+      "patchSha256": "6953ce2392d3a1f61f5513b0b1f0c4e9f394b08ff163ccca7e38e97d849a3051"
     },
     {
       "id": "better-layout",
@@ -274,7 +272,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-layout/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -283,11 +281,11 @@
         {
           "upstreamPath": "skills/better-layout/grouping-and-alignment.md",
           "classification": "patched",
-          "sourceSha256": "30057c8e063a3cb0026140c82de0c16510080c7c306876caacba1206d7e2483a",
+          "sourceSha256": "1e336424914cafb1e3afbcc599cacf1eb3211c24b09f4298b060a3ea84886ca2",
           "carriedPath": "references/layout/grouping-and-alignment.md",
-          "carriedSha256": "57fb668fc41bbfb3c57b4a39b547f54f47edd0d7965531e31b6d8b3fa6762036",
+          "carriedSha256": "84337e61d24149bea2df114c09c7bef98f9196d788f34b71de600dd00ed376ad",
           "patch": "sources/patches/better-layout/grouping-and-alignment.md.patch",
-          "patchSha256": "5e2ec69536cd5c3f8a50f15b21261770de304d0647a5b0e9414a4a62d0e45ca4"
+          "patchSha256": "2c733f99f2efa1f3342065ae6584c6c99b078dd9b3e68e1a750da68485bf5f45"
         },
         {
           "upstreamPath": "skills/better-layout/reporting.md",
@@ -300,12 +298,10 @@
         },
         {
           "upstreamPath": "skills/better-layout/spacing-and-adaptivity.md",
-          "classification": "patched",
-          "sourceSha256": "c823e1c53250497047d809206e4866a3de2ef335612e41d7422bde16cc6c93c0",
+          "classification": "verbatim",
+          "sourceSha256": "72323eed8434d18e78ab8d216246caae09465d7f253d1f0dd62fa273e5d30e8e",
           "carriedPath": "references/layout/spacing-and-adaptivity.md",
-          "carriedSha256": "27422b8e05901760e4e388251be2601c1e835986dfd4d409e8ffd492c258eeec",
-          "patch": "sources/patches/better-layout/spacing-and-adaptivity.md.patch",
-          "patchSha256": "5247da64b8cdb31559a204c4bb9a0c2ae56f43e92ce72cbbf3227c54cd114db8"
+          "carriedSha256": "72323eed8434d18e78ab8d216246caae09465d7f253d1f0dd62fa273e5d30e8e"
         }
       ],
       "notices": [],
@@ -317,20 +313,20 @@
         "sha256": "658f42ba16a656be37ec7b8e337ba94ae50e123815f264e68319d07943e05737",
         "trackingRef": "main"
       },
-      "sourceSha256": "fda25f5dddffd5a7a0aa9252f76269f9602d9384bf0925a356c2431408e308d6",
+      "sourceSha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
       "carriedPath": "references/layout/index.md",
-      "carriedSha256": "77302476158341db6ff6f378a7523e1609d0fa89bb1f9354a4a8cd634c9a6311",
+      "carriedSha256": "ac10a191bd900970dbe532e42a14f68f70fb18ee6d0553a2c14d57964f0ef705",
       "licensePath": "licenses/better-layout.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Upstream now carries the software-keyboard correction for dynamic viewport units.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "craft-local-names",
         "review-interface-routing"
       ],
       "patch": "sources/patches/better-layout.patch",
-      "patchSha256": "8f3176f71e44a059295440fc213a06cd7266387ef2da120c89d94a966d235b85"
+      "patchSha256": "5171cc5d75064e28f8b62e609a8323a980f0214d54734e3d0986660cd0dd06ad"
     },
     {
       "id": "better-typography",
@@ -338,7 +334,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-typography/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -347,9 +343,9 @@
         {
           "upstreamPath": "skills/better-typography/choosing-fonts.md",
           "classification": "verbatim",
-          "sourceSha256": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46",
+          "sourceSha256": "f5afd27055735fc48d03b2ffb92b26eb561421912fea6f9e47d5bcce1af2afd4",
           "carriedPath": "references/type/choosing-fonts.md",
-          "carriedSha256": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46"
+          "carriedSha256": "f5afd27055735fc48d03b2ffb92b26eb561421912fea6f9e47d5bcce1af2afd4"
         },
         {
           "upstreamPath": "skills/better-typography/css-cheat-sheet.md",
@@ -360,10 +356,12 @@
         },
         {
           "upstreamPath": "skills/better-typography/details-and-accessibility.md",
-          "classification": "verbatim",
-          "sourceSha256": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23",
+          "classification": "patched",
+          "sourceSha256": "aa4b8740252a90ae0e26b23104c7794a7d4450f0de2679497e19d4e8ce7500cd",
           "carriedPath": "references/type/details-and-accessibility.md",
-          "carriedSha256": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23"
+          "carriedSha256": "a4812dbe11f896426b61b219e1b73d86e876cfcd008a50df513e94edd95d3f6d",
+          "patch": "sources/patches/better-typography/details-and-accessibility.md.patch",
+          "patchSha256": "91311144fee96d28a5def24980d523f9a36d1e059c6e01782a9702c0f8531dae"
         },
         {
           "upstreamPath": "skills/better-typography/reporting.md",
@@ -377,9 +375,9 @@
         {
           "upstreamPath": "skills/better-typography/spacing-and-sizing.md",
           "classification": "verbatim",
-          "sourceSha256": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183",
+          "sourceSha256": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905",
           "carriedPath": "references/type/spacing-and-sizing.md",
-          "carriedSha256": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183"
+          "carriedSha256": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905"
         },
         {
           "upstreamPath": "skills/better-typography/variable-fonts-and-opentype.md",
@@ -405,20 +403,20 @@
         "sha256": "a5d9e3560ee84087f65443aad266e62bfd9c9d4143c48424c5046624ac5b631d",
         "trackingRef": "main"
       },
-      "sourceSha256": "7fce3adcd4e8429c59eabef8726b06d2211fff8d7370f380e32906df0a6b0c2c",
+      "sourceSha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
       "carriedPath": "references/type/index.md",
-      "carriedSha256": "921b89d4582ab14ebba1d4cfee7fb777907ffad5579bf67bba05bd975d99c593",
+      "carriedSha256": "b421769b3a4149cc5812934b0bb39cd163a179466663f5f030acac202a9e9b96",
       "licensePath": "licenses/better-typography.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Its SKILL.md pointer links the carried Typography index.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Its SKILL.md pointer links the carried Typography index.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "craft-local-names",
         "review-interface-routing"
       ],
       "patch": "sources/patches/better-typography.patch",
-      "patchSha256": "d2bed4b9cd166b54d85423f954e48e0dfc710dedc282daac657c8a883de8cc50"
+      "patchSha256": "3605c65efc5fe6e77dc69ddd09d7ddff84e71c9b83ff88f5581cbb290fca3135"
     },
     {
       "id": "better-ui",
@@ -822,36 +820,36 @@
   "files": {
     "SKILL.md": "bfd44beea53a7ca9d32dc9bc9b802de4ea60df26db392cb026eb4be633d1e693",
     "agents/openai.yaml": "e2fe120651702da96d2cf7453a4465bbf9ea263fa8370b63aabe1d04a2aaa726",
-    "references/accessibility/index.md": "21560657cf3fd8b03c5f2e28095ed0d2d72570d2d789caa36bcef0553c1b0b5f",
+    "references/accessibility/index.md": "553bce49ca824d7d1569025ab42204c0c8f458e0dd7dfa4c820b83bb20dfbaa6",
     "licenses/better-accessibility.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/accessibility/focus-and-keyboard.md": "21fea7f1389850cc047a2a3ffca2b245d59faf50b54c95f9a9b34a78145f82df",
+    "references/accessibility/focus-and-keyboard.md": "4269eb91cf977b184b43b27e0c432fe5a22bc5dcf364d8f49b571618ad6b8d1f",
     "references/accessibility/forms.md": "ed63f7424eb1d3515e4261504467d77840317dda7c0df86c965ee334b3499589",
     "references/accessibility/hit-areas.md": "c723a5c5a0935148dbf54dcc1b9fa140251f50a6e953ed79f77af498eae3b615",
-    "references/accessibility/motion-and-zoom.md": "25f16a89ed89f299fcf410ed8eb86f45ddb48f22bdb2b7963de2316796d4191b",
+    "references/accessibility/motion-and-zoom.md": "efef8edaa3a6d6da351c730d87db84439fde64eff2d677b6e5780e8ce845bbbe",
     "references/accessibility/reporting.md": "2a99e26b17d2539c8b3c7c4c70be37c882ef05d5415be752c34d8b903af5ba39",
-    "references/accessibility/screen-readers.md": "a65faa6f28ef972b71328d5aaafb1c13fc9796b02bfa0557ae23a02569267c3b",
-    "references/accessibility/semantics-and-aria.md": "ebd2e87df6ec86599280c3204da1e542378f735c3a882f65d25fe043c97a74fb",
-    "references/color/index.md": "09534893032a7a0f924906e25ae1136ebab06acc722a7a01dedca499669113f3",
+    "references/accessibility/screen-readers.md": "c160daac50123b9ea42cdb57f2c08aaebe6184b8b975f945c90bb6506f25d660",
+    "references/accessibility/semantics-and-aria.md": "822138b68c732dd85c998747eac4aca7bc18b8bbbba5b3592440018693f14546",
+    "references/color/index.md": "11b5927907bdabd3c8861a7b552be97df794ab52ad155500a71faa53917c6f28",
     "licenses/better-colors.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/color/color-formats.md": "3218f763a4dded7a599eb27482647cb3c500d241e1b67399fe7dbf28decb4007",
-    "references/color/color-usage.md": "2e7d775c85f7168ffb61dcf7be7b04c8928ebebc54b4848dfc49d37618bb14d0",
+    "references/color/color-formats.md": "9f0afd3f963efb97609d1827c63ec13496dd7aea959cb8b20270052ed4c86c0f",
+    "references/color/color-usage.md": "1260c1658a2f5108bca0bf41b0a7b8521b588b7b2c94c722188fdf9d06bc5327",
     "references/color/contrast.md": "c4ed248bcf9f44efc24622a88f76b71a6e77778bccd003c585a7a441cf544b2b",
-    "references/color/palette-generation.md": "40c57150775debab7b073549c5e4a2cc8f9ec307e9045842eb57771f0e60c432",
-    "references/color/palette-structure.md": "55b9ff6fa3064ffc3c252c06712b4e4bbd04161b3b18f90b961412a5e420285b",
+    "references/color/palette-generation.md": "5aa3e75737fc16cd3b99aa6f74ce8716361527c2033c08f6ad8982860df92d06",
+    "references/color/palette-structure.md": "03b27e19943912455029ae71f890ac954a5d18ef917fa9e9f78561ad5c5453a5",
     "references/color/reporting.md": "bea5f75486d0d97eff495aee43e8cbfdadfa09c9972b087dc03a98d07c25674a",
-    "references/color/token-naming.md": "be879f4ef883f20c16b8aac3505e04c914fef2f230c601c9dec24eb36580c02a",
-    "references/layout/index.md": "77302476158341db6ff6f378a7523e1609d0fa89bb1f9354a4a8cd634c9a6311",
+    "references/color/token-naming.md": "993d8adb1843fb9d2d32bf717dd33427a923c7831325d9fe6a7b2052adf47395",
+    "references/layout/index.md": "ac10a191bd900970dbe532e42a14f68f70fb18ee6d0553a2c14d57964f0ef705",
     "licenses/better-layout.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/layout/grouping-and-alignment.md": "57fb668fc41bbfb3c57b4a39b547f54f47edd0d7965531e31b6d8b3fa6762036",
+    "references/layout/grouping-and-alignment.md": "84337e61d24149bea2df114c09c7bef98f9196d788f34b71de600dd00ed376ad",
     "references/layout/reporting.md": "9a7ea3def350c43cfa68d8c2efe232d874edead44395876fda2019d85073070a",
-    "references/layout/spacing-and-adaptivity.md": "27422b8e05901760e4e388251be2601c1e835986dfd4d409e8ffd492c258eeec",
-    "references/type/index.md": "921b89d4582ab14ebba1d4cfee7fb777907ffad5579bf67bba05bd975d99c593",
+    "references/layout/spacing-and-adaptivity.md": "72323eed8434d18e78ab8d216246caae09465d7f253d1f0dd62fa273e5d30e8e",
+    "references/type/index.md": "b421769b3a4149cc5812934b0bb39cd163a179466663f5f030acac202a9e9b96",
     "licenses/better-typography.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/type/choosing-fonts.md": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46",
+    "references/type/choosing-fonts.md": "f5afd27055735fc48d03b2ffb92b26eb561421912fea6f9e47d5bcce1af2afd4",
     "references/type/css-cheat-sheet.md": "c8af752864f740583c183d1793bc6049c5e11475f4ddca16d325429f3578e3f8",
-    "references/type/details-and-accessibility.md": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23",
+    "references/type/details-and-accessibility.md": "a4812dbe11f896426b61b219e1b73d86e876cfcd008a50df513e94edd95d3f6d",
     "references/type/reporting.md": "c08302a41f6ecf1cbdb39a313933c3c3dd11b49e1f434bfa2f9f346b468901b9",
-    "references/type/spacing-and-sizing.md": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183",
+    "references/type/spacing-and-sizing.md": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905",
     "references/type/variable-fonts-and-opentype.md": "bd590fbb10001e69771ddfd0eaec656d72de04eaccba45cae769dcc8c7e4963d",
     "references/type/wrapping-and-punctuation.md": "db373af9d72884eb5d84cd7ad89a7e62519fe3e6cb03c7aa15f1bae818072e2c",
     "references/ui/index.md": "d4dbb7bd8fd61ef3be4dd4f9081446d684b442f756f4f84d4af23a57bb7dc869",
