@@ -4158,25 +4158,28 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/addyosmani/agent-skills",
-        "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "path": "skills/doubt-driven-development/SKILL.md",
         "licensePath": "LICENSE",
-        "trackingRef": "main"
+        "trackingRef": "main",
+        "includePaths": [
+          "skills/doubt-driven-development/SKILL.md"
+        ]
       },
       "snapshot": "sources/upstream/doubt-driven-development/source.md",
-      "sourceSha256": "7a7d53d9d2b93ca7af8d882718753dc7887716f143e7937ecbc381f26416bda7",
+      "sourceSha256": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8",
       "license": "sources/upstream/doubt-driven-development/LICENSE",
       "licenseSha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
       "method": "utility-skills/challenge/references/doubt.md",
       "carriedPath": "references/doubt.md",
       "patch": "sources/patches/doubt-driven-development.patch",
-      "adaptation": "Extract fresh reviewer context, reconcile findings against constraints and bound review cycles. Apply only to the selected challenge; preserve the claim when it is the assessment under review. Use Team Up instead of persona/CLI orchestration and mandatory repeated cross-model permission flows.",
+      "adaptation": "Extract fresh reviewer context, reconcile findings against constraints and bound review cycles. Apply only to the selected challenge; preserve the claim when it is the assessment under review. Use Team Up instead of persona/CLI orchestration and mandatory repeated cross-model permission flows. Scope tracking to SKILL.md: the bundled references/shared/orchestration-patterns.md documents the upstream repository's persona and slash-command catalog, which only the replaced Loading Constraints linked.",
       "consumers": [
         "challenge"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-09",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
