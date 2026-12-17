@@ -614,7 +614,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove the canned initial response, link directly to bundled Motion Review, and name Atlas execution handoffs. Respect repository artifact conventions; supporting plan-template references link to Motion Audit. AUDIT.md names Atlas Motion's Choreograph method in place of the sibling choreograph path. The audit runs in fresh-context read-only subagents, matching Atlas Review's isolation rule, rather than upstream's optional split.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-motion-owner"
       ],
@@ -687,7 +687,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Keep risk tracing and executable safety proof within read-only Review using owned scratch probes. Replace external How/Why/Arena/Unslop calls with scoped history/source evidence and concise cited output; remove the retired Interrogate handoff. No external skill installation is required.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-impact-proof"
       ],
@@ -724,7 +724,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Name Atlas Motion's Choreograph method in place of the sibling choreograph path in the entry and STANDARDS.md; otherwise the selected runtime tree and frontmatter are preserved.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/review-animations.patch",
       "patchSha256": "3e788a481f57a233d074aa9887e28864eb5e931c8d0cdd034d281e6093187250"

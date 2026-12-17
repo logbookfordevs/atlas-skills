@@ -228,7 +228,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Adapt host measurement tools and bind instrumentation to agreed verification assets. Keep benchmark evidence proportional and separate from optimization, PR and external perf playbooks; preserve the full measurement checklist.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-performance-evidence"
@@ -264,7 +264,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove canned readiness text and external sibling calls. Confine fixtures and toggle to an owned temporary harness exercising the real component; preserve read-only product verification, explicit retention and executor-owned repairs. Require accessible access to truncated values; preserve the upstream catalog verbatim.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-stress-isolation"

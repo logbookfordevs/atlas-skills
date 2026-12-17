@@ -53,7 +53,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Replace component-selection tooling with the user-selected library-discovery instruction. Remove the canned initial response and name Atlas review/discovery handoffs directly; Native remains outside the composition. RECIPES.md only relinks its choreograph pointer to the carried Choreograph method.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "motion-choreograph-owner",
         "motion-local-routing",
@@ -82,7 +82,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Relink the sibling animation-performance pointer to the carried Performance method. Motion selects Animate for construction and Apple Design for physical interaction guidance.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-motion-owner"
       ],
@@ -109,7 +109,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove the canned initial response and name Atlas Review audit/planning handoffs directly. Preserve upstream discovery rules; Native remains outside the composition. Relink the choreograph pointer to the carried Choreograph method.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "motion-choreograph-owner",
         "motion-local-routing"
@@ -137,7 +137,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove canned readiness text, route Animate locally and motion review to Atlas Review. Preserve layout semantics in property swaps and browser/driver evidence limits while adopting version-specific Motion 14.2 acceleration and exceptions; repairs remain request-only.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "motion-local-routing"
       ],
@@ -174,7 +174,7 @@
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove the canned initial response, add Atlas Motion's ownership pointer, and route the single-animation and should-it-animate handoffs to Atlas Motion's Animate and Opportunities methods. RECIPES.md only relinks its SKILL.md pointer to the carried choreograph.md. Upstream choreography rules are preserved.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "motion-choreograph-owner",
         "motion-local-routing"

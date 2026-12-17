@@ -163,7 +163,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Route large or contested designs through Team Up's Arena method; keep sketches out of product code until one is chosen, with the chosen interface as TDD's proposed seam.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -192,7 +192,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -215,7 +215,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena and Audit Trail evidence reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -238,7 +238,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-candidate-ownership"
       ]
@@ -263,7 +263,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Fix repeated faults within the task's scope and report the rest.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-principle-scope"
       ],
@@ -290,7 +290,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -315,7 +315,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -338,7 +338,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -363,7 +363,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -386,7 +386,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -409,7 +409,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -434,7 +434,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -459,7 +459,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -484,7 +484,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-candidate-ownership",
         "team-up-arena-policy"
@@ -510,7 +510,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Complete principle entry carried as a contextual Architect/Arena reference, not a global rule or public skill selection.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     }
   ],

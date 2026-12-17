@@ -64,7 +64,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Share one editorial catalog across Writing for Humans and Explain. Apply patterns within the requested genre and author voice; keep factual qualifications, citations, quotations and exact technical strings. Keep stable rule IDs.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-evidence-editing",
         "human-writing-editorial-contract"
@@ -92,7 +92,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Diátaxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "human-writing-technical-contract"
       ],

@@ -129,7 +129,7 @@
         "atlas-motion"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "carriedPath": "references/animate/animate.md",
       "supportingFiles": [
         {
@@ -174,7 +174,7 @@
       ],
       "carriedPath": "references/choreograph/choreograph.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/choreograph/supporting/RECIPES.md",
@@ -208,7 +208,7 @@
         "atlas-motion"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "carriedPath": "references/fluid/apple-design.md",
       "supportingFiles": [],
       "rulings": [
@@ -590,7 +590,7 @@
       "rulings": [],
       "carriedPath": "references/motion/review-animations.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/review-animations/supporting/STANDARDS.md",
@@ -918,7 +918,7 @@
       ],
       "carriedPath": "references/motion-audit/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/improve-animations.patch",
       "supportingFiles": [
         {
@@ -965,7 +965,7 @@
       ],
       "carriedPath": "references/opportunities/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/find-animation-opportunities.patch",
       "supportingFiles": []
     },
@@ -1443,7 +1443,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -1480,7 +1480,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -1517,7 +1517,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-performance-evidence"
@@ -1554,7 +1554,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-impact-proof"
       ]
@@ -1589,7 +1589,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-host-capabilities"
@@ -1625,7 +1625,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing",
@@ -1662,7 +1662,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing"
@@ -1700,7 +1700,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-evidence-editing",
         "human-writing-editorial-contract"
@@ -1737,7 +1737,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -1811,7 +1811,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1844,7 +1844,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1877,7 +1877,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-candidate-ownership"
       ]
@@ -1912,7 +1912,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-principle-scope"
       ],
@@ -1948,7 +1948,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -1983,7 +1983,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -2016,7 +2016,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2051,7 +2051,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -2084,7 +2084,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -2117,7 +2117,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -2152,7 +2152,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2187,7 +2187,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2222,7 +2222,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-candidate-ownership",
         "team-up-arena-policy"
@@ -2258,7 +2258,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -2292,7 +2292,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-method-selection",
         "team-up-swarm-evidence"
@@ -2316,7 +2316,7 @@
       "method": "utility-skills/writing-for-humans/references/technical/technical-writing.md",
       "carriedPath": "references/technical/technical-writing.md",
       "patch": "sources/patches/pstack-technical-writing.patch",
-      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Diátaxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
+      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Di\u00e1taxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
       "consumers": [
         "writing-for-humans"
       ],
@@ -2329,7 +2329,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "human-writing-technical-contract"
       ]
@@ -2401,7 +2401,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "retro-mode-authority"
       ]
@@ -2430,7 +2430,7 @@
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "motion-local-routing"
       ]
@@ -2466,7 +2466,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-stress-isolation"
@@ -3737,7 +3737,7 @@
       "adoptedAt": "2026-10-26",
       "method": "creative-skills/atlas-figures/references/teardown/teardown.md",
       "carriedPath": "references/teardown/teardown.md",
-      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft’s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
+      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft\u2019s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
       "supportingFiles": [
         {
           "relativePath": "agents/openai.yaml",
@@ -4138,7 +4138,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-ketchup.patch"
     },
@@ -4172,7 +4172,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -4205,7 +4205,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-create-formal-verification-skill.patch"
     },
@@ -4239,7 +4239,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-maintain-formal-verification-skill.patch"
     },
@@ -4310,7 +4310,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-17",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
@@ -4396,7 +4396,7 @@
       "adoptedAt": "2026-11-09",
       "method": "sources/upstream/minicharts/source.md",
       "carriedPath": "references/minicharts/minicharts.md",
-      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu’s license, attribution and NOTICE.md; updates require manual download review.",
+      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu\u2019s license, attribution and NOTICE.md; updates require manual download review.",
       "supportingFiles": [
         {
           "relativePath": "NOTICE.md",
@@ -5849,7 +5849,7 @@
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For the complete change’s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
+          "condition": "For the complete change\u2019s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
         },
         {
           "id": "atlas-verify",
@@ -5983,7 +5983,7 @@
           "id": "atlas-figures",
           "relationship": "behavioral",
           "required": false,
-          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures’ menu and user-owned treatment selection."
+          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures\u2019 menu and user-owned treatment selection."
         },
         {
           "id": "atlas-review",
@@ -6112,7 +6112,7 @@
           "id": "team-up",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For Arena Phase A steps 3–4, Phase B and Phase F, using Challenge’s review brief, scope-based reviewer count and evidence rules."
+          "condition": "For Arena Phase A steps 3\u20134, Phase B and Phase F, using Challenge\u2019s review brief, scope-based reviewer count and evidence rules."
         }
       ]
     },
