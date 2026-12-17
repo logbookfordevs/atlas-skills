@@ -20,11 +20,8 @@ You cannot even be sure an effect is CSS. A gradient may be a flat image, a `can
 
 Sample the actual pixels with a script on the image file rather than describing what you see. With no file to read, colors are estimates and tiered inferred. Describe the captured image; these observations do not establish authored CSS values or accessibility conformance. Antialiasing, compositing and image processing can affect the samples:
 
-- Convert each sample to OKLCH, so lightness is comparable across hues.
-- Sort by lightness to see whether the samples form a ramp, and report the spacing you find.
-- Compare hue across the ramp and report how far it moves.
+- Describe the sampled ramp and neutrals in OKLCH: lightness spacing, hue drift and any accent tint in the grays.
 - Measure contrast between foreground and background samples you can isolate, naming what was sampled and any uncertainty.
-- Check the grays for a few percent of the accent hue, and name a tinted neutral where you find one.
 
 ## Type, by category not by name
 

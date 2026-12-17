@@ -25,7 +25,7 @@ Add each applicable method below to the code-review baseline without waiting for
 
 A component edit with unchanged motion does not select Motion; a diff review does not expand into an app-wide audit.
 
-For Interface, use [Interface Changes](references/interface/changes/index.md) when the request names a branch, PR, commit range or uncommitted changes. Use [Interface Audit](references/interface/audit/index.md) for a screen, flow or repository audit. Preserve a supplied scope; ask when both interpretations remain materially different. Changes classifies introduced, regressed and pre-existing findings; Audit owns severity, consolidation and coverage. The six interface disciplines are bundled here.
+For Interface, use [Interface Changes](references/interface/changes/index.md) when the request names a branch, PR, commit range or uncommitted changes. Use [Interface Audit](references/interface/audit/index.md) for a screen, flow or repository audit. Preserve a supplied scope; ask when both interpretations remain materially different. Changes classifies introduced, regressed and pre-existing findings; Audit owns severity, consolidation and coverage across its six bundled interface disciplines plus Motion Review.
 
 Briefly state the selected methods and the questions they address. Keep the Standards and Spec reports distinct from other selected methods' findings.
 

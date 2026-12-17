@@ -1,12 +1,12 @@
 diff --git a/source.md b/source.md
-index 182ec4f..a6e4776 100644
+index e9b336a..d61800b 100644
 --- a/source.md
 +++ b/source.md
 @@ -1,14 +1,16 @@
  ---
  name: interface-review
 -disable-model-invocation: true
- description: Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color and UI.
+ description: Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.
  ---
  
  # Interface review

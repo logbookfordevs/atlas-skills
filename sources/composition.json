@@ -693,27 +693,26 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-ui/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-ui/source.md",
-      "sourceSha256": "faedbe348e34638fa89c839e7473108f6912d7c94810b3205d8f0098da6669ae",
+      "sourceSha256": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1",
       "license": "sources/upstream/better-ui/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/ui/index.md",
-      "adaptation": "Replace sibling calls with direct bundled-method links. Atlas motion ownership overrides conflicting numeric presets; surfaces and icons remain UI Polish responsibilities. Pristine snapshots and unadapted supporting files remain verbatim. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill names with direct bundled-method links, routing motion to Motion Review, in the entry, icons.md and reporting.md (Interface Audit in place of better-interface). Pristine snapshots and unadapted supporting files remain verbatim.",
       "consumers": [
         "atlas-review"
       ],
       "rulings": [
-        "review-interface-routing",
-        "review-motion-owner"
+        "review-interface-routing"
       ],
       "carriedPath": "references/ui/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-ui.patch",
       "supportingFiles": [
         {
@@ -723,42 +722,18 @@
           "sourceSha256": "799e0b58bded32edf5c217f97e08c364660ec24234978b2e3f7dee1868bea871"
         },
         {
-          "snapshot": "sources/upstream/better-ui/supporting/animations.md",
-          "relativePath": "animations.md",
-          "upstreamPath": "skills/better-ui/animations.md",
-          "sourceSha256": "6d05551916736876b64ce708d19557b95d19438577c5fe3e273f30b257355637"
-        },
-        {
-          "snapshot": "sources/upstream/better-ui/supporting/enter-exit.md",
-          "relativePath": "enter-exit.md",
-          "upstreamPath": "skills/better-ui/enter-exit.md",
-          "sourceSha256": "914c0947672d8851bdd1d71656640d411cef268772926540bd273db67ee628cd"
-        },
-        {
-          "snapshot": "sources/upstream/better-ui/supporting/icon-transitions.md",
-          "relativePath": "icon-transitions.md",
-          "upstreamPath": "skills/better-ui/icon-transitions.md",
-          "sourceSha256": "f03eb87eba72ffc447d25b05ee5204c77a90d5eb8568aa443c7067d8eae09f1d"
-        },
-        {
           "snapshot": "sources/upstream/better-ui/supporting/icons.md",
           "relativePath": "icons.md",
           "upstreamPath": "skills/better-ui/icons.md",
-          "sourceSha256": "eac6195bb5d5ba77efd6d9d7751295a7b0d4dadf6a68146639091b02f1e3dbbd",
+          "sourceSha256": "34208fc67b0be11bfa45362be9702ad841a507c5a2f5adbacc7a38b70f1a24ac",
           "method": "skills/atlas-review/references/ui/icons.md",
           "patch": "sources/patches/better-ui/icons.md.patch"
-        },
-        {
-          "snapshot": "sources/upstream/better-ui/supporting/performance.md",
-          "relativePath": "performance.md",
-          "upstreamPath": "skills/better-ui/performance.md",
-          "sourceSha256": "db59db84ab371903b7ebdb69f1e92bdc0f2e041331d9dd65d312e4d1b5d449d6"
         },
         {
           "snapshot": "sources/upstream/better-ui/supporting/reporting.md",
           "relativePath": "reporting.md",
           "upstreamPath": "skills/better-ui/reporting.md",
-          "sourceSha256": "7030d8d2dc6360478a782e8371ecf0dc798c6c9fb5fe9aa3634b27574272d9fe",
+          "sourceSha256": "ef99d565552b45172c69410e073bbe1a198ef8160aa9b50b37fb661d440025d0",
           "method": "skills/atlas-review/references/ui/reporting.md",
           "patch": "sources/patches/better-ui/reporting.md.patch"
         },
@@ -766,7 +741,7 @@
           "snapshot": "sources/upstream/better-ui/supporting/surfaces.md",
           "relativePath": "surfaces.md",
           "upstreamPath": "skills/better-ui/surfaces.md",
-          "sourceSha256": "036f4957885754ed93f3256790c8b6d6280d068f5fb2cad7554d99acacd2930e"
+          "sourceSha256": "e25de5b595cbd96bdd8a29ce56f439ea8cd950cb82c0b9be84d171fb00599938"
         }
       ]
     },
@@ -776,13 +751,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-writing/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-writing/source.md",
-      "sourceSha256": "4e7f745ae1f6def19da579cbaa69f19d26ce7c5200d21e7bd14eb4e88fae51ce",
+      "sourceSha256": "1dee72c6b813789811fd17b635b0e9ee398babf33d5a1768c5a3964e86455af1",
       "license": "sources/upstream/better-writing/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/copy/index.md",
@@ -795,7 +770,7 @@
       ],
       "carriedPath": "references/copy/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-writing.patch",
       "supportingFiles": [
         {
@@ -828,17 +803,17 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-interface/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-interface/source.md",
-      "sourceSha256": "6bba6017fe6b0cfd72e4bed9ed7f74926634efa808f1bdff23748ac4fa94bdf1",
+      "sourceSha256": "a2a33cad3cd3d9192fcf959a83af09d933f468e166825d8b9ea99f05e6e27120",
       "license": "sources/upstream/better-interface/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/interface/audit/index.md",
-      "adaptation": "Link directly to the six bundled domains and Interface Changes for change scope. Patch supporting report instructions to use Atlas method names; preserve pristine snapshots.",
+      "adaptation": "Link directly to the bundled domains, with Motion Review as the motion domain, and Interface Changes for change scope. Patch supporting report instructions to use Atlas method names; preserve pristine snapshots.",
       "consumers": [
         "atlas-review"
       ],
@@ -847,7 +822,7 @@
       ],
       "carriedPath": "references/interface/audit/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-interface.patch",
       "supportingFiles": [
         {
@@ -872,13 +847,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/interface-review/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/interface-review/source.md",
-      "sourceSha256": "3c38b563ec39f709d76480a26952a158a169659449526f6f2c2e2837bf6c8fd2",
+      "sourceSha256": "51d38e6a44a6580db709d76c15ffe496539a6456c53318167f4198e43d42ed15",
       "license": "sources/upstream/interface-review/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/interface/changes/index.md",
@@ -891,7 +866,7 @@
       ],
       "carriedPath": "references/interface/changes/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/interface-review.patch",
       "supportingFiles": [
         {
@@ -912,7 +887,7 @@
           "snapshot": "sources/upstream/interface-review/supporting/scope-resolution.md",
           "relativePath": "scope-resolution.md",
           "upstreamPath": "skills/interface-review/scope-resolution.md",
-          "sourceSha256": "7210fb22a51b5b08a2868866c65053dc214c61eb542a000f70464aebc2fba446",
+          "sourceSha256": "bbe09aeb8800ca741994aff3db47aed6fef9f55727e27c5959278fb2c66cd852",
           "method": "skills/atlas-review/references/interface/changes/scope-resolution.md",
           "patch": "sources/patches/interface-review/scope-resolution.md.patch"
         }
@@ -2500,13 +2475,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/explain-interface/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/explain-interface/source.md",
-      "sourceSha256": "6795aff9a133b94c6398a95b5c8958a2eaccade5db18f58e752bc02460a356e0",
+      "sourceSha256": "30d06b8e984be57675376bfc6a59288a88449f6372e1959d7935adb04ffd66a1",
       "license": "sources/upstream/explain-interface/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-explain/references/interface/explain-interface.md",
@@ -2527,7 +2502,7 @@
           "snapshot": "sources/upstream/explain-interface/support/find-the-effect.md",
           "relativePath": "find-the-effect.md",
           "upstreamPath": "skills/explain-interface/find-the-effect.md",
-          "sourceSha256": "a3c1062ad1c1c46c6a2bb5378c7a6a93484f7d659264d416651c9f0e71838ca6",
+          "sourceSha256": "7bdc909d8ec064f0a7a295a4632f3790e8bf0226a3b98c76cb2fbf5fac46580a",
           "method": "skills/atlas-explain/references/interface/find-the-effect.md",
           "patch": "sources/patches/explain-interface-find-the-effect.patch"
         },
@@ -2535,7 +2510,7 @@
           "snapshot": "sources/upstream/explain-interface/support/from-an-image.md",
           "relativePath": "from-an-image.md",
           "upstreamPath": "skills/explain-interface/from-an-image.md",
-          "sourceSha256": "b1a4b003815ad905242dabb099988932f0b5bf9441150758965cba0f073b76cf",
+          "sourceSha256": "8b2287edc9d0c519251389257973fd237a1b44441cb265974ca66df842056e98",
           "method": "skills/atlas-explain/references/interface/from-an-image.md",
           "patch": "sources/patches/explain-interface-from-an-image.patch"
         },
@@ -2555,7 +2530,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-interface-evidence"
       ]
@@ -6207,7 +6182,7 @@
         "better-ui",
         "better-writing"
       ],
-      "decision": "Review bundles its six interface domains as review criteria; choose audit or change scope and preserve read-only authorization."
+      "decision": "Review bundles its six interface domains, plus Motion Review for motion, as review criteria; choose audit or change scope and preserve read-only authorization."
     },
     {
       "id": "review-motion-owner",
@@ -6215,7 +6190,6 @@
       "document": "skills/atlas-review/references/ownership.md",
       "section": "Scope and ownership",
       "sources": [
-        "better-ui",
         "animate",
         "apple-design",
         "improve-animations"

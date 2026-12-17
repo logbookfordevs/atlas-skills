@@ -37,11 +37,7 @@
     "references/type/wrapping-and-punctuation.md",
     "references/ui/index.md",
     "licenses/better-ui.txt",
-    "references/ui/animations.md",
-    "references/ui/enter-exit.md",
-    "references/ui/icon-transitions.md",
     "references/ui/icons.md",
-    "references/ui/performance.md",
     "references/ui/reporting.md",
     "references/ui/surfaces.md",
     "references/copy/index.md",
@@ -424,81 +420,52 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-ui/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "supportingFiles": [
         {
-          "upstreamPath": "skills/better-ui/animations.md",
-          "classification": "verbatim",
-          "sourceSha256": "6d05551916736876b64ce708d19557b95d19438577c5fe3e273f30b257355637",
-          "carriedPath": "references/ui/animations.md",
-          "carriedSha256": "6d05551916736876b64ce708d19557b95d19438577c5fe3e273f30b257355637"
-        },
-        {
-          "upstreamPath": "skills/better-ui/enter-exit.md",
-          "classification": "verbatim",
-          "sourceSha256": "914c0947672d8851bdd1d71656640d411cef268772926540bd273db67ee628cd",
-          "carriedPath": "references/ui/enter-exit.md",
-          "carriedSha256": "914c0947672d8851bdd1d71656640d411cef268772926540bd273db67ee628cd"
-        },
-        {
-          "upstreamPath": "skills/better-ui/icon-transitions.md",
-          "classification": "verbatim",
-          "sourceSha256": "f03eb87eba72ffc447d25b05ee5204c77a90d5eb8568aa443c7067d8eae09f1d",
-          "carriedPath": "references/ui/icon-transitions.md",
-          "carriedSha256": "f03eb87eba72ffc447d25b05ee5204c77a90d5eb8568aa443c7067d8eae09f1d"
-        },
-        {
           "upstreamPath": "skills/better-ui/icons.md",
           "classification": "patched",
-          "sourceSha256": "eac6195bb5d5ba77efd6d9d7751295a7b0d4dadf6a68146639091b02f1e3dbbd",
+          "sourceSha256": "34208fc67b0be11bfa45362be9702ad841a507c5a2f5adbacc7a38b70f1a24ac",
           "carriedPath": "references/ui/icons.md",
-          "carriedSha256": "d0ce0465d92589cccc3372df27da868cdd9b526cdabaeffb4c2aa0d1a1978a1d",
+          "carriedSha256": "c3f2e9350f75f868a7a8a3b6aff21167eb38569bbf1edeef64c93a90d5018836",
           "patch": "sources/patches/better-ui/icons.md.patch",
-          "patchSha256": "7f2b189ed5cdfccd087f7c000904f05e249d9669d5df2a6899963c000c1b4576"
-        },
-        {
-          "upstreamPath": "skills/better-ui/performance.md",
-          "classification": "verbatim",
-          "sourceSha256": "db59db84ab371903b7ebdb69f1e92bdc0f2e041331d9dd65d312e4d1b5d449d6",
-          "carriedPath": "references/ui/performance.md",
-          "carriedSha256": "db59db84ab371903b7ebdb69f1e92bdc0f2e041331d9dd65d312e4d1b5d449d6"
+          "patchSha256": "b7fb4914bdb643120b23b28b23fe7d032c911a1fffa9c283b9f6b47be837f652"
         },
         {
           "upstreamPath": "skills/better-ui/reporting.md",
           "classification": "patched",
-          "sourceSha256": "7030d8d2dc6360478a782e8371ecf0dc798c6c9fb5fe9aa3634b27574272d9fe",
+          "sourceSha256": "ef99d565552b45172c69410e073bbe1a198ef8160aa9b50b37fb661d440025d0",
           "carriedPath": "references/ui/reporting.md",
-          "carriedSha256": "86939c8f1fc94ed9613058f4a9ea5d71597ea353c4f89b69c605770eed6d1bae",
+          "carriedSha256": "bc64a1890e2685ea41ee54f55072b2796e52c8577e6b48e03e95a4a0a79d3b83",
           "patch": "sources/patches/better-ui/reporting.md.patch",
-          "patchSha256": "f056e350e1640cb81610998006a651481933190ef22b6fe64ac2d93f37e0d9a2"
+          "patchSha256": "f1e021073f19d470cef5470c0ee5eb10d6fb272d6b13e09b3fd1c163f1af6a85"
         },
         {
           "upstreamPath": "skills/better-ui/surfaces.md",
           "classification": "verbatim",
-          "sourceSha256": "036f4957885754ed93f3256790c8b6d6280d068f5fb2cad7554d99acacd2930e",
+          "sourceSha256": "e25de5b595cbd96bdd8a29ce56f439ea8cd950cb82c0b9be84d171fb00599938",
           "carriedPath": "references/ui/surfaces.md",
-          "carriedSha256": "036f4957885754ed93f3256790c8b6d6280d068f5fb2cad7554d99acacd2930e"
+          "carriedSha256": "e25de5b595cbd96bdd8a29ce56f439ea8cd950cb82c0b9be84d171fb00599938"
         }
       ],
       "notices": [],
-      "sourceSha256": "faedbe348e34638fa89c839e7473108f6912d7c94810b3205d8f0098da6669ae",
+      "sourceSha256": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1",
       "carriedPath": "references/ui/index.md",
-      "carriedSha256": "d4dbb7bd8fd61ef3be4dd4f9081446d684b442f756f4f84d4af23a57bb7dc869",
+      "carriedSha256": "e205be793261258ca26fb845490a0c2873a61ef8b964c4dc06875c4b959bd0b9",
       "licensePath": "licenses/better-ui.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-      "adaptation": "Replace sibling calls with direct bundled-method links. Atlas motion ownership overrides conflicting numeric presets; surfaces and icons remain UI Polish responsibilities. Pristine snapshots and unadapted supporting files remain verbatim. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill names with direct bundled-method links, routing motion to Motion Review, in the entry, icons.md and reporting.md (Interface Audit in place of better-interface). Pristine snapshots and unadapted supporting files remain verbatim.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
-        "review-interface-routing",
-        "review-motion-owner"
+        "review-interface-routing"
       ],
       "patch": "sources/patches/better-ui.patch",
-      "patchSha256": "1786aa14cd170a8a236459c5b31cac14184e90b2e2c96f7337632efe2a3f308b"
+      "patchSha256": "8e49bc6e7b3c3f2f4f3bda2d924679be1c7e41d6507237c63698eb5bbd3f988e"
     },
     {
       "id": "better-writing",
@@ -506,7 +473,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-writing/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -532,19 +499,19 @@
         }
       ],
       "notices": [],
-      "sourceSha256": "4e7f745ae1f6def19da579cbaa69f19d26ce7c5200d21e7bd14eb4e88fae51ce",
+      "sourceSha256": "1dee72c6b813789811fd17b635b0e9ee398babf33d5a1768c5a3964e86455af1",
       "carriedPath": "references/copy/index.md",
-      "carriedSha256": "b2f9631db4de537f5b1398785ef77fd27fe5f3dd39f6ec0a7a3445565df45906",
+      "carriedSha256": "124bbebb6c3e524c729b92b31680bfda5e70b204294eccb0464cf1fcfe413e23",
       "licensePath": "licenses/better-writing.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-interface-routing"
       ],
       "patch": "sources/patches/better-writing.patch",
-      "patchSha256": "a6ac3961d28893dd81c6fef893764d82591072e9210f0f6e2d1b39133792e020"
+      "patchSha256": "138e61293b8e7871ad006321697c87d39fca8c9e4fe2b7672563e1be122420fc"
     },
     {
       "id": "better-interface",
@@ -552,7 +519,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-interface/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -563,25 +530,25 @@
           "classification": "patched",
           "sourceSha256": "21655c85833395f0a617a54ae4517e365e663aada17d8995f0b4a65cf31d2697",
           "carriedPath": "references/interface/audit/review-format.md",
-          "carriedSha256": "1fb2a666f6a433ee2607b4795e871bb9c91a385892737f2553f5230f5f6d12c3",
+          "carriedSha256": "1e02010a37c3bb3ae4705f09cd12b10edb2e4113e7ad19645d10fa984181b86e",
           "patch": "sources/patches/better-interface/review-format.md.patch",
-          "patchSha256": "69aa453d53d0e24865ed196d7e7eba6e1a8c5d1c0c4b2c5b6e76735d2167023e"
+          "patchSha256": "5e2ef32b49db720872d7013d6caf4aee85457984198a7824b6660c316fb401c2"
         }
       ],
       "notices": [],
-      "sourceSha256": "6bba6017fe6b0cfd72e4bed9ed7f74926634efa808f1bdff23748ac4fa94bdf1",
+      "sourceSha256": "a2a33cad3cd3d9192fcf959a83af09d933f468e166825d8b9ea99f05e6e27120",
       "carriedPath": "references/interface/audit/index.md",
-      "carriedSha256": "a0003e3666dc9e48f88521d3edf82386f30c5524e4b06e559b48827d77cc783b",
+      "carriedSha256": "6e962d461e77ee2937e3b5237bd4dc5458098bc8c4eeabcd4406dce2529f651b",
       "licensePath": "licenses/better-interface.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-      "adaptation": "Link directly to the six bundled domains and Interface Changes for change scope. Patch supporting report instructions to use Atlas method names; preserve pristine snapshots.",
+      "adaptation": "Link directly to the bundled domains, with Motion Review as the motion domain, and Interface Changes for change scope. Patch supporting report instructions to use Atlas method names; preserve pristine snapshots.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-interface-routing"
       ],
       "patch": "sources/patches/better-interface.patch",
-      "patchSha256": "1c3fbbb534e6174dfe65389aa8ba2491c2604e8315a5e50724cbaec993639063"
+      "patchSha256": "274378d94b710c507118e3fd79f843cf3c0e84adcbafaf2c098a85f326357df9"
     },
     {
       "id": "code-review",
@@ -660,7 +627,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/interface-review/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -678,27 +645,27 @@
         {
           "upstreamPath": "skills/interface-review/scope-resolution.md",
           "classification": "patched",
-          "sourceSha256": "7210fb22a51b5b08a2868866c65053dc214c61eb542a000f70464aebc2fba446",
+          "sourceSha256": "bbe09aeb8800ca741994aff3db47aed6fef9f55727e27c5959278fb2c66cd852",
           "carriedPath": "references/interface/changes/scope-resolution.md",
-          "carriedSha256": "e36533b0b3989086d4485daeee0af31af84b809b5797616446419e06d388c064",
+          "carriedSha256": "247c7c529af0ed6b15083bf0dec60c6c31d396a953e9e9cb07636dfe72119664",
           "patch": "sources/patches/interface-review/scope-resolution.md.patch",
-          "patchSha256": "024badb2bffee12b579a059c3aa9afa7d9c3eda4117273aa0f8340ac358040ea"
+          "patchSha256": "a243de94af3efefe361e3098913123d335cc60a1fa97c0bb0d3cea811847e250"
         }
       ],
       "notices": [],
-      "sourceSha256": "3c38b563ec39f709d76480a26952a158a169659449526f6f2c2e2837bf6c8fd2",
+      "sourceSha256": "51d38e6a44a6580db709d76c15ffe496539a6456c53318167f4198e43d42ed15",
       "carriedPath": "references/interface/changes/index.md",
-      "carriedSha256": "204c43ab02c2f3d76b24cd7da2b62d2694f254c7b036c7fbff757bddf4b46d3d",
+      "carriedSha256": "d091de3b7b0db7c6bf41e48a4031d53d1baa5182b301844f3ace0e68c8ebf219",
       "licensePath": "licenses/interface-review.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "adaptation": "Use the supplied Atlas Review target and direct links to Interface Audit and owning domains, including in supporting references. Preserve introduced/regression/pre-existing classification and pristine snapshots.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-interface-routing"
       ],
       "patch": "sources/patches/interface-review.patch",
-      "patchSha256": "89d4a2b6f348db51ad1623b3e2bf4896adb189f993b184117a62eeb0cb8cf902"
+      "patchSha256": "b93db5de642d0902d96d45095269c6858a96ca4abbd8c04931cf81479610a395"
     },
     {
       "id": "pstack-blast-radius",
@@ -791,7 +758,7 @@
         "better-ui",
         "better-writing"
       ],
-      "decision": "Review bundles its six interface domains as review criteria; choose audit or change scope and preserve read-only authorization."
+      "decision": "Review bundles its six interface domains, plus Motion Review for motion, as review criteria; choose audit or change scope and preserve read-only authorization."
     },
     {
       "id": "review-motion-owner",
@@ -799,7 +766,6 @@
       "document": "skills/atlas-review/references/ownership.md",
       "section": "Scope and ownership",
       "sources": [
-        "better-ui",
         "animate",
         "apple-design",
         "improve-animations"
@@ -818,7 +784,7 @@
     }
   ],
   "files": {
-    "SKILL.md": "bfd44beea53a7ca9d32dc9bc9b802de4ea60df26db392cb026eb4be633d1e693",
+    "SKILL.md": "801fcf43af8d998d68732318ca6350b805fec60a038fb424d45172af02a99cd3",
     "agents/openai.yaml": "e2fe120651702da96d2cf7453a4465bbf9ea263fa8370b63aabe1d04a2aaa726",
     "references/accessibility/index.md": "553bce49ca824d7d1569025ab42204c0c8f458e0dd7dfa4c820b83bb20dfbaa6",
     "licenses/better-accessibility.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
@@ -852,32 +818,28 @@
     "references/type/spacing-and-sizing.md": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905",
     "references/type/variable-fonts-and-opentype.md": "bd590fbb10001e69771ddfd0eaec656d72de04eaccba45cae769dcc8c7e4963d",
     "references/type/wrapping-and-punctuation.md": "db373af9d72884eb5d84cd7ad89a7e62519fe3e6cb03c7aa15f1bae818072e2c",
-    "references/ui/index.md": "d4dbb7bd8fd61ef3be4dd4f9081446d684b442f756f4f84d4af23a57bb7dc869",
+    "references/ui/index.md": "e205be793261258ca26fb845490a0c2873a61ef8b964c4dc06875c4b959bd0b9",
     "licenses/better-ui.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/ui/animations.md": "6d05551916736876b64ce708d19557b95d19438577c5fe3e273f30b257355637",
-    "references/ui/enter-exit.md": "914c0947672d8851bdd1d71656640d411cef268772926540bd273db67ee628cd",
-    "references/ui/icon-transitions.md": "f03eb87eba72ffc447d25b05ee5204c77a90d5eb8568aa443c7067d8eae09f1d",
-    "references/ui/icons.md": "d0ce0465d92589cccc3372df27da868cdd9b526cdabaeffb4c2aa0d1a1978a1d",
-    "references/ui/performance.md": "db59db84ab371903b7ebdb69f1e92bdc0f2e041331d9dd65d312e4d1b5d449d6",
-    "references/ui/reporting.md": "86939c8f1fc94ed9613058f4a9ea5d71597ea353c4f89b69c605770eed6d1bae",
-    "references/ui/surfaces.md": "036f4957885754ed93f3256790c8b6d6280d068f5fb2cad7554d99acacd2930e",
-    "references/copy/index.md": "b2f9631db4de537f5b1398785ef77fd27fe5f3dd39f6ec0a7a3445565df45906",
+    "references/ui/icons.md": "c3f2e9350f75f868a7a8a3b6aff21167eb38569bbf1edeef64c93a90d5018836",
+    "references/ui/reporting.md": "bc64a1890e2685ea41ee54f55072b2796e52c8577e6b48e03e95a4a0a79d3b83",
+    "references/ui/surfaces.md": "e25de5b595cbd96bdd8a29ce56f439ea8cd950cb82c0b9be84d171fb00599938",
+    "references/copy/index.md": "124bbebb6c3e524c729b92b31680bfda5e70b204294eccb0464cf1fcfe413e23",
     "licenses/better-writing.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
     "references/copy/patterns.md": "1d256e4eb11e0a5e080e25dfd8b8d4a4ffbb7c12fd4d06d116e6c2765af8f377",
     "references/copy/reporting.md": "fd8a68a578878f487978193fffd07be2662cebe256dd13b62490f34a278d7015",
-    "references/interface/audit/index.md": "a0003e3666dc9e48f88521d3edf82386f30c5524e4b06e559b48827d77cc783b",
+    "references/interface/audit/index.md": "6e962d461e77ee2937e3b5237bd4dc5458098bc8c4eeabcd4406dce2529f651b",
     "licenses/better-interface.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/interface/audit/review-format.md": "1fb2a666f6a433ee2607b4795e871bb9c91a385892737f2553f5230f5f6d12c3",
+    "references/interface/audit/review-format.md": "1e02010a37c3bb3ae4705f09cd12b10edb2e4113e7ad19645d10fa984181b86e",
     "references/code/code-review.md": "dcf12268b9c1d3d40c1db71fe04e6987c4e2eb58022786a83598e7de2e651264",
     "licenses/code-review.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "references/motion-audit/index.md": "066e1297b1e3b3daad93acb0231343a7c7cf59b5e6ad0d885defad019e7173a5",
     "licenses/improve-animations.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "references/motion-audit/AUDIT.md": "f90e42e9219c5b05f52e778cb79bcf9aa78167fd390d3414291425c36ecf3ff6",
     "references/motion-audit/PLAN-TEMPLATE.md": "d3e3a57770182488bb364d09883ae651d224f5f93d21f43e4ffe8fecfb43a5b7",
-    "references/interface/changes/index.md": "204c43ab02c2f3d76b24cd7da2b62d2694f254c7b036c7fbff757bddf4b46d3d",
+    "references/interface/changes/index.md": "d091de3b7b0db7c6bf41e48a4031d53d1baa5182b301844f3ace0e68c8ebf219",
     "licenses/interface-review.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
     "references/interface/changes/removed-signals.md": "91091cdf9d8088f35e2dfddbcbb8add44703e30bcdaf2eb75bcaf64afc771a09",
-    "references/interface/changes/scope-resolution.md": "e36533b0b3989086d4485daeee0af31af84b809b5797616446419e06d388c064",
+    "references/interface/changes/scope-resolution.md": "247c7c529af0ed6b15083bf0dec60c6c31d396a953e9e9cb07636dfe72119664",
     "references/impact/blast-radius.md": "0633aee39637eebd36b2baa4dc6fd9aa3e82b4335d467d6d5605ce591d498d19",
     "licenses/pstack-blast-radius.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
     "references/motion/review-animations.md": "a7e6c66eeab8bf3faa65b1e841f0f010deeb75e086207c3f52f99cc010d8ca0e",
