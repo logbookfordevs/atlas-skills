@@ -616,7 +616,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/improve-animations/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -634,27 +634,27 @@
         {
           "upstreamPath": "skills/improve-animations/PLAN-TEMPLATE.md",
           "classification": "patched",
-          "sourceSha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844",
+          "sourceSha256": "971f98370af32932e93fac489e0b7a504dc7a95b82280c70c8327d7108485fbf",
           "carriedPath": "references/motion-audit/PLAN-TEMPLATE.md",
-          "carriedSha256": "d3e3a57770182488bb364d09883ae651d224f5f93d21f43e4ffe8fecfb43a5b7",
+          "carriedSha256": "903c9aeb4bd78b6a7661c73ec6195e4c831da27b5d10015e350106672415f77b",
           "patch": "sources/patches/improve-animations/PLAN-TEMPLATE.md.patch",
-          "patchSha256": "a47c34678c72a375433bda852909a6d7f4d225c847b01a46fc6f6f0094eb1b66"
+          "patchSha256": "9e8c2d4769835b8f98536eecb450d52dc05f60ad4bc0a557db7f88fa7d471f71"
         }
       ],
       "notices": [],
-      "sourceSha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+      "sourceSha256": "d85710d9046371d32fe11f7694ddea7f28d3af92bccf50dd0bb13f11626befb4",
       "carriedPath": "references/motion-audit/index.md",
-      "carriedSha256": "066e1297b1e3b3daad93acb0231343a7c7cf59b5e6ad0d885defad019e7173a5",
+      "carriedSha256": "171aaecd004f093b68b8e34533a256b6de6333ba103465fc5a811a6c1f1b9f78",
       "licensePath": "licenses/improve-animations.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-      "adaptation": "Remove the canned initial response, link directly to bundled Motion Review, and name Atlas execution handoffs. Respect repository artifact conventions; supporting plan-template references link to Motion Audit. AUDIT.md names Atlas Motion's Choreograph method in place of the sibling choreograph path.",
+      "adaptation": "Remove the canned initial response, link directly to bundled Motion Review, and name Atlas execution handoffs. Respect repository artifact conventions; supporting plan-template references link to Motion Audit. AUDIT.md names Atlas Motion's Choreograph method in place of the sibling choreograph path. The audit runs in fresh-context read-only subagents, matching Atlas Review's isolation rule, rather than upstream's optional split.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "review-motion-owner"
       ],
       "patch": "sources/patches/improve-animations.patch",
-      "patchSha256": "e925bf54faa3c3459131f7b3b04cf45c06b87287091ef68b78a9778cbd0a35cb"
+      "patchSha256": "86f977a4567c7a12f4b53935905168076f4dfbc4b11a4dda0732b0ad9b86e17e"
     },
     {
       "id": "interface-review",
@@ -872,10 +872,10 @@
     "references/interface/audit/review-format.md": "1fb2a666f6a433ee2607b4795e871bb9c91a385892737f2553f5230f5f6d12c3",
     "references/code/code-review.md": "dcf12268b9c1d3d40c1db71fe04e6987c4e2eb58022786a83598e7de2e651264",
     "licenses/code-review.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-    "references/motion-audit/index.md": "066e1297b1e3b3daad93acb0231343a7c7cf59b5e6ad0d885defad019e7173a5",
+    "references/motion-audit/index.md": "171aaecd004f093b68b8e34533a256b6de6333ba103465fc5a811a6c1f1b9f78",
     "licenses/improve-animations.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "references/motion-audit/AUDIT.md": "f90e42e9219c5b05f52e778cb79bcf9aa78167fd390d3414291425c36ecf3ff6",
-    "references/motion-audit/PLAN-TEMPLATE.md": "d3e3a57770182488bb364d09883ae651d224f5f93d21f43e4ffe8fecfb43a5b7",
+    "references/motion-audit/PLAN-TEMPLATE.md": "903c9aeb4bd78b6a7661c73ec6195e4c831da27b5d10015e350106672415f77b",
     "references/interface/changes/index.md": "204c43ab02c2f3d76b24cd7da2b62d2694f254c7b036c7fbff757bddf4b46d3d",
     "licenses/interface-review.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
     "references/interface/changes/removed-signals.md": "91091cdf9d8088f35e2dfddbcbb8add44703e30bcdaf2eb75bcaf64afc771a09",
