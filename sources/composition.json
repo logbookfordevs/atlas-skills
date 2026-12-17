@@ -4064,13 +4064,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/implement-spec/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/implement-spec/source.md",
-      "sourceSha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+      "sourceSha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
       "license": "sources/upstream/implement-spec/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "utility-skills/ticket-graph/SKILL.md",
@@ -4089,7 +4089,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-05",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-spec-coordination"
       ]

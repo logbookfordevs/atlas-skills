@@ -12,7 +12,7 @@ The goal is the selected tickets implemented on a single **integration branch**,
 
 The tickets are not a list of steps. They are a **task graph** with blocking relationships between them. This means there is always a **frontier** of tickets which are ready to be grabbed.
 
-Start every subagent with a fresh context window. Use `team-up` to choose implementer, exploration and merger assignments.
+Delegate all hands-on work, including debugging, to subagents, each started with a fresh context window. Use `team-up` to choose implementer, exploration and merger assignments.
 
 Communication to and from subagents should be sparse. Communicate primarily through **context pointers**: to the spec, tickets, research notes, and previous commits. Don't duplicate information already available via pointers.
 
@@ -37,6 +37,6 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 7. Once all tickets are complete, use `atlas-review` on the integration branch unless the user explicitly skips review. Fix valid findings in a single fresh **implementer subagent** and merge its work as in step 5.
 
-8. Push the integration branch, open or update its PR with verification evidence, and wait for CI; fix task-caused failures as in step 7. Once CI passes, mark the PR ready for review. Resolve each ticket the way its tracker or local convention closes work, and report the PR ready for the user to merge, or the remaining blockers.
+8. Push the integration branch, open or update its PR, rewriting the body with verification evidence while keeping the closing references, and comment the review's reports on it. Wait for CI; fix task-caused failures as in step 7. Once CI passes, mark the PR ready for review. Resolve each ticket the way its tracker or local convention closes work, and report the PR ready for the user to merge, or the remaining blockers.
 
 9. Clean up all **implementer subagent** worktrees.
