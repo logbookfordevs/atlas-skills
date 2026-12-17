@@ -242,7 +242,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/break-ui/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -251,26 +251,26 @@
         {
           "upstreamPath": "skills/break-ui/CATALOG.md",
           "classification": "verbatim",
-          "sourceSha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360",
+          "sourceSha256": "c1781f8966a05438e8923b589db5818fe78686ac9f6a01cda470466394da17bf",
           "carriedPath": "references/stress/CATALOG.md",
-          "carriedSha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360"
+          "carriedSha256": "c1781f8966a05438e8923b589db5818fe78686ac9f6a01cda470466394da17bf"
         }
       ],
       "notices": [],
-      "sourceSha256": "fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18",
+      "sourceSha256": "350dec2a6b65dfa36d247e2d7091cb8a9fd121254b0a9a6f11f54c04f3de0683",
       "carriedPath": "references/stress/break-ui.md",
-      "carriedSha256": "1c9efa2f3ccd94ee31ac050372d45848bd799574aa1241be1ce4da7b5c13027c",
+      "carriedSha256": "259eed9e37ee017eeed186b5acf2c45636e2268ac63be3fb09567d021bb7c24c",
       "licensePath": "licenses/break-ui.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove canned readiness text and external sibling calls. Confine fixtures and toggle to an owned temporary harness exercising the real component; preserve read-only product verification, explicit retention and executor-owned repairs. Require accessible access to truncated values; preserve the upstream catalog verbatim.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "verify-method-authority",
         "verify-stress-isolation"
       ],
       "patch": "sources/patches/break-ui.patch",
-      "patchSha256": "65e13848c11ae010fc2d8b8e39e61ee5982404f4f9a9c8a7dd134fd36d2096ca"
+      "patchSha256": "181a9ef76e7650b505c8053f11e56d22c426c9d133ecf8f7fb1ff66c1ff5a2fc"
     }
   ],
   "rulings": [
@@ -364,8 +364,8 @@
     "licenses/pe-verify-NOTICE.txt": "4e524178c5ecb6cfee373178beea874a664397beb678234ffcca50e5f5cae488",
     "references/performance/benchmark-checklist.md": "296530ba06d6dce78ba7140fd18d4e9cfab603d55d9d03d10c8485384271d394",
     "licenses/pstack-benchmark-checklist.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "references/stress/break-ui.md": "1c9efa2f3ccd94ee31ac050372d45848bd799574aa1241be1ce4da7b5c13027c",
+    "references/stress/break-ui.md": "259eed9e37ee017eeed186b5acf2c45636e2268ac63be3fb09567d021bb7c24c",
     "licenses/break-ui.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-    "references/stress/CATALOG.md": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360"
+    "references/stress/CATALOG.md": "c1781f8966a05438e8923b589db5818fe78686ac9f6a01cda470466394da17bf"
   }
 }

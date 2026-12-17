@@ -29,7 +29,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/animate/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -46,21 +46,21 @@
         }
       ],
       "notices": [],
-      "sourceSha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+      "sourceSha256": "939215f29270167564e16538112ab4c4a344427665afe4c8d30cbf5b1d7c5e79",
       "carriedPath": "references/animate/animate.md",
-      "carriedSha256": "2660391bb605e17c1e4d3fd290c306b8d908863e049d7efc8b5032cd58aa5b94",
+      "carriedSha256": "785f5fe852a29b7f23a1422efc91f0f8eaf14fa70aa50ade731b2b41bc297e01",
       "licensePath": "licenses/animate.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Replace component-selection tooling with the user-selected library-discovery instruction. Remove the canned initial response and name Atlas review/discovery handoffs directly; Native remains outside the composition. RECIPES.md only relinks its choreograph pointer to the carried Choreograph method.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "motion-choreograph-owner",
         "motion-local-routing",
         "review-motion-owner"
       ],
       "patch": "sources/patches/animate.patch",
-      "patchSha256": "f9365cd1853dc7aeb14d24135cfb8bc8112ed9f70a6b238ece8675f62db02853"
+      "patchSha256": "4798930fe0eb489fe5df3677a6371f100b62a562afccb85dcf1a5fe9cd6d77cb"
     },
     {
       "id": "apple-design",
@@ -68,21 +68,21 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/apple-design/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "supportingFiles": [],
       "notices": [],
-      "sourceSha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+      "sourceSha256": "9f2bcfe67110632119406acc2582a13a7c3d5e04f92cb71f6c67edac2bae7ed1",
       "carriedPath": "references/fluid/apple-design.md",
-      "carriedSha256": "f6f84720086ac8109cf0ebed992ccfe5e09f68857a0d22e628c61513c443edc8",
+      "carriedSha256": "42ae090f8358081218af6bd54bfe0e02bd8b3190bbba10a75ac7900cfedb9ed5",
       "licensePath": "licenses/apple-design.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Relink the sibling animation-performance pointer to the carried Performance method. Motion selects Animate for construction and Apple Design for physical interaction guidance.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "review-motion-owner"
       ],
@@ -95,27 +95,27 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/find-animation-opportunities/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "supportingFiles": [],
       "notices": [],
-      "sourceSha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4",
+      "sourceSha256": "ad03701cf21e0400f6f207ba30e4deed5258a77fb5f649e41bded6efdcdad3d4",
       "carriedPath": "references/opportunities/index.md",
-      "carriedSha256": "5f18718dc1aaea33939069d25ca47c77eeef41e024db047422b63296aa48bcd7",
+      "carriedSha256": "d2e8228efd3e4d50b6731652eda1686eb97fb9be4b3b98b8da52ece043b5e9aa",
       "licensePath": "licenses/find-animation-opportunities.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove the canned initial response and name Atlas Review audit/planning handoffs directly. Preserve upstream discovery rules; Native remains outside the composition. Relink the choreograph pointer to the carried Choreograph method.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "motion-choreograph-owner",
         "motion-local-routing"
       ],
       "patch": "sources/patches/find-animation-opportunities.patch",
-      "patchSha256": "fb604e0bac4f07f49e6a4864cf3ba855608b3be985d6954b43ebf46ce7aee7fe"
+      "patchSha256": "93cbc9f9493062b7c584457a48c5409be8fd8e8ef121bb7a276b948f284755e1"
     },
     {
       "id": "animation-performance",
@@ -123,26 +123,26 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/animation-performance/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "supportingFiles": [],
       "notices": [],
-      "sourceSha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80",
+      "sourceSha256": "dbe7b3e2291ca5aeab851f846d5de8a10792e8f191f77c64e9b2c957c529fea0",
       "carriedPath": "references/performance/animation-performance.md",
-      "carriedSha256": "39d45f096eda028f1dfe55289784ad811ae96fb24703615a1fb5246b1bb40595",
+      "carriedSha256": "8dbc1b83241e61b1b9947ee7c21991e4d7416ab60c6693b451ec51bd073e765b",
       "licensePath": "licenses/animation-performance.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove canned readiness text, route Animate locally and motion review to Atlas Review. Preserve layout semantics in property swaps and browser/driver evidence limits while adopting version-specific Motion 14.2 acceleration and exceptions; repairs remain request-only.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "motion-local-routing"
       ],
       "patch": "sources/patches/animation-performance.patch",
-      "patchSha256": "27837340d937c97739f4784ffa84a59fe83b661d0c200040de13dcf5e7523ef2"
+      "patchSha256": "16ca8abe933937ed2fd0e5852adac64ef43a13eb25ce6f2d23f72af0044e57cf"
     },
     {
       "id": "choreograph",
@@ -150,7 +150,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/choreograph/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -167,20 +167,20 @@
         }
       ],
       "notices": [],
-      "sourceSha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478",
+      "sourceSha256": "3e59090b754b2782e4a12d1f592f972b631d2c7718934e9b5ae27bb3a0276072",
       "carriedPath": "references/choreograph/choreograph.md",
-      "carriedSha256": "6c914b132a82e432d2352aa1803def32d282d0e5b5d468da28c2044855832d0e",
+      "carriedSha256": "647a3067b8e437cae144e88f470bfdcaa2d0f7bc64816150abb47ac73216d49d",
       "licensePath": "licenses/choreograph.txt",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "adaptation": "Remove the canned initial response, add Atlas Motion's ownership pointer, and route the single-animation and should-it-animate handoffs to Atlas Motion's Animate and Opportunities methods. RECIPES.md only relinks its SKILL.md pointer to the carried choreograph.md. Upstream choreography rules are preserved.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-17",
       "rulings": [
         "motion-choreograph-owner",
         "motion-local-routing"
       ],
       "patch": "sources/patches/choreograph.patch",
-      "patchSha256": "e6150f3a1b1274f1bb98284b86e60e8b9e6da667d4b511bada4bf729cf1fc72e"
+      "patchSha256": "89e263071be207f0d73050bc0d638f727ff29cd1e8f78d5cf2c4fdc12efd388d"
     }
   ],
   "rulings": [
@@ -213,16 +213,16 @@
   "files": {
     "SKILL.md": "418596f410864ea0a52c2f14d5fde65ce1e1529d486269a734d6f14e41f5d927",
     "agents/openai.yaml": "c5d9b29bc499b99476ced9136a8c01ebed733024d3af8c14361ab140e93bfe10",
-    "references/animate/animate.md": "2660391bb605e17c1e4d3fd290c306b8d908863e049d7efc8b5032cd58aa5b94",
+    "references/animate/animate.md": "785f5fe852a29b7f23a1422efc91f0f8eaf14fa70aa50ade731b2b41bc297e01",
     "licenses/animate.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "references/animate/RECIPES.md": "5f93a9401124d876dfed43f5216dc9946ef9f02cb3668cd04b4e754e1af34e37",
-    "references/fluid/apple-design.md": "f6f84720086ac8109cf0ebed992ccfe5e09f68857a0d22e628c61513c443edc8",
+    "references/fluid/apple-design.md": "42ae090f8358081218af6bd54bfe0e02bd8b3190bbba10a75ac7900cfedb9ed5",
     "licenses/apple-design.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-    "references/opportunities/index.md": "5f18718dc1aaea33939069d25ca47c77eeef41e024db047422b63296aa48bcd7",
+    "references/opportunities/index.md": "d2e8228efd3e4d50b6731652eda1686eb97fb9be4b3b98b8da52ece043b5e9aa",
     "licenses/find-animation-opportunities.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-    "references/performance/animation-performance.md": "39d45f096eda028f1dfe55289784ad811ae96fb24703615a1fb5246b1bb40595",
+    "references/performance/animation-performance.md": "8dbc1b83241e61b1b9947ee7c21991e4d7416ab60c6693b451ec51bd073e765b",
     "licenses/animation-performance.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-    "references/choreograph/choreograph.md": "6c914b132a82e432d2352aa1803def32d282d0e5b5d468da28c2044855832d0e",
+    "references/choreograph/choreograph.md": "647a3067b8e437cae144e88f470bfdcaa2d0f7bc64816150abb47ac73216d49d",
     "licenses/choreograph.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "references/choreograph/RECIPES.md": "2678265fabcf8e4e8c8dbdf90a10c0c319a274e71ad52de5198cfe8a2a68e7ae",
     "references/motion-ownership.md": "6ac76ab63eb8d927988aba18b08da1ea9e046d83b8bd9d3668b7b4dba24fcd28",

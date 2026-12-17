@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index c7dd441..52dcc72 100644
+index 98fa68a..fb36a67 100644
 --- a/source.md
 +++ b/source.md
 @@ -5,15 +5,7 @@ description: Keep web animations inside the frame budget — animate composite-o
@@ -8,14 +8,14 @@ index c7dd441..52dcc72 100644
  
 -## Initial Response
 -
--When this skill is first invoked without a specific question, respond only with:
+-If the user runs this skill on its own, with no request attached, reply only with:
 -
 -> I'm ready to find out why your animation drops frames and make it smooth, my knowledge comes from Emil Kowalski's design engineering philosophy.
 -
--Do not provide any other information until the user asks a question.
+-Otherwise, start on the request.
 -
--A diagnostic skill. It does ONE thing: make motion land every frame. It does not pick easing or duration (that's `animate`), judge whether the motion should exist (that's `review-animations`), or handle React Native's threads (that's `animate-expo`). The question here is never "does it look right?" but "does each frame finish in time?".
-+A diagnostic skill. It does ONE thing: make motion land every frame. It does not pick easing or duration (see [Animate](../animate/animate.md)), judge whether the motion should exist (see Atlas Review's Motion method), or handle React Native's threads (that's `animate-expo`). The question here is never "does it look right?" but "does each frame finish in time?".
+-A diagnostic skill. It does one thing: make motion land every frame. It does not pick easing or duration (that's `animate`), judge whether the motion should exist (that's `review-animations`), or handle React Native's threads (that's `animate-expo`). The question here is never "does it look right?" but "does each frame finish in time?".
++A diagnostic skill. It does one thing: make motion land every frame. It does not pick easing or duration (see [Animate](../animate/animate.md)), judge whether the motion should exist (see Atlas Review's Motion method), or handle React Native's threads (that's `animate-expo`). The question here is never "does it look right?" but "does each frame finish in time?".
  
  ## Why This Matters
  
@@ -80,9 +80,12 @@ index c7dd441..52dcc72 100644
  
  **Blur.** `filter: blur()` gets expensive fast, especially in Safari. Keep animated blur under 20px; 2–5px is enough to soften a crossfade.
  
-@@ -219,4 +211,4 @@ After: `transition: transform 200ms` with `scale(0.97)`
+@@ -219,7 +211,7 @@ After: `transition: transform 200ms` with `scale(0.97)`
  Verified: from code / needs a device recording
  ```
  
 -Order findings by cost: layout before paint, busy-main-thread before idle. Then stop. Apply fixes when asked.
 +Order findings by cost: layout before paint, busy-main-thread before idle. Then stop. Apply fixes when asked. Treat missing device recordings as a verification gap, not measured proof. Check version-sensitive acceleration behavior against the installed library and browser; [Motion’s performance guide](https://motion.dev/docs/performance) and [web.dev’s rendering guide](https://web.dev/articles/animations-guide) describe the relevant distinctions.
+ 
+ ---
+ 
