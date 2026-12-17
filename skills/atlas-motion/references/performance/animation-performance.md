@@ -5,7 +5,7 @@ description: Keep web animations inside the frame budget — animate composite-o
 
 # Animation Performance
 
-A diagnostic skill. It does ONE thing: make motion land every frame. It does not pick easing or duration (see [Animate](../animate/animate.md)), judge whether the motion should exist (see Atlas Review's Motion method), or handle React Native's threads (that's `animate-expo`). The question here is never "does it look right?" but "does each frame finish in time?".
+A diagnostic skill. It does one thing: make motion land every frame. It does not pick easing or duration (see [Animate](../animate/animate.md)), judge whether the motion should exist (see Atlas Review's Motion method), or handle React Native's threads (that's `animate-expo`). The question here is never "does it look right?" but "does each frame finish in time?".
 
 ## Why This Matters
 
@@ -212,3 +212,7 @@ Verified: from code / needs a device recording
 ```
 
 Order findings by cost: layout before paint, busy-main-thread before idle. Then stop. Apply fixes when asked. Treat missing device recordings as a verification gap, not measured proof. Check version-sensitive acceleration behavior against the installed library and browser; [Motion’s performance guide](https://motion.dev/docs/performance) and [web.dev’s rendering guide](https://web.dev/articles/animations-guide) describe the relevant distinctions.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/animation-performance

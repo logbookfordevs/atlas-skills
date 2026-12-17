@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index 24ab05c..44ba408 100644
+index cf34ec6..5c99865 100644
 --- a/source.md
 +++ b/source.md
 @@ -58,7 +58,7 @@ Name precedence: `aria-labelledby` > `aria-label` > native label (`<label>`, tex

@@ -8,7 +8,7 @@ description: Build an animation from scratch, making the decisions in the order 
 ## Atlas integration
 Follow the caller's authorization and review scope. Load the linked domain methods when their rules are needed. For animation or gesture decisions, follow [Motion ownership](../motion-ownership.md).
 
-A construction skill. It does ONE thing: turn a request for motion into an implementation that would survive a strict review. It does not audit a codebase (that's Atlas Review’s Motion Audit method), critique a diff (that's Atlas Review’s Motion method), hunt for places that could animate (that's Atlas Motion’s Opportunities method), or build for React Native (that's native motion, which Atlas does not bundle).
+A construction skill. It does one thing: turn a request for motion into an implementation that would survive a strict review. It does not audit a codebase (that's Atlas Review’s Motion Audit method), critique a diff (that's Atlas Review’s Motion method), hunt for places that could animate (that's Atlas Motion’s Opportunities method), or build for React Native (that's native motion, which Atlas does not bundle).
 
 ## Operating Posture
 
@@ -202,3 +202,7 @@ Don't pad this into a report. The code is the deliverable.
 ## Tone
 
 Opinionated and brief. When the honest answer is "this shouldn't animate," give it — that answer is the reason this skill exists. When feel genuinely can't be settled from code, say so instead of guessing at a value.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/animate

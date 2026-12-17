@@ -114,13 +114,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/animate/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/animate/source.md",
-      "sourceSha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+      "sourceSha256": "939215f29270167564e16538112ab4c4a344427665afe4c8d30cbf5b1d7c5e79",
       "license": "sources/upstream/animate/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-motion/references/animate/animate.md",
@@ -129,7 +129,7 @@
         "atlas-motion"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "carriedPath": "references/animate/animate.md",
       "supportingFiles": [
         {
@@ -154,13 +154,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/choreograph/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/choreograph/source.md",
-      "sourceSha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478",
+      "sourceSha256": "3e59090b754b2782e4a12d1f592f972b631d2c7718934e9b5ae27bb3a0276072",
       "license": "sources/upstream/choreograph/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-motion/references/choreograph/choreograph.md",
@@ -174,7 +174,7 @@
       ],
       "carriedPath": "references/choreograph/choreograph.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/choreograph/supporting/RECIPES.md",
@@ -193,13 +193,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/apple-design/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/apple-design/source.md",
-      "sourceSha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+      "sourceSha256": "9f2bcfe67110632119406acc2582a13a7c3d5e04f92cb71f6c67edac2bae7ed1",
       "license": "sources/upstream/apple-design/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-motion/references/fluid/apple-design.md",
@@ -208,7 +208,7 @@
         "atlas-motion"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "carriedPath": "references/fluid/apple-design.md",
       "supportingFiles": [],
       "rulings": [
@@ -222,13 +222,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-layout/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-layout/source.md",
-      "sourceSha256": "fda25f5dddffd5a7a0aa9252f76269f9602d9384bf0925a356c2431408e308d6",
+      "sourceSha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
       "license": "sources/upstream/better-layout/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/layout/index.md",
@@ -237,7 +237,7 @@
         "atlas-review"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/better-layout/supporting/agents/openai.yaml",
@@ -249,7 +249,7 @@
           "snapshot": "sources/upstream/better-layout/supporting/grouping-and-alignment.md",
           "relativePath": "grouping-and-alignment.md",
           "upstreamPath": "skills/better-layout/grouping-and-alignment.md",
-          "sourceSha256": "30057c8e063a3cb0026140c82de0c16510080c7c306876caacba1206d7e2483a",
+          "sourceSha256": "1e336424914cafb1e3afbcc599cacf1eb3211c24b09f4298b060a3ea84886ca2",
           "method": "skills/atlas-review/references/layout/grouping-and-alignment.md",
           "patch": "sources/patches/better-layout/grouping-and-alignment.md.patch"
         },
@@ -265,9 +265,7 @@
           "snapshot": "sources/upstream/better-layout/supporting/spacing-and-adaptivity.md",
           "relativePath": "spacing-and-adaptivity.md",
           "upstreamPath": "skills/better-layout/spacing-and-adaptivity.md",
-          "sourceSha256": "c823e1c53250497047d809206e4866a3de2ef335612e41d7422bde16cc6c93c0",
-          "method": "skills/atlas-review/references/layout/spacing-and-adaptivity.md",
-          "patch": "sources/patches/better-layout/spacing-and-adaptivity.md.patch"
+          "sourceSha256": "72323eed8434d18e78ab8d216246caae09465d7f253d1f0dd62fa273e5d30e8e"
         }
       ],
       "rulings": [
@@ -282,7 +280,7 @@
         "sha256": "658f42ba16a656be37ec7b8e337ba94ae50e123815f264e68319d07943e05737",
         "trackingRef": "main"
       },
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Upstream now carries the software-keyboard correction for dynamic viewport units.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "patch": "sources/patches/better-layout.patch"
     },
     {
@@ -291,13 +289,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-typography/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-typography/source.md",
-      "sourceSha256": "7fce3adcd4e8429c59eabef8726b06d2211fff8d7370f380e32906df0a6b0c2c",
+      "sourceSha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
       "license": "sources/upstream/better-typography/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/type/index.md",
@@ -306,7 +304,7 @@
         "atlas-review"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/better-typography/supporting/agents/openai.yaml",
@@ -318,7 +316,7 @@
           "snapshot": "sources/upstream/better-typography/supporting/choosing-fonts.md",
           "relativePath": "choosing-fonts.md",
           "upstreamPath": "skills/better-typography/choosing-fonts.md",
-          "sourceSha256": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46"
+          "sourceSha256": "f5afd27055735fc48d03b2ffb92b26eb561421912fea6f9e47d5bcce1af2afd4"
         },
         {
           "snapshot": "sources/upstream/better-typography/supporting/css-cheat-sheet.md",
@@ -330,7 +328,9 @@
           "snapshot": "sources/upstream/better-typography/supporting/details-and-accessibility.md",
           "relativePath": "details-and-accessibility.md",
           "upstreamPath": "skills/better-typography/details-and-accessibility.md",
-          "sourceSha256": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23"
+          "sourceSha256": "aa4b8740252a90ae0e26b23104c7794a7d4450f0de2679497e19d4e8ce7500cd",
+          "method": "skills/atlas-review/references/type/details-and-accessibility.md",
+          "patch": "sources/patches/better-typography/details-and-accessibility.md.patch"
         },
         {
           "snapshot": "sources/upstream/better-typography/supporting/reporting.md",
@@ -344,7 +344,7 @@
           "snapshot": "sources/upstream/better-typography/supporting/spacing-and-sizing.md",
           "relativePath": "spacing-and-sizing.md",
           "upstreamPath": "skills/better-typography/spacing-and-sizing.md",
-          "sourceSha256": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183"
+          "sourceSha256": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905"
         },
         {
           "snapshot": "sources/upstream/better-typography/supporting/variable-fonts-and-opentype.md",
@@ -371,7 +371,7 @@
         "sha256": "a5d9e3560ee84087f65443aad266e62bfd9c9d4143c48424c5046624ac5b631d",
         "trackingRef": "main"
       },
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Its SKILL.md pointer links the carried Typography index.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface. Its SKILL.md pointer links the carried Typography index.",
       "patch": "sources/patches/better-typography.patch"
     },
     {
@@ -380,13 +380,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-colors/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-colors/source.md",
-      "sourceSha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+      "sourceSha256": "2cf6ea56e3dd6acae58f4d87c738ef1c636d37cc49e74544da5995f15c9f2889",
       "license": "sources/upstream/better-colors/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/color/index.md",
@@ -395,7 +395,7 @@
         "atlas-review"
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/better-colors/supporting/agents/openai.yaml",
@@ -407,13 +407,13 @@
           "snapshot": "sources/upstream/better-colors/supporting/color-formats.md",
           "relativePath": "color-formats.md",
           "upstreamPath": "skills/better-colors/color-formats.md",
-          "sourceSha256": "3218f763a4dded7a599eb27482647cb3c500d241e1b67399fe7dbf28decb4007"
+          "sourceSha256": "9f0afd3f963efb97609d1827c63ec13496dd7aea959cb8b20270052ed4c86c0f"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/color-usage.md",
           "relativePath": "color-usage.md",
           "upstreamPath": "skills/better-colors/color-usage.md",
-          "sourceSha256": "2e7d775c85f7168ffb61dcf7be7b04c8928ebebc54b4848dfc49d37618bb14d0"
+          "sourceSha256": "1260c1658a2f5108bca0bf41b0a7b8521b588b7b2c94c722188fdf9d06bc5327"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/contrast.md",
@@ -427,13 +427,13 @@
           "snapshot": "sources/upstream/better-colors/supporting/palette-generation.md",
           "relativePath": "palette-generation.md",
           "upstreamPath": "skills/better-colors/palette-generation.md",
-          "sourceSha256": "40c57150775debab7b073549c5e4a2cc8f9ec307e9045842eb57771f0e60c432"
+          "sourceSha256": "5aa3e75737fc16cd3b99aa6f74ce8716361527c2033c08f6ad8982860df92d06"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/palette-structure.md",
           "relativePath": "palette-structure.md",
           "upstreamPath": "skills/better-colors/palette-structure.md",
-          "sourceSha256": "55b9ff6fa3064ffc3c252c06712b4e4bbd04161b3b18f90b961412a5e420285b"
+          "sourceSha256": "03b27e19943912455029ae71f890ac954a5d18ef917fa9e9f78561ad5c5453a5"
         },
         {
           "snapshot": "sources/upstream/better-colors/supporting/reporting.md",
@@ -447,7 +447,7 @@
           "snapshot": "sources/upstream/better-colors/supporting/token-naming.md",
           "relativePath": "token-naming.md",
           "upstreamPath": "skills/better-colors/token-naming.md",
-          "sourceSha256": "be879f4ef883f20c16b8aac3505e04c914fef2f230c601c9dec24eb36580c02a"
+          "sourceSha256": "993d8adb1843fb9d2d32bf717dd33427a923c7831325d9fe6a7b2052adf47395"
         }
       ],
       "rulings": [
@@ -462,7 +462,7 @@
         "sha256": "765d1dc6ff9bdd82b130c81c77095df21150f2c3fc8467ae429638a52e995f6d",
         "trackingRef": "main"
       },
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "patch": "sources/patches/better-colors.patch"
     },
     {
@@ -505,24 +505,24 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "b0618bc436ad893b3c5e84e55fba86586d34a404",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/to-tickets/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/to-tickets/source.md",
-      "sourceSha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+      "sourceSha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
       "license": "sources/upstream/to-tickets/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-to-tickets/SKILL.md",
-      "adaptation": "Existing Leonardo fork bytes preserved. A replayable patch records differences against this pinned maintenance baseline; the historical fork-origin revision is unknown. This is not a claim about the original fork base. Public entry renamed to atlas-to-tickets; remaining behavior preserved. The description reflects local-first artifact storage and tracker publication on request.",
+      "adaptation": "Existing Leonardo fork bytes preserved. A replayable patch records differences against this pinned maintenance baseline; the historical fork-origin revision is unknown. This is not a claim about the original fork base. Public entry renamed to atlas-to-tickets; remaining behavior preserved. The description reflects local-first artifact storage and tracker publication on request. Ticket templates live in the bundled ticket-templates reference, which mirrors upstream template changes such as the optional Parent section.",
       "consumers": [
         "atlas-to-tickets"
       ],
       "rulings": [],
       "carriedPath": "SKILL.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-09",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/to-tickets.patch",
       "supportingFiles": [
         {
@@ -539,24 +539,24 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/code-review/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/code-review/source.md",
-      "sourceSha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+      "sourceSha256": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
       "license": "sources/upstream/code-review/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-review/references/code/code-review.md",
-      "adaptation": "Atlas review adaptations on the pinned upstream baseline; the historical fork-origin revision is unknown. Scope covers branch, PR, commit and working-tree changes. Spec sources follow Atlas intent and tracking records, and Spec verifies tracking claims. Standards discovery adds AGENTS.md and CLAUDE.md and checks comments against the repository comment policy. Reviewer selection defers to Team Up's review floors, with the stronger reviewer on Spec. Other upstream wording, the smell baseline, foreground dispatch and aggregation stay verbatim.",
+      "adaptation": "Atlas review adaptations on the pinned upstream baseline; the historical fork-origin revision is unknown. Upstream's merge-base diff with untracked files sets the scope; Atlas adds PR metadata as a fixed-point source, asks only when interpretations materially differ, and allows single-commit review. Spec sources follow Atlas intent and tracking records, and Spec verifies tracking claims. Standards discovery adds AGENTS.md and CLAUDE.md and checks comments against the repository comment policy. Reviewer selection defers to Team Up's review floors, with the stronger reviewer on Spec. Other upstream wording, the smell baseline, foreground dispatch and aggregation stay verbatim.",
       "consumers": [
         "atlas-review"
       ],
       "rulings": [],
       "carriedPath": "references/code/code-review.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/code-review.patch",
       "supportingFiles": [
         {
@@ -573,13 +573,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/review-animations/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/review-animations/source.md",
-      "sourceSha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+      "sourceSha256": "1b883627bc5b1fc7ed0b37dd5277ca37195b678e0474429af91129a179235d2f",
       "license": "sources/upstream/review-animations/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-review/references/motion/review-animations.md",
@@ -590,7 +590,7 @@
       "rulings": [],
       "carriedPath": "references/motion/review-animations.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "supportingFiles": [
         {
           "snapshot": "sources/upstream/review-animations/supporting/STANDARDS.md",
@@ -609,17 +609,17 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-accessibility/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-accessibility/source.md",
-      "sourceSha256": "6a6465c044783968bae9896fd9e2e78437b90578fe3309b6dee6ef6a920e45f9",
+      "sourceSha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
       "license": "sources/upstream/better-accessibility/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/accessibility/index.md",
-      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill calls with direct links to bundled domain methods in the entry and selected supporting files, and name Atlas Motion where upstream names better-motion. Preserve upstream domain rules and pristine snapshots; supporting adaptations have replayable patches. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
       "consumers": [
         "atlas-review"
       ],
@@ -628,7 +628,7 @@
       ],
       "carriedPath": "references/accessibility/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-accessibility.patch",
       "supportingFiles": [
         {
@@ -641,9 +641,7 @@
           "snapshot": "sources/upstream/better-accessibility/supporting/focus-and-keyboard.md",
           "relativePath": "focus-and-keyboard.md",
           "upstreamPath": "skills/better-accessibility/focus-and-keyboard.md",
-          "sourceSha256": "ace66413242a31df97f1d5101bddc98d871c97716cbc936a439291ea5fda7e54",
-          "method": "skills/atlas-review/references/accessibility/focus-and-keyboard.md",
-          "patch": "sources/patches/better-accessibility-focus-and-keyboard.patch"
+          "sourceSha256": "4269eb91cf977b184b43b27e0c432fe5a22bc5dcf364d8f49b571618ad6b8d1f"
         },
         {
           "snapshot": "sources/upstream/better-accessibility/supporting/forms.md",
@@ -661,7 +659,7 @@
           "snapshot": "sources/upstream/better-accessibility/supporting/motion-and-zoom.md",
           "relativePath": "motion-and-zoom.md",
           "upstreamPath": "skills/better-accessibility/motion-and-zoom.md",
-          "sourceSha256": "743bae6a93843ff07ebb283d8de31e3ecd184e04f8de639b0e3b0949088fc13a",
+          "sourceSha256": "2b494485f8bdbf559bc118c04374696a55bae8b9fb55cddcf376b2a84a968d2b",
           "method": "skills/atlas-review/references/accessibility/motion-and-zoom.md",
           "patch": "sources/patches/better-accessibility/motion-and-zoom.md.patch"
         },
@@ -677,13 +675,13 @@
           "snapshot": "sources/upstream/better-accessibility/supporting/screen-readers.md",
           "relativePath": "screen-readers.md",
           "upstreamPath": "skills/better-accessibility/screen-readers.md",
-          "sourceSha256": "a65faa6f28ef972b71328d5aaafb1c13fc9796b02bfa0557ae23a02569267c3b"
+          "sourceSha256": "c160daac50123b9ea42cdb57f2c08aaebe6184b8b975f945c90bb6506f25d660"
         },
         {
           "snapshot": "sources/upstream/better-accessibility/supporting/semantics-and-aria.md",
           "relativePath": "semantics-and-aria.md",
           "upstreamPath": "skills/better-accessibility/semantics-and-aria.md",
-          "sourceSha256": "dfbadab983f65cd5f666ee4e1aecdf9a243ea206876a3f575a12f0b1314f6e37",
+          "sourceSha256": "5e9da08a9564797894c977e91352f895211184e0d71c790fcbf58403da52c9a7",
           "method": "skills/atlas-review/references/accessibility/semantics-and-aria.md",
           "patch": "sources/patches/better-accessibility/semantics-and-aria.md.patch"
         }
@@ -695,27 +693,26 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-ui/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-ui/source.md",
-      "sourceSha256": "faedbe348e34638fa89c839e7473108f6912d7c94810b3205d8f0098da6669ae",
+      "sourceSha256": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1",
       "license": "sources/upstream/better-ui/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/ui/index.md",
-      "adaptation": "Replace sibling calls with direct bundled-method links. Atlas motion ownership overrides conflicting numeric presets; surfaces and icons remain UI Polish responsibilities. Pristine snapshots and unadapted supporting files remain verbatim. reporting.md names Interface Audit and the whole-interface review in place of better-interface.",
+      "adaptation": "Replace sibling skill names with direct bundled-method links, routing motion to Motion Review, in the entry, icons.md and reporting.md (Interface Audit in place of better-interface). Pristine snapshots and unadapted supporting files remain verbatim.",
       "consumers": [
         "atlas-review"
       ],
       "rulings": [
-        "review-interface-routing",
-        "review-motion-owner"
+        "review-interface-routing"
       ],
       "carriedPath": "references/ui/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-ui.patch",
       "supportingFiles": [
         {
@@ -725,42 +722,18 @@
           "sourceSha256": "799e0b58bded32edf5c217f97e08c364660ec24234978b2e3f7dee1868bea871"
         },
         {
-          "snapshot": "sources/upstream/better-ui/supporting/animations.md",
-          "relativePath": "animations.md",
-          "upstreamPath": "skills/better-ui/animations.md",
-          "sourceSha256": "6d05551916736876b64ce708d19557b95d19438577c5fe3e273f30b257355637"
-        },
-        {
-          "snapshot": "sources/upstream/better-ui/supporting/enter-exit.md",
-          "relativePath": "enter-exit.md",
-          "upstreamPath": "skills/better-ui/enter-exit.md",
-          "sourceSha256": "914c0947672d8851bdd1d71656640d411cef268772926540bd273db67ee628cd"
-        },
-        {
-          "snapshot": "sources/upstream/better-ui/supporting/icon-transitions.md",
-          "relativePath": "icon-transitions.md",
-          "upstreamPath": "skills/better-ui/icon-transitions.md",
-          "sourceSha256": "f03eb87eba72ffc447d25b05ee5204c77a90d5eb8568aa443c7067d8eae09f1d"
-        },
-        {
           "snapshot": "sources/upstream/better-ui/supporting/icons.md",
           "relativePath": "icons.md",
           "upstreamPath": "skills/better-ui/icons.md",
-          "sourceSha256": "eac6195bb5d5ba77efd6d9d7751295a7b0d4dadf6a68146639091b02f1e3dbbd",
+          "sourceSha256": "34208fc67b0be11bfa45362be9702ad841a507c5a2f5adbacc7a38b70f1a24ac",
           "method": "skills/atlas-review/references/ui/icons.md",
           "patch": "sources/patches/better-ui/icons.md.patch"
-        },
-        {
-          "snapshot": "sources/upstream/better-ui/supporting/performance.md",
-          "relativePath": "performance.md",
-          "upstreamPath": "skills/better-ui/performance.md",
-          "sourceSha256": "db59db84ab371903b7ebdb69f1e92bdc0f2e041331d9dd65d312e4d1b5d449d6"
         },
         {
           "snapshot": "sources/upstream/better-ui/supporting/reporting.md",
           "relativePath": "reporting.md",
           "upstreamPath": "skills/better-ui/reporting.md",
-          "sourceSha256": "7030d8d2dc6360478a782e8371ecf0dc798c6c9fb5fe9aa3634b27574272d9fe",
+          "sourceSha256": "ef99d565552b45172c69410e073bbe1a198ef8160aa9b50b37fb661d440025d0",
           "method": "skills/atlas-review/references/ui/reporting.md",
           "patch": "sources/patches/better-ui/reporting.md.patch"
         },
@@ -768,7 +741,7 @@
           "snapshot": "sources/upstream/better-ui/supporting/surfaces.md",
           "relativePath": "surfaces.md",
           "upstreamPath": "skills/better-ui/surfaces.md",
-          "sourceSha256": "036f4957885754ed93f3256790c8b6d6280d068f5fb2cad7554d99acacd2930e"
+          "sourceSha256": "e25de5b595cbd96bdd8a29ce56f439ea8cd950cb82c0b9be84d171fb00599938"
         }
       ]
     },
@@ -778,13 +751,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-writing/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-writing/source.md",
-      "sourceSha256": "4e7f745ae1f6def19da579cbaa69f19d26ce7c5200d21e7bd14eb4e88fae51ce",
+      "sourceSha256": "1dee72c6b813789811fd17b635b0e9ee398babf33d5a1768c5a3964e86455af1",
       "license": "sources/upstream/better-writing/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/copy/index.md",
@@ -797,7 +770,7 @@
       ],
       "carriedPath": "references/copy/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-writing.patch",
       "supportingFiles": [
         {
@@ -830,17 +803,17 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-interface/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/better-interface/source.md",
-      "sourceSha256": "6bba6017fe6b0cfd72e4bed9ed7f74926634efa808f1bdff23748ac4fa94bdf1",
+      "sourceSha256": "a2a33cad3cd3d9192fcf959a83af09d933f468e166825d8b9ea99f05e6e27120",
       "license": "sources/upstream/better-interface/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/interface/audit/index.md",
-      "adaptation": "Link directly to the six bundled domains and Interface Changes for change scope. Patch supporting report instructions to use Atlas method names; preserve pristine snapshots.",
+      "adaptation": "Link directly to the bundled domains, with Motion Review as the motion domain, and Interface Changes for change scope. Patch supporting report instructions to use Atlas method names; preserve pristine snapshots.",
       "consumers": [
         "atlas-review"
       ],
@@ -849,7 +822,7 @@
       ],
       "carriedPath": "references/interface/audit/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/better-interface.patch",
       "supportingFiles": [
         {
@@ -874,13 +847,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/interface-review/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/interface-review/source.md",
-      "sourceSha256": "3c38b563ec39f709d76480a26952a158a169659449526f6f2c2e2837bf6c8fd2",
+      "sourceSha256": "51d38e6a44a6580db709d76c15ffe496539a6456c53318167f4198e43d42ed15",
       "license": "sources/upstream/interface-review/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-review/references/interface/changes/index.md",
@@ -893,7 +866,7 @@
       ],
       "carriedPath": "references/interface/changes/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/interface-review.patch",
       "supportingFiles": [
         {
@@ -914,7 +887,7 @@
           "snapshot": "sources/upstream/interface-review/supporting/scope-resolution.md",
           "relativePath": "scope-resolution.md",
           "upstreamPath": "skills/interface-review/scope-resolution.md",
-          "sourceSha256": "7210fb22a51b5b08a2868866c65053dc214c61eb542a000f70464aebc2fba446",
+          "sourceSha256": "bbe09aeb8800ca741994aff3db47aed6fef9f55727e27c5959278fb2c66cd852",
           "method": "skills/atlas-review/references/interface/changes/scope-resolution.md",
           "patch": "sources/patches/interface-review/scope-resolution.md.patch"
         }
@@ -926,17 +899,17 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/improve-animations/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/improve-animations/source.md",
-      "sourceSha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+      "sourceSha256": "d85710d9046371d32fe11f7694ddea7f28d3af92bccf50dd0bb13f11626befb4",
       "license": "sources/upstream/improve-animations/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-review/references/motion-audit/index.md",
-      "adaptation": "Remove the canned initial response, link directly to bundled Motion Review, and name Atlas execution handoffs. Respect repository artifact conventions; supporting plan-template references link to Motion Audit. AUDIT.md names Atlas Motion's Choreograph method in place of the sibling choreograph path.",
+      "adaptation": "Remove the canned initial response, link directly to bundled Motion Review, and name Atlas execution handoffs. Respect repository artifact conventions; supporting plan-template references link to Motion Audit. AUDIT.md names Atlas Motion's Choreograph method in place of the sibling choreograph path. The audit runs in fresh-context read-only subagents, matching Atlas Review's isolation rule, rather than upstream's optional split.",
       "consumers": [
         "atlas-review"
       ],
@@ -945,7 +918,7 @@
       ],
       "carriedPath": "references/motion-audit/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/improve-animations.patch",
       "supportingFiles": [
         {
@@ -960,7 +933,7 @@
           "snapshot": "sources/upstream/improve-animations/supporting/PLAN-TEMPLATE.md",
           "relativePath": "PLAN-TEMPLATE.md",
           "upstreamPath": "skills/improve-animations/PLAN-TEMPLATE.md",
-          "sourceSha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844",
+          "sourceSha256": "971f98370af32932e93fac489e0b7a504dc7a95b82280c70c8327d7108485fbf",
           "method": "skills/atlas-review/references/motion-audit/PLAN-TEMPLATE.md",
           "patch": "sources/patches/improve-animations/PLAN-TEMPLATE.md.patch"
         }
@@ -972,13 +945,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/find-animation-opportunities/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/find-animation-opportunities/source.md",
-      "sourceSha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4",
+      "sourceSha256": "ad03701cf21e0400f6f207ba30e4deed5258a77fb5f649e41bded6efdcdad3d4",
       "license": "sources/upstream/find-animation-opportunities/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-motion/references/opportunities/index.md",
@@ -992,7 +965,7 @@
       ],
       "carriedPath": "references/opportunities/index.md",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "patch": "sources/patches/find-animation-opportunities.patch",
       "supportingFiles": []
     },
@@ -1166,13 +1139,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/tdd/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/tdd/source.md",
-      "sourceSha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+      "sourceSha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
       "license": "sources/upstream/tdd/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/engineering-principles/references/tdd/tdd.md",
@@ -1203,7 +1176,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-tdd-seam-and-review",
         "implement-architect-phases"
@@ -1215,13 +1188,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/addyosmani/agent-skills",
-        "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "path": "skills/source-driven-development/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/source-driven-development/source.md",
-      "sourceSha256": "df38a852658679a67c7a9e4840160570c95094a13a63307e834045ddbf8aa287",
+      "sourceSha256": "36d95022095067b424c533041132e03577be99d4eb8165d30d76f1bb719e04c8",
       "license": "sources/upstream/source-driven-development/LICENSE",
       "licenseSha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
       "method": "skills/engineering-principles/references/source-driven/source-driven.md",
@@ -1233,7 +1206,7 @@
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-source-receipts",
         "implement-architect-phases"
@@ -1245,13 +1218,13 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/productivity/grilling/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/grilling/source.md",
-      "sourceSha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+      "sourceSha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
       "license": "sources/upstream/grilling/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "sources/upstream/grilling/source.md",
@@ -1269,7 +1242,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1278,13 +1251,13 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/domain-modeling/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/domain-modeling/source.md",
-      "sourceSha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
+      "sourceSha256": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
       "license": "sources/upstream/domain-modeling/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "sources/upstream/domain-modeling/source.md",
@@ -1298,13 +1271,13 @@
           "upstreamPath": "skills/engineering/domain-modeling/ADR-FORMAT.md",
           "relativePath": "ADR-FORMAT.md",
           "snapshot": "sources/upstream/domain-modeling/support/ADR-FORMAT.md",
-          "sourceSha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+          "sourceSha256": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4"
         },
         {
           "upstreamPath": "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md",
           "relativePath": "GLOSSARY-FORMAT.md",
           "snapshot": "sources/upstream/domain-modeling/support/GLOSSARY-FORMAT.md",
-          "sourceSha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801"
+          "sourceSha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6"
         },
         {
           "upstreamPath": "skills/engineering/domain-modeling/agents/openai.yaml",
@@ -1314,7 +1287,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1359,7 +1332,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
         "licensePath": "LICENSE",
         "trackingRef": "main",
@@ -1368,7 +1341,7 @@
         ]
       },
       "snapshot": "sources/upstream/wayfinder-local-tracker/source.md",
-      "sourceSha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+      "sourceSha256": "53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d",
       "license": "sources/upstream/wayfinder-local-tracker/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-wayfinder/references/tracker/local.md",
@@ -1379,7 +1352,7 @@
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-14",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "wayfinder-local-routing"
       ],
@@ -1391,13 +1364,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/wayfinder/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/wayfinder/source.md",
-      "sourceSha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
+      "sourceSha256": "ef9b0a18d1300f0b5ffbda6c70e6c040b222b5d59deefd433963d34d428cfa5a",
       "license": "sources/upstream/wayfinder/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-wayfinder/references/wayfinder/wayfinder.md",
@@ -1415,7 +1388,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-03",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "wayfinder-local-routing"
       ],
@@ -1427,7 +1400,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/create-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1445,26 +1418,32 @@
       ],
       "supportingFiles": [
         {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/create-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        },
+        {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/references/feature-map-example/README.md",
+          "relativePath": "references/feature-map-example/README.md",
           "upstreamPath": "skills/create-verification-skill/references/feature-map-example/README.md",
-          "snapshot": "sources/upstream/pstack-create-verification-skill/support/references/feature-map-example/README.md",
-          "sourceSha256": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
-          "relativePath": "references/feature-map-example/README.md"
+          "sourceSha256": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba"
         },
         {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/references/feature-map-example/create-note.md",
+          "relativePath": "references/feature-map-example/create-note.md",
           "upstreamPath": "skills/create-verification-skill/references/feature-map-example/create-note.md",
-          "snapshot": "sources/upstream/pstack-create-verification-skill/support/references/feature-map-example/create-note.md",
-          "sourceSha256": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
-          "relativePath": "references/feature-map-example/create-note.md"
+          "sourceSha256": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7"
         },
         {
+          "snapshot": "sources/upstream/pstack-create-verification-skill/supporting/references/feature-map-example/search.md",
+          "relativePath": "references/feature-map-example/search.md",
           "upstreamPath": "skills/create-verification-skill/references/feature-map-example/search.md",
-          "snapshot": "sources/upstream/pstack-create-verification-skill/support/references/feature-map-example/search.md",
-          "sourceSha256": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823",
-          "relativePath": "references/feature-map-example/search.md"
+          "sourceSha256": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823"
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -1476,7 +1455,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/maintain-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1492,9 +1471,16 @@
       "consumers": [
         "atlas-verifiers"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-maintain-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/maintain-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -1506,7 +1492,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/benchmark-checklist/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1522,9 +1508,16 @@
       "consumers": [
         "atlas-verify"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-benchmark-checklist/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/benchmark-checklist/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-performance-evidence"
@@ -1536,7 +1529,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/blast-radius/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1552,9 +1545,16 @@
       "consumers": [
         "atlas-review"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-blast-radius/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/blast-radius/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "review-impact-proof"
       ]
@@ -1565,7 +1565,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/how/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1580,9 +1580,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-how/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/how/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-host-capabilities"
@@ -1594,7 +1601,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/why/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1609,9 +1616,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-why/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/why/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing",
@@ -1624,7 +1638,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/teach/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1639,9 +1653,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-teach/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/teach/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing"
@@ -1654,7 +1675,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/unslop/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1670,9 +1691,16 @@
         "atlas-explain",
         "writing-for-humans"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-unslop/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/unslop/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-evidence-editing",
         "human-writing-editorial-contract"
@@ -1685,7 +1713,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/architect/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1700,9 +1728,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-architect/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/architect/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -1716,24 +1751,27 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/arena/SKILL.md",
         "licensePath": "LICENSE",
-        "trackingRef": "main"
+        "trackingRef": "main",
+        "includePaths": [
+          "skills/arena/SKILL.md"
+        ]
       },
       "snapshot": "sources/upstream/pstack-arena/source.md",
-      "sourceSha256": "a805e26bae282f952752892d1ca4d66d5a1834d3c32a5486cdd1ed4da7c4ca38",
+      "sourceSha256": "378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d",
       "license": "sources/upstream/pstack-arena/LICENSE",
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "method": "skills/team-up/references/arena/arena.md",
       "carriedPath": "references/arena/arena.md",
-      "adaptation": "Shared Arena method for Team Up candidate comparison and Architect. Use the shared role/model/effort selection reference instead of provider settings and fixed defaults; use cross-family judges when available and disclose skipped or uncheckable judging. Preserve bounded scheduling, output isolation, sequential fallback and caller minimums. Carry the complete contextual principle closure. Update bundled reference links for ordinary Markdown filenames. Permit callers to execute only explicitly selected phases with their own brief and evidence contract.",
+      "adaptation": "Shared Arena method for Team Up candidate comparison and Architect. Use the shared role/model/effort selection reference instead of provider settings and fixed defaults; use cross-family judges when available and disclose skipped or uncheckable judging. Preserve bounded scheduling, output isolation, sequential fallback and caller minimums. Carry the complete contextual principle closure. Update bundled reference links for ordinary Markdown filenames. Permit callers to execute only explicitly selected phases with their own brief and evidence contract. Scope tracking to SKILL.md: the generated agents/openai.yaml host policy applies only to a standalone skill root, and Team Up owns its own host metadata.",
       "consumers": [
         "team-up"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases",
         "implement-candidate-ownership",
@@ -1749,7 +1787,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-boundary-discipline/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1764,9 +1802,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-boundary-discipline/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-boundary-discipline/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1775,7 +1820,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1790,9 +1835,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-encode-lessons-in-structure/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-encode-lessons-in-structure/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1801,7 +1853,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-exhaust-the-design-space/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1816,9 +1868,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-exhaust-the-design-space/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-exhaust-the-design-space/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-candidate-ownership"
       ]
@@ -1829,7 +1888,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-fix-root-causes/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1844,9 +1903,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-fix-root-causes/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-fix-root-causes/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-principle-scope"
       ],
@@ -1858,7 +1924,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-foundational-thinking/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1873,9 +1939,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-foundational-thinking/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-foundational-thinking/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -1886,7 +1959,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-guard-the-context-window/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1901,9 +1974,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-guard-the-context-window/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-guard-the-context-window/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1912,7 +1992,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-laziness-protocol/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1927,9 +2007,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-laziness-protocol/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-laziness-protocol/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -1940,7 +2027,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-make-operations-idempotent/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1955,9 +2042,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-make-operations-idempotent/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-make-operations-idempotent/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1966,7 +2060,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-minimize-reader-load/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -1981,9 +2075,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-minimize-reader-load/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-minimize-reader-load/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -1992,7 +2093,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-outcome-oriented-execution/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2007,9 +2108,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-outcome-oriented-execution/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-outcome-oriented-execution/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-architect-phases"
       ]
@@ -2020,7 +2128,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-prove-it-works/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2035,9 +2143,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-prove-it-works/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-prove-it-works/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2048,7 +2163,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-redesign-from-first-principles/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2063,9 +2178,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-redesign-from-first-principles/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-redesign-from-first-principles/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-arena-policy"
       ]
@@ -2076,7 +2198,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2091,9 +2213,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-separate-before-serializing-shared-state/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-separate-before-serializing-shared-state/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-candidate-ownership",
         "team-up-arena-policy"
@@ -2105,7 +2234,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/principle-subtract-before-you-add/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2120,9 +2249,16 @@
       "consumers": [
         "engineering-principles"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-principle-subtract-before-you-add/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/principle-subtract-before-you-add/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -2131,7 +2267,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/swarm/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2147,9 +2283,16 @@
       "consumers": [
         "team-up"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-swarm/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/swarm/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "team-up-method-selection",
         "team-up-swarm-evidence"
@@ -2161,7 +2304,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/technical-writing/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2177,9 +2320,16 @@
       "consumers": [
         "writing-for-humans"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-technical-writing/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/technical-writing/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "human-writing-technical-contract"
       ]
@@ -2190,13 +2340,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/retro/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/matt-retro/source.md",
-      "sourceSha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+      "sourceSha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
       "license": "sources/upstream/matt-retro/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "skills/atlas-retro/references/diagnose/retro.md",
@@ -2215,7 +2365,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "retro-mode-authority"
       ]
@@ -2226,7 +2376,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "f51fdeba3d803ef90e4eaa4a95ffb4e76008ab37",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/correct/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -2242,9 +2392,16 @@
       "consumers": [
         "atlas-retro"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-correct/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/correct/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-26",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "retro-mode-authority"
       ]
@@ -2255,13 +2412,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/animation-performance/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/animation-performance/source.md",
-      "sourceSha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80",
+      "sourceSha256": "dbe7b3e2291ca5aeab851f846d5de8a10792e8f191f77c64e9b2c957c529fea0",
       "license": "sources/upstream/animation-performance/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-motion/references/performance/animation-performance.md",
@@ -2273,7 +2430,7 @@
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "motion-local-routing"
       ]
@@ -2284,13 +2441,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/emilkowalski/skills",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
         "path": "skills/break-ui/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/break-ui/source.md",
-      "sourceSha256": "fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18",
+      "sourceSha256": "350dec2a6b65dfa36d247e2d7091cb8a9fd121254b0a9a6f11f54c04f3de0683",
       "license": "sources/upstream/break-ui/LICENSE",
       "licenseSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
       "method": "skills/atlas-verify/references/stress/break-ui.md",
@@ -2305,11 +2462,11 @@
           "snapshot": "sources/upstream/break-ui/support/CATALOG.md",
           "relativePath": "CATALOG.md",
           "upstreamPath": "skills/break-ui/CATALOG.md",
-          "sourceSha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360"
+          "sourceSha256": "c1781f8966a05438e8923b589db5818fe78686ac9f6a01cda470466394da17bf"
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-stress-isolation"
@@ -2321,13 +2478,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/explain-interface/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/explain-interface/source.md",
-      "sourceSha256": "6795aff9a133b94c6398a95b5c8958a2eaccade5db18f58e752bc02460a356e0",
+      "sourceSha256": "30d06b8e984be57675376bfc6a59288a88449f6372e1959d7935adb04ffd66a1",
       "license": "sources/upstream/explain-interface/LICENSE",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "method": "skills/atlas-explain/references/interface/explain-interface.md",
@@ -2348,7 +2505,7 @@
           "snapshot": "sources/upstream/explain-interface/support/find-the-effect.md",
           "relativePath": "find-the-effect.md",
           "upstreamPath": "skills/explain-interface/find-the-effect.md",
-          "sourceSha256": "a3c1062ad1c1c46c6a2bb5378c7a6a93484f7d659264d416651c9f0e71838ca6",
+          "sourceSha256": "7bdc909d8ec064f0a7a295a4632f3790e8bf0226a3b98c76cb2fbf5fac46580a",
           "method": "skills/atlas-explain/references/interface/find-the-effect.md",
           "patch": "sources/patches/explain-interface-find-the-effect.patch"
         },
@@ -2356,7 +2513,7 @@
           "snapshot": "sources/upstream/explain-interface/support/from-an-image.md",
           "relativePath": "from-an-image.md",
           "upstreamPath": "skills/explain-interface/from-an-image.md",
-          "sourceSha256": "b1a4b003815ad905242dabb099988932f0b5bf9441150758965cba0f073b76cf",
+          "sourceSha256": "8b2287edc9d0c519251389257973fd237a1b44441cb265974ca66df842056e98",
           "method": "skills/atlas-explain/references/interface/from-an-image.md",
           "patch": "sources/patches/explain-interface-from-an-image.patch"
         },
@@ -2376,7 +2533,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-interface-evidence"
       ]
@@ -3957,7 +4114,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/ketchup/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -3972,9 +4129,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-ketchup/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/ketchup/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-ketchup.patch"
     },
@@ -3984,7 +4148,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/bro/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -3999,9 +4163,16 @@
       "consumers": [
         "atlas-explain"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-bro/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/bro/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     },
     {
@@ -4010,7 +4181,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/create-formal-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -4025,9 +4196,16 @@
       "consumers": [
         "atlas-verifiers"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-create-formal-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/create-formal-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-create-formal-verification-skill.patch"
     },
@@ -4037,7 +4215,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/maintain-formal-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -4052,9 +4230,16 @@
       "consumers": [
         "atlas-verifiers"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-maintain-formal-verification-skill/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/maintain-formal-verification-skill/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-maintain-formal-verification-skill.patch"
     },
@@ -4064,13 +4249,13 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/implement-spec/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/implement-spec/source.md",
-      "sourceSha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+      "sourceSha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
       "license": "sources/upstream/implement-spec/LICENSE",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "method": "utility-skills/ticket-graph/SKILL.md",
@@ -4089,7 +4274,7 @@
         }
       ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-05",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-spec-coordination"
       ]
@@ -4100,7 +4285,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "4161d4ef5051574e825ffe70e2f43a2e49e4b3db",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/interrogate/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -4116,9 +4301,16 @@
       "consumers": [
         "challenge"
       ],
-      "supportingFiles": [],
+      "supportingFiles": [
+        {
+          "snapshot": "sources/upstream/pstack-interrogate/supporting/agents/openai.yaml",
+          "relativePath": "agents/openai.yaml",
+          "upstreamPath": "skills/interrogate/agents/openai.yaml",
+          "sourceSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95"
+        }
+      ],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-09",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
@@ -4129,25 +4321,25 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/t3dotgg/tstack",
-        "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+        "commit": "b4260d887cf22bd26617cdf86847138577d46414",
         "path": "skills/council/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "snapshot": "sources/upstream/tstack-council/source.md",
-      "sourceSha256": "91cab56e85ca2ce2920961b50931573890e0513adbc5a60b33969b1e2501251c",
+      "sourceSha256": "44c72131c024e50e781089898f104ef542f29c7dfe38e43c3c5cc733e34482f3",
       "license": "sources/upstream/tstack-council/LICENSE",
       "licenseSha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
       "method": "utility-skills/challenge/references/council.md",
       "carriedPath": "references/council.md",
       "patch": "sources/patches/tstack-council.patch",
-      "adaptation": "Retain broad independent feedback and synthesis of disagreements. Replace fixed three-provider roster with scope-based Arena selection; replace scores, automatic repairs, PR publication and unanimous-satisfaction loop with advisory evidence states and bounded reconciliation. Adopt incremental result checking while other reviewers run, without the upstream fix decisions or late-result scores.",
+      "adaptation": "Retain broad independent feedback and synthesis of disagreements. Replace fixed three-provider roster with scope-based Arena selection; replace pre-audit fixes, scores, automatic repairs, PR publication and the score-target loop with advisory evidence states and bounded reconciliation. Adopt incremental result checking with files left unchanged until the round finishes, the brief against low-value tests, and the scope-creep guard as a limit on recommendations.",
       "consumers": [
         "challenge"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
@@ -4158,25 +4350,28 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/addyosmani/agent-skills",
-        "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "path": "skills/doubt-driven-development/SKILL.md",
         "licensePath": "LICENSE",
-        "trackingRef": "main"
+        "trackingRef": "main",
+        "includePaths": [
+          "skills/doubt-driven-development/SKILL.md"
+        ]
       },
       "snapshot": "sources/upstream/doubt-driven-development/source.md",
-      "sourceSha256": "7a7d53d9d2b93ca7af8d882718753dc7887716f143e7937ecbc381f26416bda7",
+      "sourceSha256": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8",
       "license": "sources/upstream/doubt-driven-development/LICENSE",
       "licenseSha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
       "method": "utility-skills/challenge/references/doubt.md",
       "carriedPath": "references/doubt.md",
       "patch": "sources/patches/doubt-driven-development.patch",
-      "adaptation": "Extract fresh reviewer context, reconcile findings against constraints and bound review cycles. Apply only to the selected challenge; preserve the claim when it is the assessment under review. Use Team Up instead of persona/CLI orchestration and mandatory repeated cross-model permission flows.",
+      "adaptation": "Extract fresh reviewer context, reconcile findings against constraints and bound review cycles. Apply only to the selected challenge; preserve the claim when it is the assessment under review. Use Team Up instead of persona/CLI orchestration and mandatory repeated cross-model permission flows. Scope tracking to SKILL.md: the bundled references/shared/orchestration-patterns.md documents the upstream repository's persona and slash-command catalog, which only the replaced Loading Constraints linked.",
       "consumers": [
         "challenge"
       ],
       "supportingFiles": [],
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-09",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "challenge-composition"
       ]
@@ -4284,7 +4479,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/pasqualevitiello/plotter",
-        "commit": "01df092aed163462ca5902c7b21a9c9f7c60e68f",
+        "commit": "83c627fb43dba4aa6e2145edd83cb134dcb26479",
         "path": "skills/plotter/SKILL.md",
         "licensePath": "skills/plotter/LICENSE",
         "trackingRef": "main",
@@ -4293,11 +4488,11 @@
         ]
       },
       "snapshot": "sources/upstream/plotter/source.md",
-      "sourceSha256": "4a9dd8c155d3797fc524da0d01c1daa27acdd673e200083b9924ad7aa80197ab",
+      "sourceSha256": "faf467baed37e556a85263d0fe2edfe89cccbe9b5aa825a9bc372272221ea426",
       "license": "sources/upstream/plotter/LICENSE",
       "licenseSha256": "d0c4291f2f24569cfd386cb6e527d1227671631d083391b74625d81c85bac603",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "method": "sources/upstream/plotter/source.md",
       "carriedPath": "references/plotter/plotter.md",
       "adaptation": "Carry Plotter as an Atlas Figures treatment. The entry, drafting rules, catalogue, foundation, scripts, font and examples remain verbatim; supporting references and the standard builder point to the renamed plotter.md entry. Keep the MIT license, NOTICE.md and the Cal Sans OFL with the package.",
@@ -5078,7 +5273,7 @@
           "snapshot": "sources/upstream/plotter/support/references/drawing.md",
           "relativePath": "references/drawing.md",
           "upstreamPath": "skills/plotter/references/drawing.md",
-          "sourceSha256": "5a5793c5722953d7b515423c17eb2fa34aed40ae591bdf628c8e3b0e698adaa4",
+          "sourceSha256": "232ff1c85b468ab98e17c136b8d33967c27e52c2a59ffdc875ee71d328360d6c",
           "method": "creative-skills/atlas-figures/references/plotter/references/drawing.md",
           "patch": "sources/patches/plotter/references/drawing.md.patch"
         },
@@ -5240,7 +5435,7 @@
           "snapshot": "sources/upstream/plotter/support/scripts/check.py",
           "relativePath": "scripts/check.py",
           "upstreamPath": "skills/plotter/scripts/check.py",
-          "sourceSha256": "178e048713f83d6a606764286ee8839cd65b0f4988d61f08f39ae69a3cef9917"
+          "sourceSha256": "7546427ae7d9fc80c85de20004857dbbedf00bf98c4988e7c25bd90e054f12fc"
         },
         {
           "snapshot": "sources/upstream/plotter/support/scripts/export-svg.py",
@@ -5993,7 +6188,7 @@
         "better-ui",
         "better-writing"
       ],
-      "decision": "Review bundles its six interface domains as review criteria; choose audit or change scope and preserve read-only authorization."
+      "decision": "Review bundles its six interface domains, plus Motion Review for motion, as review criteria; choose audit or change scope and preserve read-only authorization."
     },
     {
       "id": "review-motion-owner",
@@ -6001,7 +6196,6 @@
       "document": "skills/atlas-review/references/ownership.md",
       "section": "Scope and ownership",
       "sources": [
-        "better-ui",
         "animate",
         "apple-design",
         "improve-animations"

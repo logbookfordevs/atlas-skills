@@ -38,26 +38,26 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+        "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "path": "skills/engineering/implement-spec/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
       },
       "supportingFiles": [],
       "notices": [],
-      "sourceSha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+      "sourceSha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
       "carriedPath": "SKILL.md",
-      "carriedSha256": "4d53e58dca1ae9b146b0d01855574fb9590a17d311f23836569d8ec765c51b8e",
+      "carriedSha256": "99b71777d5831eb86098ff5ed376a32bbf27662e91f2be6168396c5189565968",
       "licensePath": "licenses/implement-spec.txt",
       "licenseSha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "adaptation": "Keep upstream implement-spec prose nearly verbatim as the standalone Ticket Graph utility, selected by dependency-linked tickets rather than a spec document. Support local tickets without Matt setup; use Team Up for assignments and Engineering Principles in place of tdd. Surgical changes only: base resets apply only to worktrees without their own work; mergers validate the merged result and only validated merges advance the frontier; implementers return missing test seams and consequential trade-offs to the coordinator; atlas-review replaces code-review, followed by push, PR and CI before the PR is marked ready and tickets are resolved per their closure mechanism.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-05",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-spec-coordination"
       ],
       "patch": "sources/patches/implement-spec.patch",
-      "patchSha256": "d2e732bbfd5afdb57c4b21bcb80a01e80b78a20e1ee47cea64e6db3d74fe3229"
+      "patchSha256": "1d24fa1c37aa83a90f6f516f494334b5d655a5434de459c1cf878c0ac70bcc36"
     }
   ],
   "rulings": [
@@ -73,7 +73,7 @@
     }
   ],
   "files": {
-    "SKILL.md": "4d53e58dca1ae9b146b0d01855574fb9590a17d311f23836569d8ec765c51b8e",
+    "SKILL.md": "99b71777d5831eb86098ff5ed376a32bbf27662e91f2be6168396c5189565968",
     "agents/openai.yaml": "5b88b20e5c7b1f1fc93c4885b2e594b34935eb518d59667e8e109ef6c094fdf1",
     "licenses/implement-spec.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
   }

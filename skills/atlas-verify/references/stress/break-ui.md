@@ -5,7 +5,7 @@ description: Try to break a piece of UI by feeding it worst-case data — long n
 
 # Breaking UI
 
-An adversarial skill. It does ONE thing: take a piece of UI that looks right with demo data, find the realistic worst case for every value it renders, put both datasets behind a toggle, and report what broke. Design alternatives and product repairs belong to the selected executor; visual critique and motion review belong to Atlas Review.
+An adversarial skill. It does one thing: take a piece of UI that looks right with demo data, find the realistic worst case for every value it renders, put both datasets behind a toggle, and report what broke. Design alternatives and product repairs belong to the selected executor; visual critique and motion review belong to Atlas Review.
 
 ## Verification scope
 
@@ -169,3 +169,7 @@ Close with the harness URL or file path, tested states, coverage gaps and the fi
 ## Tone
 
 Matter-of-fact, never smug. The component isn't badly built; it was built against kind data, which is how nearly everything gets built. Name the break, show the value that caused it, give the fix. If nothing breaks for a field, say so. A short report on a sturdy component is a good result.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/break-ui

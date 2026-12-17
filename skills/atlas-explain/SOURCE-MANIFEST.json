@@ -35,7 +35,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/how/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -49,7 +49,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Carried as the How method within Atlas Explain.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-host-capabilities"
@@ -61,7 +61,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/why/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -75,7 +75,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "None. Carried as the Why method within Atlas Explain.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing",
@@ -88,7 +88,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/teach/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -102,7 +102,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Load How, Why and Unslop directly from bundled references, within the selected explanation. Preserve Why's citations, marked inferences and stated gaps through prose cleanup. Adapt spatial teaching when image generation is unavailable.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-mode-choice",
         "explain-evidence-editing"
@@ -116,7 +116,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "0d2dc00df47d7686c94324cfe9c3444710d9f16d",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/unslop/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -130,7 +130,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Share one editorial catalog across Writing for Humans and Explain. Apply patterns within the requested genre and author voice; keep factual qualifications, citations, quotations and exact technical strings. Keep stable rule IDs.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-evidence-editing",
         "human-writing-editorial-contract"
@@ -144,7 +144,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/jakubkrehel/skills",
-        "commit": "547d415dc10a23e66088eba5aa6664e6e772432c",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/explain-interface/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -153,20 +153,20 @@
         {
           "upstreamPath": "skills/explain-interface/find-the-effect.md",
           "classification": "patched",
-          "sourceSha256": "a3c1062ad1c1c46c6a2bb5378c7a6a93484f7d659264d416651c9f0e71838ca6",
+          "sourceSha256": "7bdc909d8ec064f0a7a295a4632f3790e8bf0226a3b98c76cb2fbf5fac46580a",
           "carriedPath": "references/interface/find-the-effect.md",
-          "carriedSha256": "b24165b287cb40367ee10659847b62ec705164f20ec85fe18dcfd13a16dc6100",
+          "carriedSha256": "2b2de3bc84c160e241eb205fdafad80c1f473116d24900bb117bec46ed9ebb48",
           "patch": "sources/patches/explain-interface-find-the-effect.patch",
-          "patchSha256": "a641b18edcdd10173855284a92daf02883bf09c0de8ae0fd5e50f6ce6ce24836"
+          "patchSha256": "15bc2dec8fd187361abbf81666b700381e60d1199b2016be6dcf0d32527c0da3"
         },
         {
           "upstreamPath": "skills/explain-interface/from-an-image.md",
           "classification": "patched",
-          "sourceSha256": "b1a4b003815ad905242dabb099988932f0b5bf9441150758965cba0f073b76cf",
+          "sourceSha256": "8b2287edc9d0c519251389257973fd237a1b44441cb265974ca66df842056e98",
           "carriedPath": "references/interface/from-an-image.md",
-          "carriedSha256": "d441302c61d6d97c723beb617ddddc10ead48fccaa8308f116949fad914e6e59",
+          "carriedSha256": "2422771224f6914baf1d777268f95b31e51ea70eddf4c596be121e2795343af6",
           "patch": "sources/patches/explain-interface-from-an-image.patch",
-          "patchSha256": "060637360e7066a053508697237ed9ebb5c3189ebf5dbe158c7d409eab3abd67"
+          "patchSha256": "5b9af4601cae3599dceb543a4229052cc99e194a0b3e75e7a6334bc828f125e7"
         },
         {
           "upstreamPath": "skills/explain-interface/no-browser.md",
@@ -186,19 +186,19 @@
         }
       ],
       "notices": [],
-      "sourceSha256": "6795aff9a133b94c6398a95b5c8958a2eaccade5db18f58e752bc02460a356e0",
+      "sourceSha256": "30d06b8e984be57675376bfc6a59288a88449f6372e1959d7935adb04ffd66a1",
       "carriedPath": "references/interface/explain-interface.md",
-      "carriedSha256": "be349f85e8bcf80960910f1ac642487ea77127b71ea8e00113becdcace20ca1d",
+      "carriedSha256": "384d87495a2494c25f28960f87ec72cee67e5eeafec864af9720a400bcc4fe54",
       "licensePath": "licenses/explain-interface.txt",
       "licenseSha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "adaptation": "Replace standalone invocation and sibling skill calls with Atlas handoffs. Use available host browser capabilities, preserve measured/derived/inferred evidence and screenshot uncertainty, keep supporting inspection read-only, and make domain observations explanatory rather than normative audits. Preserve all source files and original metadata.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-11-18",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "explain-interface-evidence"
       ],
       "patch": "sources/patches/explain-interface.patch",
-      "patchSha256": "7bdd4b94b1665e17708b107707be7a65f0ebedfbf3294e53804ec3e84b90202b"
+      "patchSha256": "646401eb64a820b470bb546b83f8372dd8c1db16814ed8ff75b2e61099703f69"
     },
     {
       "id": "pstack-ketchup",
@@ -206,7 +206,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/ketchup/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -220,7 +220,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Resolve Bro voice through a bundled reference and anchor the catch-up window to the current request rather than slash-command spelling.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-ketchup.patch",
       "patchSha256": "b061e80b70688167b3bdd5b4c81e9f6fec116ba824fb776d315be52c936c0e9d"
@@ -231,7 +231,7 @@
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/bro/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -245,7 +245,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Unchanged Pstack Bro reference, consumed only for its voice by Catch Up.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": []
     }
   ],
@@ -309,10 +309,10 @@
     "licenses/pstack-teach.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
     "references/unslop/unslop.md": "7f4b21460081e182c935a2a3d41139f7e6571e4e61bd136440e3624c569af2a5",
     "licenses/pstack-unslop.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "references/interface/explain-interface.md": "be349f85e8bcf80960910f1ac642487ea77127b71ea8e00113becdcace20ca1d",
+    "references/interface/explain-interface.md": "384d87495a2494c25f28960f87ec72cee67e5eeafec864af9720a400bcc4fe54",
     "licenses/explain-interface.txt": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
-    "references/interface/find-the-effect.md": "b24165b287cb40367ee10659847b62ec705164f20ec85fe18dcfd13a16dc6100",
-    "references/interface/from-an-image.md": "d441302c61d6d97c723beb617ddddc10ead48fccaa8308f116949fad914e6e59",
+    "references/interface/find-the-effect.md": "2b2de3bc84c160e241eb205fdafad80c1f473116d24900bb117bec46ed9ebb48",
+    "references/interface/from-an-image.md": "2422771224f6914baf1d777268f95b31e51ea70eddf4c596be121e2795343af6",
     "references/interface/no-browser.md": "8d48861e81ff1c1634a9d0f0ffa5108aef78087b32e3f60a16edd46d864e2b17",
     "references/interface/read-the-system.md": "c949382e90c6f88b7f14d3f01aa38dd2727cf7d1e61b76bdea0d350f08ee72c5",
     "references/catch-up/ketchup.md": "96c44a877ce57e6874ea3bd8550eee5776a2351d21e1620a6bbc82a23bd114d3",

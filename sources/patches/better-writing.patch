@@ -1,8 +1,8 @@
 diff --git a/source.md b/source.md
-index f52f9af..cbac754 100644
+index f0f70d3..fb94723 100644
 --- a/source.md
 +++ b/source.md
-@@ -5,11 +5,14 @@ description: Writes and reviews interface copy, from labels and errors to empty
+@@ -5,13 +5,16 @@ description: Writes and reviews interface copy, from labels and errors to empty
  
  # Writing
  
@@ -11,6 +11,8 @@ index f52f9af..cbac754 100644
 +
  This skill writes and reviews interface copy such as labels, errors, empty states and confirmations, along with the terms that run through them. It matches the product's existing voice and flags copy that misleads people or leaves them without a way forward.
  
+ ## Voice is the product's, not yours
+ 
  A deliberate brand voice is not a defect. Raise a departure from plain language only when it creates inconsistency, ambiguity, translation risk or a tone the stakes don't support. Rewording that merely suits your taste is not a finding.
  
 -How copy renders, including `text-transform`, truncation and smart punctuation, belongs to `better-typography`. Error markup, announcements and the attributes that carry accessible names belong to `better-accessibility`. Room for translated strings belongs to `better-layout`.
@@ -18,7 +20,7 @@ index f52f9af..cbac754 100644
  
  ## Inventory the existing strings first
  
-@@ -54,7 +57,7 @@ Never assemble a sentence from fragments around a variable (`"You have " + n + "
+@@ -56,7 +59,7 @@ Never assemble a sentence from fragments around a variable (`"You have " + n + "
  
  A button label starts with a verb naming the action: "Send", "Save draft", "Delete project". Never "OK!" or "Let's go!".
  
@@ -27,7 +29,7 @@ index f52f9af..cbac754 100644
  
  ## Links describe their destination
  
-@@ -95,7 +98,7 @@ Confirm before acting when the action cannot be reversed, affects other people o
+@@ -97,7 +100,7 @@ Confirm before acting when the action cannot be reversed, affects other people o
  - The buttons are verb plus object, `Delete project` and `Cancel`, never `Yes` and `No`.
  - For an account, a workspace or a repository, ask the person to type the object's name.
  
@@ -36,7 +38,7 @@ index f52f9af..cbac754 100644
  
  ## Empty states point forward
  
-@@ -117,7 +120,7 @@ Loading, saving and success copy is in [patterns.md](patterns.md#status-copy).
+@@ -119,7 +122,7 @@ Loading, saving and success copy is in [patterns.md](patterns.md#status-copy).
  
  ## Placeholders show an example
  

@@ -1,7 +1,16 @@
 diff --git a/source.md b/source.md
-index b5dabd7..1db4321 100644
+index 2fa4b36..1de4f2c 100644
 --- a/source.md
 +++ b/source.md
+@@ -69,7 +69,7 @@ Where an icon set offers outline and filled variants, use them as a state pair,
+ <TabIcon variant="solid" />
+ ```
+ 
+-Whether and how the swap animates belongs to `better-motion`.
++Whether and how the swap animates belongs to [Motion Review](../motion/review-animations.md).
+ 
+ ## Design at render size
+ 
 @@ -102,4 +102,4 @@ Use one mechanism per element. Two flips on one icon can compound back to unflip
  <ChevronRightIcon className="rtl:-scale-x-100" />
  ```

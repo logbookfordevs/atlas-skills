@@ -1,6 +1,6 @@
 ---
 name: better-interface
-description: Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked report.
+description: Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.
 ---
 
 # Interface
@@ -10,7 +10,7 @@ Follow the caller's authorization and review scope. Load the linked domain metho
 
 This skill runs a cross-discipline review. It routes the interface to each bundled interface domain method, collects their evidence and consolidates one ranked verdict.
 
-Orchestration is all it owns. Accessibility rules belong to [Accessibility](../../accessibility/index.md), structure to [Layout](../../layout/index.md), copy to [Copy](../../copy/index.md), type to [Type](../../type/index.md), color to [Color](../../color/index.md), visual polish and motion to [UI Polish](../../ui/index.md).
+Orchestration is all it owns. Accessibility rules belong to [Accessibility](../../accessibility/index.md), structure to [Layout](../../layout/index.md), copy to [Copy](../../copy/index.md), type to [Type](../../type/index.md), color to [Color](../../color/index.md), visual polish to [UI Polish](../../ui/index.md) and motion to [Motion Review](../../motion/review-animations.md).
 
 Change-scoped review of uncommitted work, branches and pull requests belongs to [Interface Changes](../changes/index.md).
 
@@ -18,7 +18,7 @@ Change-scoped review of uncommitted work, branches and pull requests belongs to 
 
 Press hard on the escalation triggers and leave deliberate project choices alone. A trigger is a failure whatever the style guide says. A density, radius or voice you merely disagree with is not a finding.
 
-The bar for reporting is evidence. The bar for `Approve` is that you inspected what you claim to have inspected.
+The bar for `Approve` is that you inspected what you claim to have inspected.
 
 ## 1. Resolve the scope first
 
@@ -52,6 +52,7 @@ Load every owning skill below and complete each domain review before consolidati
 4. [Type](../../type/index.md)
 5. [Color](../../color/index.md)
 6. [UI Polish](../../ui/index.md)
+7. [Motion Review](../../motion/review-animations.md)
 
 From each, take its principles, its references and its verification checks. Its severity ladder and its format are for standalone use; the ones in this file replace them.
 
@@ -93,9 +94,7 @@ Within a severity, rank by how many places the finding reaches and how much one 
 - A semantic color used against its meaning, such as the danger hue on a non-destructive action.
 - A state change carried by motion alone, with no color, icon or label left behind when the animation does not run.
 
-Triggers rank above every other finding and are exempt from the cap, so list every one. A cap may shorten a report; it may never be why a blocker went unreported.
-
-These set severity, not new rules. The owning skill decides whether the symptom is present; this list decides what it costs.
+Triggers rank above every other finding and are exempt from the cap, so list every one.
 
 ## Prefer the cheaper fix
 
@@ -121,13 +120,9 @@ Treat a review request as read-only. Do not edit source unless the user also ask
 
 | Mistake | Fix |
 | --- | --- |
-| A separate findings section per domain | Merge them into one table ranked by severity, then reach |
 | A rendering claim whose only evidence is source | Inspect the rendered state, or mark it **Not verified** |
 | A coverage row whose evidence cell names no file, component or check | Inspect that domain, or mark it `Not reviewed` with the reason |
 | A domain marked `Clear` although its skill never loaded | Mark it `Not reviewed` and name the skill |
-| The same symptom in several rows, one per component | One row against the shared token or component, listing every location |
-| An **After** that adds a wrapper, token or ARIA attribute | Check whether a deletion or the native element fixes it first |
-| A fix written in a library or styling system the project does not use | Rewrite it in the project's own idiom |
 
 ## Review output format
 

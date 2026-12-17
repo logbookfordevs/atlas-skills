@@ -1,6 +1,6 @@
 ---
 name: better-ui
-description: Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation.
+description: Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.
 ---
 
 # UI polish
@@ -8,17 +8,15 @@ description: Polishes surfaces, icons and motion with exact values for border ra
 ## Atlas integration
 Follow the caller's authorization and review scope. Load the linked domain methods when their rules are needed. For animation or gesture decisions, follow Atlas Motion's Motion ownership ruling.
 
-For animation values, springs, interruption and gesture physics, read Atlas Motion's Motion ownership ruling. That ruling governs conflicting motion examples and checklists in this source tree.
-
-This skill holds the visual polish for surfaces, icons and motion, with the exact value each detail takes. It applies once the underlying interaction is sound, and a polish finding never outranks a broken interaction.
+This skill holds the visual polish for surfaces and icons, with the exact value each detail takes. It applies once the underlying interaction is sound, and a polish finding never outranks a broken interaction.
 
 ## Exact values, optional polish
 
-The values below are exact, not ranges to approximate. `cubic-bezier(0.2, 0, 0, 1)` is not `cubic-bezier(0.4, 0, 0.2, 1)`, and `0.96` is not `0.95`. The optical nudges and the concentric padding cutoff are the exceptions. They are starting points, judged by eye.
+The values below are exact, not ranges to approximate. An outline at `oklch(0 0 0 / 0.1)` is not one at `0.15`, and a `1.5px` stroke is not `2px`. The optical nudges and the concentric padding cutoff are the exceptions. They are starting points, judged by eye.
 
-Keep the project's component library, tokens and density, and match its motion language wherever no rule here gives a value. A deliberate and consistent project convention, such as a style with no shadows, is a preference and not a finding. That covers a value too, so a project that presses to `0.95` on every button keeps it. The same detail done two ways within the project is a finding.
+Keep the project's component library, tokens and density. A deliberate and consistent project convention, such as a style with no shadows, is a preference and not a finding. The same detail done two ways within the project is a finding.
 
-Text wrapping, font rendering, tabular numbers and text spacing belong to [Type](../type/index.md). Hit areas, keyboard support, ARIA and the reduced-motion requirement belong to [Accessibility](../accessibility/index.md). Grouping, section spacing, breakpoints and spatial RTL belong to [Layout](../layout/index.md), except directional icon mirroring. Color tokens and contrast measurement belong to [Color](../color/index.md).
+Text wrapping, font rendering, tabular numbers and text spacing belong to [Type](../type/index.md). Hit areas, keyboard support, ARIA and the reduced-motion requirement belong to [Accessibility](../accessibility/index.md). Grouping, section spacing, breakpoints and spatial RTL belong to [Layout](../layout/index.md), except directional icon mirroring. Color tokens and contrast measurement belong to [Color](../color/index.md). Transitions, enters and exits, icon swaps and every other animation belong to [Motion Review](../motion/review-animations.md).
 
 ## Outer radius equals inner radius plus padding
 
@@ -38,11 +36,9 @@ Forced-colors mode removes every `box-shadow`. Keep `border: 1px solid transpare
 
 Give content images a `1px` outline inset by `1px`. Use `oklch(0 0 0 / 0.1)` in light mode and `oklch(1 0 0 / 0.1)` in dark. Never use a palette near-black, a tinted neutral or the accent color, because the tint shows as a colored fringe on the image edge. Skip transparent artwork such as logos and illustrations. The recipe is in [surfaces.md](surfaces.md#image-outlines).
 
-## Motion follows the shared owner
+## Hover effects only on hover-capable pointers
 
-Use the bundled Animate method for press feedback, transitions, entry and exit decisions, reduced-motion fallbacks and interruption. Use Fluid for direct manipulation, springs, momentum and gesture handoff. Load them through Motion ownership when the requested polish includes motion.
-
-For contextual icon swaps, preserve the icon's static meaning and accessible name. Let the shared motion methods choose the cross-fade, scale, curve, duration and bounce. The upstream animation references remain preserved as examples; their numeric presets and broad bounce prohibitions do not override the shared owner.
+Put hover-only styling behind `@media (hover: hover)`. On touch, `:hover` latches after a tap and reads as a stuck selected state. Tailwind 4's `hover:` variant already compiles under that query, and Tailwind 3's does not. Where a control draws its own pressed state, set `-webkit-tap-highlight-color: transparent` so the default gray flash does not double it.
 
 ## Contain scroll inside overlays
 
@@ -63,12 +59,12 @@ Icons use `currentColor` and take hover, selected and disabled states from CSS c
 | Padded parent and child with the same `rounded-*` or `border-radius` | Add the padding to the outer radius |
 | `box-shadow: 0 0 0 1px` ring with no `border` beside it | `border: 1px solid transparent` |
 | `outline-slate-*`, `outline-zinc-*` or a hex outline color on `img` | `outline-black/10` and `dark:outline-white/10` |
-| `:active` scale with no `:disabled` exclusion | `enabled:active:` or `:not(:disabled):active` |
 | `fill="#..."` or `stroke="#..."` inside an icon SVG | `currentColor` |
+| Plain-CSS `:hover` or Tailwind 3 `hover:` outside `@media (hover: hover)` | Wrap it in the query |
 | `overflow: auto` or `overflow-y-auto` on a dialog, drawer or menu with no `overscroll-behavior` | `overscroll-behavior: contain` |
 
 ## Reporting
 
-**Verification.** Without a browser, read every state the component defines from the code, such as hover, pressed, selected, loading and empty, with its durations and easings. With one, walk each state and replay motion at 10% speed in the browser's Animations panel. Report every check you could not run as `Not verified`.
+**Verification.** Without a browser, read every state the component defines from the code, such as hover, pressed, selected, loading and empty. With one, walk each state in both themes. Report every check you could not run as `Not verified`.
 
 A standalone review takes its severity ladder and format from [reporting.md](reporting.md).

@@ -1,8 +1,8 @@
 diff --git a/source.md b/source.md
-index 75c7d18..aaa79f5 100644
+index bf93aa7..737c427 100644
 --- a/source.md
 +++ b/source.md
-@@ -5,11 +5,14 @@ description: Builds and checks color systems by generating palettes, naming sema
+@@ -5,9 +5,12 @@ description: Builds and checks color systems by generating palettes, naming sema
  
  # Colors
  
@@ -11,14 +11,12 @@ index 75c7d18..aaa79f5 100644
 +
  This skill builds and audits color systems. It generates ramps, maps their steps to roles and token names, converts notation and measures rendered contrast pairs.
  
- Never report a contrast value you did not measure, and never estimate a color you could compute. Notation, a tinted neutral and a gradient's interpolation space are project choices, not findings. A broken role mapping, a failing pair and an out-of-gamut step are findings. Perceived lightness throughout means OKLCH `L`, from `0` to `1`.
- 
 -Whether a pair is required to pass belongs to `better-accessibility`. Surfaces, shadows and icon color belong to `better-ui`.
 +Whether a pair is required to pass belongs to [Accessibility](../accessibility/index.md). Surfaces, shadows and icon color belong to [UI Polish](../ui/index.md).
  
- ## Match the project's color system
+ ## Measured, not estimated
  
-@@ -39,7 +42,7 @@ A ramp holds one hue end to end, peaks in vividness mid-ramp and steps more fine
+@@ -41,7 +44,7 @@ A ramp holds one hue end to end, peaks in vividness mid-ramp and steps more fine
  
  ## One color, one meaning
  

@@ -1,8 +1,17 @@
 diff --git a/source.md b/source.md
-index e184315..55044f7 100644
+index 8b21940..5f1cda6 100644
 --- a/source.md
 +++ b/source.md
-@@ -44,4 +44,4 @@ Reduced motion targets vestibular triggers, not feedback.
+@@ -4,7 +4,7 @@
+ 
+ ## prefers-reduced-motion
+ 
+-Wrap animations in `@media (prefers-reduced-motion: no-preference)`, so users who asked for reduced motion get the static version without an override per animation. The fallback recipe is `better-motion`'s.
++Wrap animations in `@media (prefers-reduced-motion: no-preference)`, so users who asked for reduced motion get the static version without an override per animation. The fallback recipe is Atlas Motion's.
+ 
+ ### What to gate vs keep
+ 
+@@ -29,4 +29,4 @@ Slide, scale and zoom transitions and smooth scrolling run only without the pref
  
  The 320px of 1.4.10 is a 1280px viewport at 400% zoom. Genuinely 2D content is the exception: tables, maps and code blocks scroll inside their own container.
  

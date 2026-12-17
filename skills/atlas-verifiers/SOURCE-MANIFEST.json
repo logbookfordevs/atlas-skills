@@ -35,7 +35,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/create-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -71,7 +71,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Bound generator writes to the project verifier directory, report product startup failures instead of repairing them, distinguish unmet prerequisites from verified regressions, record the user's chosen sign-in access, and route maintenance to the bundled method. Preserve self-proof, cleanup and the complete feature-map examples.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -85,7 +85,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "1f0f9c3bac03c4297f6fc8f7644fa412eda57085",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/maintain-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -99,7 +99,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Use host-bounded source readers with a sequential fallback, keep one live driver, make changed mean proven local corrections rather than publication, and resolve creation through the bundled method. Preserve all-feature source/live coverage and product-code read-only scope.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-15",
+      "adoptedAt": "2026-12-16",
       "rulings": [
         "verify-method-authority",
         "verify-project-verifier-bridge"
@@ -113,7 +113,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/create-formal-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -127,7 +127,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Resolve Property Check maintenance through its bundled method. Keep Statechart an independently installed conditional dependency for TLA+ results and generated verifier instructions; report missing availability before dependent work. Update bundled reference links for ordinary Markdown filenames.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-create-formal-verification-skill.patch",
       "patchSha256": "c46811041740cc1618953048d5b43437d05e7126581e30e9b03d7cb272959369"
@@ -138,7 +138,7 @@
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
-        "commit": "25abb38559ddbabec563646224d09eff9a250eca",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "path": "skills/maintain-formal-verification-skill/SKILL.md",
         "licensePath": "LICENSE",
         "trackingRef": "main"
@@ -152,7 +152,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "adaptation": "Resolve lifecycle and Statechart calls through bundled methods, including reusable generated instructions, without requiring standalone upstream installations. Update bundled reference links for ordinary Markdown filenames.",
       "licenseSpdx": "MIT",
-      "adoptedAt": "2026-10-30",
+      "adoptedAt": "2026-12-16",
       "rulings": [],
       "patch": "sources/patches/pstack-maintain-formal-verification-skill.patch",
       "patchSha256": "51ef28c8b43f4b15e49dc9bc3578e0f799e4e1d84f6b5678b2dc33dc2ce9dc3b"

@@ -1,5 +1,5 @@
 diff --git a/source.md b/source.md
-index c40dacd..35725c6 100644
+index a869582..50784c9 100644
 --- a/source.md
 +++ b/source.md
 @@ -6,9 +6,9 @@ disable-model-invocation: true
@@ -18,7 +18,7 @@ index c40dacd..35725c6 100644
  - Several rules match and you need the one that won.
  - The answer depends on motion.
  
--The `chrome-devtools-mcp` server is the easiest browser to add. Its `evaluate_script` takes a function, so every recipe in this skill is written as `() => { ... }`. Pass the same function to Playwright's `page.evaluate`, or call it in the console. The server also has `resize_page` and `take_screenshot` for another width, `list_network_requests` for what is served and `performance_start_trace` for a stutter.
+-With `chrome-devtools-mcp`, pass each recipe to `evaluate_script`, which takes a function, so every recipe here is written as `() => { ... }`. Pass the same function to Playwright's `page.evaluate`, or call it in the console. The server also has `resize_page` and `take_screenshot` for another width, `list_network_requests` for what is served and `performance_start_trace` for a stutter.
 +Use the host’s available browser and its documented capabilities. The JavaScript recipes are functions returning evidence; adapt them only where script execution is supported. Use the fetch or screenshot method when the browser cannot expose the required evidence, and report the limit.
  
  Never kill a browser you did not start. A `pkill` pattern matching `chrome` takes down the MCP's own browser and every session attached to it, so quit the process you launched by its pid.
