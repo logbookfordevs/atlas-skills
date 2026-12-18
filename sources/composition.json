@@ -2316,7 +2316,7 @@
       "method": "utility-skills/writing-for-humans/references/technical/technical-writing.md",
       "carriedPath": "references/technical/technical-writing.md",
       "patch": "sources/patches/pstack-technical-writing.patch",
-      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Di\u00e1taxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
+      "adaptation": "Load conditionally for technical documentation under Writing for Humans. Apply Diátaxis per document or bounded section; keep evidence qualifications in reference; use the bundled Unslop catalog without a second pass; drop PR/commit scope; format code to repository conventions.",
       "consumers": [
         "writing-for-humans"
       ],
@@ -3737,7 +3737,7 @@
       "adoptedAt": "2026-10-26",
       "method": "creative-skills/atlas-figures/references/teardown/teardown.md",
       "carriedPath": "references/teardown/teardown.md",
-      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft\u2019s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
+      "adaptation": "Resolve upstream sibling design-domain skills through the corresponding references in installed Atlas Craft. Load domains conditionally without activating Craft’s broader workflow. Drawing procedure, assets and supporting files remain verbatim. Upstream removed the skill on 2026-11-12 (jakubkrehel/skills 37744ed); tracking is frozen at the last pin.",
       "supportingFiles": [
         {
           "relativePath": "agents/openai.yaml",
@@ -4110,7 +4110,7 @@
     },
     {
       "id": "pstack-ketchup",
-      "owner": "atlas-explain",
+      "owner": "catch-up",
       "classification": "patched",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
@@ -4123,11 +4123,11 @@
       "sourceSha256": "94d04bd4f4dd5d77229f2a349796b1863143edac7551a6c2068e1d80f73228b9",
       "license": "sources/upstream/pstack-ketchup/LICENSE",
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-      "method": "skills/atlas-explain/references/catch-up/ketchup.md",
-      "carriedPath": "references/catch-up/ketchup.md",
+      "method": "utility-skills/catch-up/references/ketchup.md",
+      "carriedPath": "references/ketchup.md",
       "adaptation": "Resolve Bro voice through a bundled reference and anchor the catch-up window to the current request rather than slash-command spelling.",
       "consumers": [
-        "atlas-explain"
+        "catch-up"
       ],
       "supportingFiles": [
         {
@@ -4139,12 +4139,14 @@
       ],
       "licenseSpdx": "MIT",
       "adoptedAt": "2026-12-16",
-      "rulings": [],
+      "rulings": [
+        "catch-up-composition"
+      ],
       "patch": "sources/patches/pstack-ketchup.patch"
     },
     {
       "id": "pstack-bro",
-      "owner": "atlas-explain",
+      "owner": "catch-up",
       "classification": "verbatim",
       "upstream": {
         "repository": "https://github.com/backnotprop/pstack",
@@ -4158,10 +4160,10 @@
       "license": "sources/upstream/pstack-bro/LICENSE",
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "method": "sources/upstream/pstack-bro/source.md",
-      "carriedPath": "references/bro/bro.md",
+      "carriedPath": "references/bro.md",
       "adaptation": "Unchanged Pstack Bro reference, consumed only for its voice by Catch Up.",
       "consumers": [
-        "atlas-explain"
+        "catch-up"
       ],
       "supportingFiles": [
         {
@@ -4345,6 +4347,35 @@
       ]
     },
     {
+      "id": "tstack-catch-up",
+      "owner": "catch-up",
+      "classification": "patched",
+      "upstream": {
+        "repository": "https://github.com/t3dotgg/tstack",
+        "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+        "path": "skills/catch-up/SKILL.md",
+        "licensePath": "LICENSE",
+        "trackingRef": "main"
+      },
+      "snapshot": "sources/upstream/tstack-catch-up/source.md",
+      "sourceSha256": "da480666b63dcb371ba14f9d0c170797e842f0d40488ea2aebaf54cf742be4c7",
+      "license": "sources/upstream/tstack-catch-up/LICENSE",
+      "licenseSha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
+      "method": "utility-skills/catch-up/references/still-needed.md",
+      "carriedPath": "references/still-needed.md",
+      "patch": "sources/patches/tstack-catch-up.patch",
+      "adaptation": "Keep the still-needed check, the drop-versus-continue verdict, the conceptual-conflict check and the one-sentence orientation for an old thread. Replace closing, teammate comments, rebasing, force-pushing, resource cleanup and thread settling with read-only action items; Ketchup owns the reply.",
+      "consumers": [
+        "catch-up"
+      ],
+      "supportingFiles": [],
+      "licenseSpdx": "MIT",
+      "adoptedAt": "2026-12-17",
+      "rulings": [
+        "catch-up-composition"
+      ]
+    },
+    {
       "id": "doubt-driven-development",
       "owner": "challenge",
       "classification": "patched",
@@ -4396,7 +4427,7 @@
       "adoptedAt": "2026-11-09",
       "method": "sources/upstream/minicharts/source.md",
       "carriedPath": "references/minicharts/minicharts.md",
-      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu\u2019s license, attribution and NOTICE.md; updates require manual download review.",
+      "adaptation": "Carry the original method, engine, examples, scripts and runtime references verbatim. Update only the README entry-filename pointer for the bundled ordinary Markdown method. Preserve April Zhu’s license, attribution and NOTICE.md; updates require manual download review.",
       "supportingFiles": [
         {
           "relativePath": "NOTICE.md",
@@ -5722,6 +5753,19 @@
       "directory": "utility-skills/snap-out-of-it"
     },
     {
+      "id": "catch-up",
+      "entry": "utility-skills/catch-up/SKILL.md",
+      "agent": "utility-skills/catch-up/agents/openai.yaml",
+      "methods": [
+        "pstack-ketchup",
+        "pstack-bro",
+        "tstack-catch-up"
+      ],
+      "authoredReferences": [],
+      "dependencies": [],
+      "directory": "utility-skills/catch-up"
+    },
+    {
       "id": "atlas-to-spec",
       "entry": "skills/atlas-to-spec/SKILL.md",
       "agent": "skills/atlas-to-spec/agents/openai.yaml",
@@ -5849,7 +5893,7 @@
           "id": "atlas-review",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For the complete change\u2019s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
+          "condition": "For the complete change’s final review unless the user explicitly skips it; reuse adequate same-checkpoint evidence."
         },
         {
           "id": "atlas-verify",
@@ -5908,9 +5952,7 @@
         "pstack-why",
         "pstack-teach",
         "pstack-unslop",
-        "explain-interface",
-        "pstack-ketchup",
-        "pstack-bro"
+        "explain-interface"
       ],
       "dependencies": []
     },
@@ -5983,7 +6025,7 @@
           "id": "atlas-figures",
           "relationship": "behavioral",
           "required": false,
-          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures\u2019 menu and user-owned treatment selection."
+          "condition": "When a figure or technical illustration needs a visual treatment; preserve Figures’ menu and user-owned treatment selection."
         },
         {
           "id": "atlas-review",
@@ -6112,7 +6154,7 @@
           "id": "team-up",
           "relationship": "behavioral",
           "required": true,
-          "condition": "For Arena Phase A steps 3\u20134, Phase B and Phase F, using Challenge\u2019s review brief, scope-based reviewer count and evidence rules."
+          "condition": "For Arena Phase A steps 3–4, Phase B and Phase F, using Challenge’s review brief, scope-based reviewer count and evidence rules."
         }
       ]
     },
@@ -6344,10 +6386,9 @@
         "pstack-how",
         "pstack-why",
         "pstack-teach",
-        "explain-interface",
-        "pstack-ketchup"
+        "explain-interface"
       ],
-      "decision": "Select and combine methods from the request and conversation. Ask only when ambiguity materially changes the investigation or deliverable; offer options with a recommendation when the user asks to explore them. Teach supplies conversational pacing and coordinates How and Why. Catch Up is selected for requests about recent chat work and pending decisions. Reuse evidence across methods and adapt to follow-up questions."
+      "decision": "Select and combine methods from the request and conversation. Ask only when ambiguity materially changes the investigation or deliverable; offer options with a recommendation when the user asks to explore them. Teach supplies conversational pacing and coordinates How and Why. Reuse evidence across methods and adapt to follow-up questions."
     },
     {
       "id": "explain-evidence-editing",
@@ -6520,6 +6561,16 @@
         "doubt-driven-development"
       ],
       "decision": "Interrogate owns independent challenge and verification; Council broadens subjects and retains supported objections and unknowns; Doubt discipline owns context extraction, reconciliation and a three-cycle stop bound. Team Up supplies selected Arena phases and available model selection. Reviewer count follows scope. Review is advisory, not authorization for fixes or publication."
+    },
+    {
+      "id": "catch-up-composition",
+      "owner": "catch-up",
+      "document": "utility-skills/catch-up/SKILL.md",
+      "sources": [
+        "pstack-ketchup",
+        "tstack-catch-up"
+      ],
+      "decision": "Ketchup owns the reply, its voice and its action items. Still Needed runs first for an older or possibly overtaken thread; its verdict leads the reply and its orientation sentence replaces the assumption that the user remembers their last message. Catch Up stays read-only: upstream closing, commenting, rebasing, pushing, cleanup and settling become action items with a pick."
     },
     {
       "id": "html-ui-design-artifact",

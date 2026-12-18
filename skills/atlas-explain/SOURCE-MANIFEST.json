@@ -16,11 +16,7 @@
     "references/interface/find-the-effect.md",
     "references/interface/from-an-image.md",
     "references/interface/no-browser.md",
-    "references/interface/read-the-system.md",
-    "references/catch-up/ketchup.md",
-    "licenses/pstack-ketchup.txt",
-    "references/bro/bro.md",
-    "licenses/pstack-bro.txt"
+    "references/interface/read-the-system.md"
   ],
   "authoredInputs": [
     "skills/atlas-explain/SKILL.md",
@@ -199,54 +195,6 @@
       ],
       "patch": "sources/patches/explain-interface.patch",
       "patchSha256": "646401eb64a820b470bb546b83f8372dd8c1db16814ed8ff75b2e61099703f69"
-    },
-    {
-      "id": "pstack-ketchup",
-      "owner": "atlas-explain",
-      "classification": "patched",
-      "upstream": {
-        "repository": "https://github.com/backnotprop/pstack",
-        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
-        "path": "skills/ketchup/SKILL.md",
-        "licensePath": "LICENSE",
-        "trackingRef": "main"
-      },
-      "supportingFiles": [],
-      "notices": [],
-      "sourceSha256": "94d04bd4f4dd5d77229f2a349796b1863143edac7551a6c2068e1d80f73228b9",
-      "carriedPath": "references/catch-up/ketchup.md",
-      "carriedSha256": "96c44a877ce57e6874ea3bd8550eee5776a2351d21e1620a6bbc82a23bd114d3",
-      "licensePath": "licenses/pstack-ketchup.txt",
-      "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-      "adaptation": "Resolve Bro voice through a bundled reference and anchor the catch-up window to the current request rather than slash-command spelling.",
-      "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-16",
-      "rulings": [],
-      "patch": "sources/patches/pstack-ketchup.patch",
-      "patchSha256": "b061e80b70688167b3bdd5b4c81e9f6fec116ba824fb776d315be52c936c0e9d"
-    },
-    {
-      "id": "pstack-bro",
-      "owner": "atlas-explain",
-      "classification": "verbatim",
-      "upstream": {
-        "repository": "https://github.com/backnotprop/pstack",
-        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
-        "path": "skills/bro/SKILL.md",
-        "licensePath": "LICENSE",
-        "trackingRef": "main"
-      },
-      "supportingFiles": [],
-      "notices": [],
-      "sourceSha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
-      "carriedPath": "references/bro/bro.md",
-      "carriedSha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
-      "licensePath": "licenses/pstack-bro.txt",
-      "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-      "adaptation": "Unchanged Pstack Bro reference, consumed only for its voice by Catch Up.",
-      "licenseSpdx": "MIT",
-      "adoptedAt": "2026-12-16",
-      "rulings": []
     }
   ],
   "rulings": [
@@ -259,10 +207,9 @@
         "pstack-how",
         "pstack-why",
         "pstack-teach",
-        "explain-interface",
-        "pstack-ketchup"
+        "explain-interface"
       ],
-      "decision": "Select and combine methods from the request and conversation. Ask only when ambiguity materially changes the investigation or deliverable; offer options with a recommendation when the user asks to explore them. Teach supplies conversational pacing and coordinates How and Why. Catch Up is selected for requests about recent chat work and pending decisions. Reuse evidence across methods and adapt to follow-up questions."
+      "decision": "Select and combine methods from the request and conversation. Ask only when ambiguity materially changes the investigation or deliverable; offer options with a recommendation when the user asks to explore them. Teach supplies conversational pacing and coordinates How and Why. Reuse evidence across methods and adapt to follow-up questions."
     },
     {
       "id": "explain-evidence-editing",
@@ -299,8 +246,8 @@
     }
   ],
   "files": {
-    "SKILL.md": "c7f5902940ff5e7e303d29373b03b2d2ea324a0855c490a2234a1d952442a7f6",
-    "agents/openai.yaml": "1913a5c562840fa920f320cd31043b5ccc415d19302a63a6cc583689f25eaf27",
+    "SKILL.md": "8c20f3582a011073f2da482289c013a52f5ae6948a105f7dc9410c134f9361c4",
+    "agents/openai.yaml": "1e5cc5332f0cb7efc1e5ea4e9f75a497b1a0145b913ab9fa05b56c28b364fa5a",
     "references/how/how.md": "b911c4eac292e458e6685e445562c3aed98155b2be80b43d6d1ed1aa2b13c154",
     "licenses/pstack-how.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
     "references/why/why.md": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
@@ -314,10 +261,6 @@
     "references/interface/find-the-effect.md": "2b2de3bc84c160e241eb205fdafad80c1f473116d24900bb117bec46ed9ebb48",
     "references/interface/from-an-image.md": "2422771224f6914baf1d777268f95b31e51ea70eddf4c596be121e2795343af6",
     "references/interface/no-browser.md": "8d48861e81ff1c1634a9d0f0ffa5108aef78087b32e3f60a16edd46d864e2b17",
-    "references/interface/read-the-system.md": "c949382e90c6f88b7f14d3f01aa38dd2727cf7d1e61b76bdea0d350f08ee72c5",
-    "references/catch-up/ketchup.md": "96c44a877ce57e6874ea3bd8550eee5776a2351d21e1620a6bbc82a23bd114d3",
-    "licenses/pstack-ketchup.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "references/bro/bro.md": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
-    "licenses/pstack-bro.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e"
+    "references/interface/read-the-system.md": "c949382e90c6f88b7f14d3f01aa38dd2727cf7d1e61b76bdea0d350f08ee72c5"
   }
 }

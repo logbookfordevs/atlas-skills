@@ -1,0 +1,6 @@
+interface:
+  display_name: "Catch Up"
+  short_description: "Catch up on this chat's work and the calls waiting on you."
+  default_prompt: "Use $catch-up. What changed while I was away, and what needs my decision?"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "workflow": "catch-up",
+  "generated": true,
+  "managedFiles": [
+    "references/ketchup.md",
+    "licenses/pstack-ketchup.txt",
+    "references/bro.md",
+    "licenses/pstack-bro.txt",
+    "references/still-needed.md",
+    "licenses/tstack-catch-up.txt"
+  ],
+  "authoredInputs": [
+    "utility-skills/catch-up/SKILL.md",
+    "utility-skills/catch-up/agents/openai.yaml"
+  ],
+  "authoredReferences": [],
+  "dependencies": [],
+  "sources": [
+    {
+      "id": "pstack-ketchup",
+      "owner": "catch-up",
+      "classification": "patched",
+      "upstream": {
+        "repository": "https://github.com/backnotprop/pstack",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
+        "path": "skills/ketchup/SKILL.md",
+        "licensePath": "LICENSE",
+        "trackingRef": "main"
+      },
+      "supportingFiles": [],
+      "notices": [],
+      "sourceSha256": "94d04bd4f4dd5d77229f2a349796b1863143edac7551a6c2068e1d80f73228b9",
+      "carriedPath": "references/ketchup.md",
+      "carriedSha256": "ef020ddf26425eff3bbd816dfa78181ed6b43badc511ee69bb5b3a4feb480bcc",
+      "licensePath": "licenses/pstack-ketchup.txt",
+      "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+      "adaptation": "Resolve Bro voice through a bundled reference and anchor the catch-up window to the current request rather than slash-command spelling.",
+      "licenseSpdx": "MIT",
+      "adoptedAt": "2026-12-16",
+      "rulings": [
+        "catch-up-composition"
+      ],
+      "patch": "sources/patches/pstack-ketchup.patch",
+      "patchSha256": "2c2869d8428b2e68a4b44f9ed7e9785fd4b19afb4327829d1e9ef3b49d30e11c"
+    },
+    {
+      "id": "pstack-bro",
+      "owner": "catch-up",
+      "classification": "verbatim",
+      "upstream": {
+        "repository": "https://github.com/backnotprop/pstack",
+        "commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
+        "path": "skills/bro/SKILL.md",
+        "licensePath": "LICENSE",
+        "trackingRef": "main"
+      },
+      "supportingFiles": [],
+      "notices": [],
+      "sourceSha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+      "carriedPath": "references/bro.md",
+      "carriedSha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+      "licensePath": "licenses/pstack-bro.txt",
+      "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+      "adaptation": "Unchanged Pstack Bro reference, consumed only for its voice by Catch Up.",
+      "licenseSpdx": "MIT",
+      "adoptedAt": "2026-12-16",
+      "rulings": []
+    },
+    {
+      "id": "tstack-catch-up",
+      "owner": "catch-up",
+      "classification": "patched",
+      "upstream": {
+        "repository": "https://github.com/t3dotgg/tstack",
+        "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+        "path": "skills/catch-up/SKILL.md",
+        "licensePath": "LICENSE",
+        "trackingRef": "main"
+      },
+      "supportingFiles": [],
+      "notices": [],
+      "sourceSha256": "da480666b63dcb371ba14f9d0c170797e842f0d40488ea2aebaf54cf742be4c7",
+      "carriedPath": "references/still-needed.md",
+      "carriedSha256": "a06eac3526ed5230c56416f8e6310a275eb1522e348f7489db3b1d7e51480283",
+      "licensePath": "licenses/tstack-catch-up.txt",
+      "licenseSha256": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851",
+      "adaptation": "Keep the still-needed check, the drop-versus-continue verdict, the conceptual-conflict check and the one-sentence orientation for an old thread. Replace closing, teammate comments, rebasing, force-pushing, resource cleanup and thread settling with read-only action items; Ketchup owns the reply.",
+      "licenseSpdx": "MIT",
+      "adoptedAt": "2026-12-17",
+      "rulings": [
+        "catch-up-composition"
+      ],
+      "patch": "sources/patches/tstack-catch-up.patch",
+      "patchSha256": "6a9d9a97dec578cadd1d6934d9d8e4a08ddf0750aca22768e8c5b868f4b88cde"
+    }
+  ],
+  "rulings": [
+    {
+      "id": "catch-up-composition",
+      "owner": "catch-up",
+      "document": "utility-skills/catch-up/SKILL.md",
+      "sources": [
+        "pstack-ketchup",
+        "tstack-catch-up"
+      ],
+      "decision": "Ketchup owns the reply, its voice and its action items. Still Needed runs first for an older or possibly overtaken thread; its verdict leads the reply and its orientation sentence replaces the assumption that the user remembers their last message. Catch Up stays read-only: upstream closing, commenting, rebasing, pushing, cleanup and settling become action items with a pick."
+    }
+  ],
+  "files": {
+    "SKILL.md": "1bdb43cab128ded2cee825bbdeb5235d2984b140c989b258fa11ab67e5d339bb",
+    "agents/openai.yaml": "ab572d8ce86bb6f5dcdb15a3cc2c1e9124cbfc6ce17ce58c2fa07fb14c1710ac",
+    "references/ketchup.md": "ef020ddf26425eff3bbd816dfa78181ed6b43badc511ee69bb5b3a4feb480bcc",
+    "licenses/pstack-ketchup.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "references/bro.md": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+    "licenses/pstack-bro.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "references/still-needed.md": "a06eac3526ed5230c56416f8e6310a275eb1522e348f7489db3b1d7e51480283",
+    "licenses/tstack-catch-up.txt": "8095f9a9f97d074131f6a2ce09b952d12c18b36f09f4e5df0517c4e64e82c851"
+  }
+}
