@@ -181,6 +181,7 @@ it.each([
   { id: 'ticket-graph', name: 'Ticket Graph', directory: 'utility-skills' },
   { id: 'delete-comment', name: 'Delete Comment', directory: 'utility-skills' },
   { id: 'snap-out-of-it', name: 'Snap Out of It', directory: 'utility-skills' },
+  { id: 'catch-up', name: 'Catch Up', directory: 'utility-skills' },
   { id: 'challenge', name: 'Challenge', directory: 'utility-skills' },
   { id: 'showdown', name: 'Showdown', directory: 'utility-skills' },
 ])('links $name to its actual source and receipt directory', async ({ id, name, directory }) => {

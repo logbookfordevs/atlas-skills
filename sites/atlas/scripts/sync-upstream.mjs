@@ -55,6 +55,7 @@ const titles = {
   "pstack-arena": "Arena",
   "pstack-interrogate": "Interrogate",
   "tstack-council": "Council",
+  "tstack-catch-up": "Catch Up",
   "doubt-driven-development": "Doubt-Driven Development",
   "pstack-principle-boundary-discipline": "Boundary Discipline",
   "pstack-principle-exhaust-the-design-space": "Exhaust The Design Space",

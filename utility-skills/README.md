@@ -11,6 +11,7 @@ Optional authored skills and source compositions for use beyond Atlas’s core w
 | [Ticket Graph](ticket-graph/SKILL.md) | Implement dependency-linked tickets in parallel on one integration branch, through review and CI to a PR ready to merge | Manual |
 | [Delete Comment](delete-comment/SKILL.md) | Classify every code comment, delete or move each one, and ratchet a lint ban on new comments | Manual |
 | [Snap Out of It](snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call for overthinking or overengineering | Manual |
+| [Catch Up](catch-up/SKILL.md) | Catch up on a chat’s work and the calls waiting on you; on an old thread, check whether the work is still needed | Automatic |
 | [Writing for Humans](writing-for-humans/SKILL.md) | Write, revise or critique prose for meaning, voice and reader experience | Manual |
 | [Skill Source Composition](skill-source-composition/SKILL.md) | Carry, adapt and combine upstream material with provenance, integrity checks and reviewed updates | Manual |
 
@@ -41,3 +42,5 @@ Registered utility compositions use the same builder, source watcher and reviewe
 Crew follows the publicly documented design of [Google Antigravity's `/swarm`](https://antigravity.google/docs/swarm): a coordinator, named workers, a shared board and standing verifiers. Antigravity's implementation is closed source; Crew is written from the documentation, with members as separately steerable chats. Team Up's Swarm remains the one-round fan-out that returns a report.
 
 Ticket Graph carries a patched [Matt Pocock Implement Spec](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) with its pinned original, MIT license, replayable patch and source receipt. It replaces Matt's tracker setup, `tdd` and `code-review` with local or tracker tickets, Engineering Principles and Atlas Review, and runs its own PR and CI delivery. Use it for a ticket graph you hand off; use Crew for work you steer as it goes, and Implement for one task.
+
+Catch Up carries patched [Pstack Ketchup](https://github.com/backnotprop/pstack/tree/main/skills/ketchup) with its bundled [Bro](https://github.com/backnotprop/pstack/tree/main/skills/bro) voice, and a patched [Theo Browne’s Catch Up](https://github.com/t3dotgg/tstack/tree/main/skills/catch-up) for checking whether an old thread’s work is still needed. Each retains its pinned original, MIT license and source receipt. Unlike the tstack original, it stays read-only: closing, rebasing, pushing and cleanup come back as calls for you to make. It previously lived in Atlas Explain.

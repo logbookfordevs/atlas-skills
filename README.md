@@ -20,7 +20,7 @@ Install the packages below, or import the Logbook Atlas Core to include the reco
 | [HTML UI](skills/html-ui/SKILL.md) | Artifact, Wireframe and polished Model modes, with bundled Design Artifact direction |
 | [Atlas Grill](skills/atlas-grill/SKILL.md) | Grilling by default; Domain Modeling and documentation on explicit request |
 | [Atlas Wayfinder](skills/atlas-wayfinder/SKILL.md) | Manually invoked decision maps with shared Grilling and Domain Modeling methods |
-| [Atlas Explain](skills/atlas-explain/SKILL.md) | Selects and combines How, Why, conversational Teach, Interface and Catch Up; creates visual HTML explanations when requested |
+| [Atlas Explain](skills/atlas-explain/SKILL.md) | Selects and combines How, Why, conversational Teach and Interface; creates visual HTML explanations when requested |
 | [Atlas To Spec](skills/atlas-to-spec/SKILL.md) | Separate maintained adaptation of Matt Pocock's To Spec |
 | [Atlas To Tickets](skills/atlas-to-tickets/SKILL.md) | Separate maintained adaptation with local ticket templates |
 | [Engineering Principles](skills/engineering-principles/SKILL.md) | Architect, TDD and Source-Driven implementation methods, selected independently or together |
@@ -91,6 +91,7 @@ Optional tools live in [`utility-skills/`](utility-skills/README.md), install in
 | [Ticket Graph](utility-skills/ticket-graph/SKILL.md) | Implement dependency-linked tickets in parallel on one integration branch, through review and CI to a PR ready to merge; adapts Matt Pocock's Implement Spec |
 | [Delete Comment](utility-skills/delete-comment/SKILL.md) | Sweep code comments into deletions, fix-the-hack issues and ADRs, then ratchet a lint ban on new ones |
 | [Snap Out of It](utility-skills/snap-out-of-it/SKILL.md) | A candid second opinion and friendly wake-up call when overthinking or overengineering |
+| [Catch Up](utility-skills/catch-up/SKILL.md) | Catch up on a chat’s work and the calls waiting on you; on an old thread, check whether the work is still needed |
 | [Writing for Humans](utility-skills/writing-for-humans/SKILL.md) | Author voice, reader experience, technical documentation and shared Unslop guidance |
 | [Skill Source Composition](utility-skills/skill-source-composition/SKILL.md) | Apply provenance, patched-source contracts and reviewed upstream updates in another project |
 
