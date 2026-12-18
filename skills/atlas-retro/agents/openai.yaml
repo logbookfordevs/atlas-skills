@@ -3,4 +3,4 @@ interface:
   short_description: "Diagnose session friction or enforce recurring-mistake prevention."
   default_prompt: "Use $atlas-retro to diagnose this session and propose improvements."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

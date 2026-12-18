@@ -1,7 +1,7 @@
 ---
 name: atlas-retro
-description: "Review a coding session and improve future agent runs: Diagnose proposes environment improvements; Enforce implements explicitly requested prevention of recurring mistakes."
-disable-model-invocation: true
+description: "Use after a session, including environment or project setup, shows bottlenecks, heavy token or tool use, or repeated errors; or when the user wants to prevent a recurrence or make the next run faster."
+disable-model-invocation: false
 ---
 
 # Atlas Retro
