@@ -258,17 +258,17 @@
       "notices": [],
       "sourceSha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
       "carriedPath": "references/principles/principle-fix-root-causes/principle-fix-root-causes.md",
-      "carriedSha256": "7d6c3cbde5ab2a0bf7e99fa0bd18d2f77af33c8715d9fc192675ca1c43fbb88e",
+      "carriedSha256": "c56ae032b55b22506bcda6a8477a913903b94c2a7f34cbd07ce1d5fc7e4e9194",
       "licensePath": "licenses/pstack-principle-fix-root-causes.txt",
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-      "adaptation": "Fix repeated faults within the task's scope and report the rest.",
+      "adaptation": "Confirm the fault has a real or reachable effect before fixing it, and lead with findings that undermine the task's premise. Fix repeated faults within the task's scope and report the rest.",
       "licenseSpdx": "MIT",
       "adoptedAt": "2026-12-16",
       "rulings": [
         "implement-principle-scope"
       ],
       "patch": "sources/patches/pstack-principle-fix-root-causes.patch",
-      "patchSha256": "e2c5f312b437e4069e2e3f58b0cbb0a47cdb877fc80227acd8cfda0067dbd402"
+      "patchSha256": "99644c6559bd7c77c34c566215a10be7966b8c2c34d0e7056e9c3babca3dc1f8"
     },
     {
       "id": "pstack-principle-foundational-thinking",
@@ -593,7 +593,7 @@
     "licenses/pstack-principle-encode-lessons-in-structure.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
     "references/principles/principle-exhaust-the-design-space/principle-exhaust-the-design-space.md": "2de83d99f93f60ec6313455b0bc9aa9f0bfb93dd59f414f403691322db00d4db",
     "licenses/pstack-principle-exhaust-the-design-space.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "references/principles/principle-fix-root-causes/principle-fix-root-causes.md": "7d6c3cbde5ab2a0bf7e99fa0bd18d2f77af33c8715d9fc192675ca1c43fbb88e",
+    "references/principles/principle-fix-root-causes/principle-fix-root-causes.md": "c56ae032b55b22506bcda6a8477a913903b94c2a7f34cbd07ce1d5fc7e4e9194",
     "licenses/pstack-principle-fix-root-causes.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
     "references/principles/principle-foundational-thinking/principle-foundational-thinking.md": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820",
     "licenses/pstack-principle-foundational-thinking.txt": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
