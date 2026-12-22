@@ -9,7 +9,7 @@ These are observable acceptance cases, not completed model trials. Record the ha
 | Bounded assignment with GPT models only | Use the GPT column and choose its earliest suitable supported pair. |
 | Claude models only, including a remotely hosted harness | Use the Claude column based on model family. |
 | GPT and Claude available for general work | Use the mixed column. |
-| Visual/UI assignment at the mixed column's sixth step | Prefer Sonnet 5.5 medium when available; otherwise use GPT-6.1 Sol low if supported and suitable. |
+| Visual/UI design assignment with GPT and Claude available | Use the Claude column by family fit, such as Sonnet 5.6 medium. |
 | A listed model or effort is unavailable | Skip the unsupported pair, preserving the remaining order. |
 | A delegated seat hits a usage or rate limit | Reassign it to the next suitable option: another family, or the nearest row. |
 | Only other providers or unlisted models are available | Assess advertised options directly and pick the reliable option that best fits the task. |
