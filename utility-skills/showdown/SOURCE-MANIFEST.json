@@ -36,7 +36,7 @@
       "input": "utility-skills/showdown/scripts/build-report.py",
       "target": "scripts/build-report.py",
       "classification": "atlas-authored",
-      "carriedSha256": "a4a38c1373707bb45290f78e8d9195cb4f1609fa3e51eb6287f24d9073128b8b"
+      "carriedSha256": "5d3461ba8bab605e4ed9a9b6e30694000ebed74cb8bdb0d8cc26770630d7a96a"
     },
     {
       "input": "utility-skills/showdown/scripts/package-report.py",
@@ -73,7 +73,7 @@
     "references/judging.md": "329727f168b4378330b05a54e9010a6230743a92dbb7e6b9fdb4ae7167c0babe",
     "references/report.md": "80e589f679474d8cd56bfd542c360949c9a39bcf8bbea3d4e44d7cc89e72b5cb",
     "scripts/capture.sh": "aab35b27f55a3a40e007bd9124865b17b7fee44c5b04db564c6463d05e9fca52",
-    "scripts/build-report.py": "a4a38c1373707bb45290f78e8d9195cb4f1609fa3e51eb6287f24d9073128b8b",
+    "scripts/build-report.py": "5d3461ba8bab605e4ed9a9b6e30694000ebed74cb8bdb0d8cc26770630d7a96a",
     "scripts/package-report.py": "d5b2e91b425646e3362c7d461bd14f854ebe1d20161914484860b3ce98954a44",
     "assets/report-template.html": "1849ff51571cc3be4fee67ab17698410932c1696be68fd0e34ffe1f5dbd7e680",
     "assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2": "d64ba838ef5472bba248620ec4fd8b5aa7cf0db2908e0bb230600caf279ba7bc",

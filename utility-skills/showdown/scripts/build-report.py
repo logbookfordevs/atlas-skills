@@ -355,8 +355,11 @@ DEFAULT_PIPELINE = [
 tally = [
     (f'<b class="{SIDE[c["id"]]}">{record[c["id"]][0]}</b>', f'rounds to {e(c["name"])}') for c in (P1, P2)
 ] + [(f"<b>{record[P1['id']][1]}</b>", "draws")]
-leader = max(ship, key=ship.get)
-tally.append((f'<b class="{SIDE[leader]}">{ship[leader]}/{ship_total}</b>', f"blind ship picks to {e(NAME[leader])}"))
+if ship[P1["id"]] == ship[P2["id"]]:
+    tally.append((f"<b>{ship[P1['id']]}–{ship[P2['id']]}</b>", "blind ship picks, tied"))
+else:
+    leader = max(ship, key=ship.get)
+    tally.append((f'<b class="{SIDE[leader]}">{ship[leader]}/{ship_total}</b>', f"blind ship picks to {e(NAME[leader])}"))
 tally_html = "".join(f"<div>{a}<span>{b}</span></div>" for a, b in tally)
 
 stage_shots = "".join(figure(s) for s in card.get("stageShots", []))
