@@ -1899,7 +1899,7 @@
       "licenseSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
       "method": "skills/engineering-principles/references/principles/principle-fix-root-causes/principle-fix-root-causes.md",
       "carriedPath": "references/principles/principle-fix-root-causes/principle-fix-root-causes.md",
-      "adaptation": "Fix repeated faults within the task's scope and report the rest.",
+      "adaptation": "Confirm the fault has a real or reachable effect before fixing it, and lead with findings that undermine the task's premise. Fix repeated faults within the task's scope and report the rest.",
       "consumers": [
         "engineering-principles"
       ],
