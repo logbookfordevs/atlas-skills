@@ -6182,6 +6182,10 @@
           "target": "scripts/build-report.py"
         },
         {
+          "input": "utility-skills/showdown/scripts/package-report.py",
+          "target": "scripts/package-report.py"
+        },
+        {
           "input": "utility-skills/showdown/assets/report-template.html",
           "target": "assets/report-template.html"
         }

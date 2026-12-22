@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Showdown reports open their evidence in the page: built pages at desktop or 390px, notes and verdicts as text, also when the report is opened by double-click. A new `package-report.py` prepares a report and its evidence as a Claude artifact, scrubbing local paths and the username, and the skill asks whether to deliver a local file or an artifact.
 - Move Catch Up out of Atlas Explain into the optional `catch-up` utility, which loads on its own when you ask to catch up. For an older thread it first checks whether the work is still needed, adapted read-only from Theo Browne’s tstack Catch Up: closing, rebasing and cleanup come back as calls for you.
 - Retire Tracking Implementation and Atlas Setup. Implement owns delivery through Atlas Review; skills from other authors are listed on the website under Recommended skills beyond Atlas, with AFK managing them alongside the Core. Remove the Show Me and Show Me Your Work sources that only Tracking used, and redirect the old Tracking reference to Implement.
 - Add a Start now prompt to the website overview: the agent asks where to install, installs the Atlas Core skills with Skills CLI, then explains what Atlas helps with.

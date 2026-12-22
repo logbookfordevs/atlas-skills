@@ -56,6 +56,6 @@ Done when every round has a combined result with a verified citation from every 
 
 ## 7. Report
 
-Write `showdown.json` and build the fighting-game report from the bundled template per [Report](references/report.md), then verify it in a browser.
+Write `showdown.json` and build the fighting-game report from the bundled template per [Report](references/report.md). Its evidence opens in a viewer inside the page. Verify it in a browser, then ask "local file or Claude artifact?" unless the user already said, and deliver it that way.
 
-Done when the report renders at desktop and 390px with zero axe violations, every evidence link resolves, and its numbers come from the verdict JSON rather than retyped prose.
+Done when the report renders at desktop and 390px with zero axe violations, built pages and text evidence open in the viewer, every evidence link resolves, its numbers come from the verdict JSON rather than retyped prose, and it is delivered where the user chose.

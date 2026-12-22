@@ -6,7 +6,9 @@ Usage: python3 build-report.py <showdown-dir> [out.html]
 Reads <showdown-dir>/showdown.json (card, prose and evidence choices), map.json,
 rulings.json and verdicts/verdict-<stage>-<judge>.json, as described in
 references/report.md. Scores, winners, damage, plant coverage and citations come
-from the JSON; screenshots and fonts are embedded as data URIs.
+from the JSON; screenshots and fonts are embedded as data URIs. Evidence links
+open in the page's viewer, with linked text embedded because browsers block
+file:// pages from reading their neighbours.
 """
 
 import base64
@@ -18,6 +20,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
 
 SKILL = pathlib.Path(__file__).resolve().parent.parent
 ROOT = pathlib.Path(sys.argv[1]).resolve()
@@ -47,12 +50,49 @@ def e(text):
     return html.escape(str(text), quote=True)
 
 
+PAGE_TYPES = {".html", ".htm"}
+IMAGE_TYPES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".svg"}
+TEXT_LIMIT = 1024 * 1024
+evidence_text = {}
+link_problems = {}
+
+
+def link(match):
+    """A real link, marked with how the viewer shows its target. Unmarked links just navigate."""
+    label, href = match.groups()
+    plain = f'<a href="{href}">{label}</a>'
+    target = html.unescape(href)
+    if re.match(r"#|//|[a-zA-Z][a-zA-Z0-9+.-]*:", target):
+        return plain
+    file_href = target.split("#")[0]
+    path = ROOT / urllib.parse.unquote(file_href.split("?")[0])
+    if not path.is_file():
+        link_problems[target] = "no such file in the showdown folder"
+        return plain
+    suffix = path.suffix.lower()
+    if suffix in PAGE_TYPES:
+        view = "page"
+    elif suffix in IMAGE_TYPES:
+        view = "image"
+    else:
+        try:
+            if path.stat().st_size > TEXT_LIMIT:
+                raise ValueError("over 1 MiB")
+            evidence_text[file_href] = path.read_text(encoding="utf-8")
+        except ValueError as problem:
+            reason = "not text" if isinstance(problem, UnicodeDecodeError) else str(problem)
+            link_problems[target] = f"{reason}, so it opens outside the viewer"
+            return plain
+        view = "text"
+    return f'<a href="{href}" data-view="{view}">{label}</a>'
+
+
 def md(text):
     """Escape, then allow `code`, **bold** and [text](href)."""
     out = e(text)
     out = re.sub(r"`([^`]+)`", r"<code>\1</code>", out)
     out = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", out)
-    out = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', out)
+    out = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, out)
     return out
 
 
@@ -418,11 +458,18 @@ fill = {
     "FONT_JB700": font("jetbrains-mono-latin-700-normal"),
     "BODY": body,
 }
-page = (SKILL / "assets/report-template.html").read_text()
-for k, v in fill.items():
-    page = page.replace("{{" + k + "}}", v)
-leftover = re.search(r"\{\{[A-Z0-9_]+\}\}", page)
-if leftover:
-    sys.exit(f"Unfilled placeholder {leftover.group(0)}")
-OUT.write_text(page)
+fill["EVIDENCE_TEXT"] = json.dumps(evidence_text, ensure_ascii=False).replace("<", "\\u003c")
+
+
+def placeholder(match):
+    if match.group(1) not in fill:
+        sys.exit(f"Unfilled placeholder {match.group(0)}")
+    return fill[match.group(1)]
+
+
+template = (SKILL / "assets/report-template.html").read_text(encoding="utf-8")
+page = re.sub(r"\{\{([A-Z0-9_]+)\}\}", placeholder, template)
+OUT.write_text(page, encoding="utf-8")
+for target, problem in link_problems.items():
+    print(f"warning: {target}: {problem}", file=sys.stderr)
 print(f"{OUT} · {len(page) // 1024} KB · health {P1['name']} {hp[P1['id']]:.1f} / {P2['name']} {hp[P2['id']]:.1f}")
