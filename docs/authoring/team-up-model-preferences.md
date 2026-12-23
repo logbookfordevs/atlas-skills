@@ -1,6 +1,6 @@
 # Team Up model preferences
 
-Maintain the runtime policy in `skills/team-up/references/selection.md` and the preference table in `skills/team-up/references/model-preferences.md`. Build packages after editing: the same authored inputs are bundled into Team Up, Engineering Principles and Snap Out of It. Keep dataset provenance and refresh methodology here rather than in runtime instructions.
+Maintain the runtime policy in `skills/team-up/references/selection.md` and the preference table in `skills/team-up/references/model-preferences.md`. Build packages after editing. Team Up owns both files; other packages reach them through a declared dependency on Team Up instead of carrying copies. Keep dataset provenance and refresh methodology here rather than in runtime instructions.
 
 ## Coding cost/intelligence baseline, 2026-12-22
 
@@ -14,7 +14,7 @@ Use each selected variant's `code` metrics, not its top-level general Intelligen
 
 - GPT column: recompute within the selected OpenAI models.
 - Claude column: recompute within the selected Anthropic models, including Sonnet.
-- Mixed column: compute across all the user's selected families. No Gemini, Fable or Muse variant survives in this snapshot.
+- Mixed order: compute across all the user's selected families. No Gemini, Fable or Muse variant survives in this snapshot.
 
 Family columns are conditional frontiers, not the same as the global frontier. Preserve the user's subject and review-independence preferences separately. Cost means benchmark USD per task, not subscription charges or observed repository-task cost. Runtime guidance reads row order as capability, since frontier order by cost is also order by intelligence; the user works on subscriptions and handles usage limits by failing over. A host's same-named effort setting is not proof of the benchmarked configuration. Skip unsupported settings rather than inventing aliases or effort mappings.
 
@@ -37,12 +37,18 @@ Several exclusions are near-ties without uncertainty estimates, not proof of a m
 
 ## Review floors
 
+On 2026-12-23 Leonardo set the Terra floor for behavior-tracing review to high; the runtime text had named Terra without an unambiguous effort.
+
 On 2026-12-22 the Claude floors moved to the current models. Every review seat starts at Sonnet 5.6 low, the lowest Claude row above Haiku. Behavior-tracing review starts at Sonnet 5.6 medium instead of Opus 5.5: it scores 49.76 against 43.98 for Opus 5.5 high. This is inferred from coding scores, not a review benchmark. The rationale below dates from 2026-12-08.
 
 Leonardo asked that the lowest tiers not hold review seats, after a Luna Standards pass in Stark 17. The earlier floor covered only behavior-tracing review, and Atlas Review's description of Standards as a rule-and-smell pass, together with the lowest-suitable-row rule and the added-independence-seat allowance, left room for Haiku and Luna. Every review seat then started at Sonnet 5.5 high, GPT-6.1 Terra low or Gemini 4 Hydrogen high; the behavior-tracing floor was unchanged. Haiku and Luna keep legwork and narrow checks that report to a capable reviewer.
 
 The evidence is directional: vendor and practitioner reports rather than a controlled benchmark. They showed small models missing most seeded bugs in a full-review role ([Quickchat](https://quickchat.ai/post/same-model-six-code-reviewers-38-to-81-percent-of-the-bugs)), Haiku 5.5 accepting 51–78% of wrong patches depending on effort ([i10x](https://i10x.ai/news/ai-code-reviewer-effort-claude-wrong-patches-study)), and lower precision than Opus from nitpicks and intent misreads ([dev.to](https://dev.to/ces107/i-benchmarked-ai-code-review-skills-on-18-seeded-bug-prs-detection-was-a-tie-trust-wasnt-f7b)). A counterexample found Haiku 4.5 ahead of Sonnet 4.6 on review F1, but with sharp degradation on large and real diffs ([arXiv 2606.15689](https://arxiv.org/pdf/2606.15689)). Revisit the floor when a controlled review benchmark covers the current small models.
 
+## Image generation
+
+On 2026-12-23 Leonardo questioned an Opus lead that chose GPT-6.3 Astra medium for a Codex image task. The ladders rank coding ability and say nothing about images. In OpenAI's [image generation guide](https://developers.openai.com/api/docs/guides/image-generation), the mainline model rewrites the prompt and calls the tool, while a separate GPT Image model renders. The mainline model therefore matters for interpreting the brief and checking the result, not for rendering. The Terra, Sol and Astra starting points are judgment from that split, not a measured comparison; revisit them if a same-brief trial shows a visible difference.
+
 ## Refresh
 
-Inspect the deployed dataset, URL selections and frontier selector together. Preserve Code only, the selected families and effort exclusions. Keep the served dataset date distinct from the review date. Cross-check newly added model identity against the benchmark's primary source when needed. Rebuild and validate all consumers after editing the authored inputs. The frontier is a cost/coding-performance heuristic, not a universal capability ranking or an instruction to traverse every row. For other domains, preserve family fit and task-specific judgment.
+Inspect the deployed dataset, URL selections and frontier selector together. Preserve Code only, the selected families and effort exclusions. Keep the served dataset date distinct from the review date. Cross-check newly added model identity against the benchmark's primary source when needed. The runtime states Mixed as a line relative to the GPT rows; replace it with a full list if the two orders stop sharing a prefix. Rebuild and validate after editing the authored inputs. The frontier is a cost/coding-performance heuristic, not a universal capability ranking or an instruction to traverse every row. For other domains, preserve family fit and task-specific judgment.
