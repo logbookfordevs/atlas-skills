@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Show a real showdown on the website’s Showdown reference: Impeccable vs Taste 2.6, with a preview of the report and a link to it.
 - Confirm a bug's impact before fixing it: Fix Root Causes traces the fault forward to an effect someone sees or could hit and stops when there is none, and Crew writes that effect into each bug ticket or worker brief.
 - Showdown reports open their evidence in the page: built pages at desktop or 390px, notes and verdicts as text, also when the report is opened by double-click. A new `package-report.py` prepares a report and its evidence as a Claude artifact, scrubbing local paths and the username, and the skill asks whether to deliver a local file or an artifact.
 - Move Catch Up out of Atlas Explain into the optional `catch-up` utility, which loads on its own when you ask to catch up. For an older thread it first checks whether the work is still needed, adapted read-only from Theo Browne’s tstack Catch Up: closing, rebasing and cleanup come back as calls for you.

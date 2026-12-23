@@ -36,6 +36,15 @@ describe('Skill reference samples', () => {
     for (const moment of scenario.moments) expect(screen.getByText(moment.seeking)).toBeTruthy();
   });
 
+  it('links the live example preview and label to the published report', async () => {
+    open('/skills/showdown/');
+    await screen.findByRole('heading', { level: 1, name: 'Showdown' });
+
+    const example = skills.find((skill) => skill.id === 'showdown')!.liveExample!;
+    expect(screen.getByRole('link', { name: example.alt }).getAttribute('href')).toBe(example.url);
+    expect(screen.getByRole('link', { name: example.linkLabel }).getAttribute('href')).toBe(example.url);
+  });
+
   it('omits the scenario section on skills without one', async () => {
     open('/skills/atlas-review/');
     await screen.findByRole('heading', { level: 1, name: 'Atlas Review' });

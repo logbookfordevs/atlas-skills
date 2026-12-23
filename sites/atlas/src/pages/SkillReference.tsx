@@ -4,7 +4,7 @@ import { CopyCommand } from '@/components/CopyCommand';
 import { Arrow } from '@/components/Icons';
 import { BetaBadge } from '@/components/BetaBadge';
 import { SkillOrigins } from '@/components/SkillOrigins';
-import { repository, skills, skillPath, sourceLabel, thirdPartyPath, thirdPartySkills, type Skill, type SkillScenario } from '@/data';
+import { repository, skills, skillPath, sourceLabel, thirdPartyPath, thirdPartySkills, type Skill, type SkillLiveExample, type SkillScenario } from '@/data';
 import { NotFound } from '@/pages/NotFound';
 
 export function SkillReference() {
@@ -28,6 +28,7 @@ export function SkillReference() {
       <dl className="method-list">{skill.modes.map((mode) => <MethodItem key={mode.title} mode={mode} />)}</dl>
     </section>
     {skill.scenario && <Scenario scenario={skill.scenario} />}
+    {skill.liveExample && <LiveExample example={skill.liveExample} />}
     <section><h2>Install</h2><CopyCommand command={`npx skills add ${repository} --skill ${skill.id}`} />
       <p className="small-copy">Install this package by name. Skills from other authors it works with are listed below.</p>
       {hasCompanions && <div className="companions">
@@ -72,5 +73,17 @@ function Scenario({ scenario }: { scenario: SkillScenario }) {
       <p className="scenario-seeking"><span className="example-label">You’re looking for</span> {moment.seeking}</p>
     </li>)}</ol>
     <p className="scenario-rule">{scenario.rule}</p>
+  </section>;
+}
+
+function LiveExample({ example }: { example: SkillLiveExample }) {
+  return <section>
+    <h2>{example.title}</h2>
+    <p>{example.intro}</p>
+    <a className="live-example-preview" href={example.url}>
+      <img src={example.image} width={example.width} height={example.height} alt={example.alt} loading="lazy" decoding="async" />
+    </a>
+    <p>{example.result}</p>
+    <a className="live-example-link" href={example.url}>{example.linkLabel} <Arrow /></a>
   </section>;
 }

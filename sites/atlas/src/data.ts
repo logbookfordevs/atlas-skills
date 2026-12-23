@@ -14,6 +14,7 @@ export interface Skill {
   use: string;
   modes: { title: string; description: string; example: string; image?: string }[];
   scenario?: SkillScenario;
+  liveExample?: SkillLiveExample;
   note: string;
   origin?: string;
   optional?: boolean;
@@ -26,6 +27,18 @@ export interface SkillScenario {
   intro: string;
   moments: { time: string; method: string; story: string; seeking: string }[];
   rule: string;
+}
+
+export interface SkillLiveExample {
+  title: string;
+  intro: string;
+  image: string;
+  width: number;
+  height: number;
+  alt: string;
+  result: string;
+  url: string;
+  linkLabel: string;
 }
 
 export interface UpstreamCredit {
