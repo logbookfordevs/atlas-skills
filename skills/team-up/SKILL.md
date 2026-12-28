@@ -1,6 +1,6 @@
 ---
 name: team-up
-description: "Use when the user or another skill asks to delegate work, spawn subagents, start separate agent chats, convene a council, or use Arena or Swarm."
+description: "Use before delegating work or spawning subagents, whether requested or on your own initiative; or when the user asks for separate agent chats, a council, Arena or Swarm."
 ---
 
 # Team Up

@@ -8,4 +8,4 @@ For skill additions and revisions, keep descriptions short and tied to concrete 
 
 `legacy/` holds retained migration baselines; active-package changes leave those files intact unless their removal is explicitly requested. Record authorized baseline removals in the archive receipt.
 
-When the user or a selected skill asks for delegation, use `team-up` to choose available custom roles, models and reasoning effort deliberately.
+Before delegating, whether requested or on your own initiative, use `team-up` to choose available custom roles, models and reasoning effort deliberately.

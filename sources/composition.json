@@ -5900,6 +5900,12 @@
           "relationship": "behavioral",
           "required": false,
           "condition": "When the user asks for QA or verification, after review fixes and before the PR."
+        },
+        {
+          "id": "team-up",
+          "relationship": "behavioral",
+          "required": false,
+          "condition": "When independent parts are worth running in parallel or a part would benefit from fresh context."
         }
       ]
     },

@@ -8,6 +8,8 @@ Implement the work established in this conversation, spec, or ticket. Fetch supp
 
 Use `engineering-principles` and every method it selects for the work, with TDD at agreed test seams. Run focused checks as you go and complete relevant repository validation before review.
 
+Use `team-up` when independent parts are worth running in parallel, or a part would benefit from fresh context. Integrate and verify the combined result yourself.
+
 When done:
 
 1. Use `atlas-review` unless I explicitly skip review. Fix valid findings within scope and verify the fixes.

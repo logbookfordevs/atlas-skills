@@ -138,7 +138,7 @@
     }
   ],
   "files": {
-    "SKILL.md": "edf8ef3fae7721c2cd10b37b15d0b77b0cbdd628871ec27593ef748672e1a955",
+    "SKILL.md": "5e020161a6b2cc7706f971ff080c2e669788b561a934bef39009bb3ec0a473ec",
     "agents/openai.yaml": "cc2307960ff67687217ee0f6252390a54ce17a4f2b00df3ddb1805c22374e2ae",
     "references/selection.md": "6c361d3472c0066735eac6b772d63c6561b9d38de6cd1beaedfc1fb818e689be",
     "references/model-preferences.md": "4687d7f2450e4a8fa48c5d316fecb95678610aa452a4e18c7458c1e6ba1e4937",

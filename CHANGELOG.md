@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Let Implement use Team Up when independent parts are worth running in parallel or a part would benefit from fresh context, with the main agent integrating and verifying the result. Team Up now also loads before delegation an agent starts on its own initiative.
 - Give Team Up a starting point for image generation in Codex: Terra low for settled prompts, Sol low for open briefs, and Astra only when the art direction is the hard part, since a separate image model renders. Shorten its selection policy by removing repeated rules and benchmark notes, and state that behavior-tracing review on Terra starts at high.
 - Show a real showdown on the website’s Showdown reference: Impeccable vs Taste 2.6, with a preview of the report and a link to it.
 - Confirm a bug's impact before fixing it: Fix Root Causes traces the fault forward to an effect someone sees or could hit and stops when there is none, and Crew writes that effect into each bug ticket or worker brief.

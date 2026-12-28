@@ -26,12 +26,18 @@
       "relationship": "behavioral",
       "required": false,
       "condition": "When the user asks for QA or verification, after review fixes and before the PR."
+    },
+    {
+      "id": "team-up",
+      "relationship": "behavioral",
+      "required": false,
+      "condition": "When independent parts are worth running in parallel or a part would benefit from fresh context."
     }
   ],
   "sources": [],
   "rulings": [],
   "files": {
-    "SKILL.md": "bdfe2042f9a92a79d054ae54d6c196bbdbdc5e141b18dadd85384ed7f5b76dd1",
+    "SKILL.md": "1a1c60bef0f5476c8e4e4533ab5f5ddb051b2041a42dcdc0fedcc6b6234094db",
     "agents/openai.yaml": "d001ea644c007ffadb65ecb249c180008ed044e883516111377e735a33a11e0c"
   }
 }
